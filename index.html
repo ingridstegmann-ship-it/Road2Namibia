@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Road2Namibia | Plan your self-drive road trip</title>
+<meta name="description" content="Free self-drive road trip plans and everything you need to know to plan your Namibia road trip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FCFBFA;color:#5C2E14;font-family:'Nunito Sans',system-ui,sans-serif}
+a{color:#AC5A23}
+.nav{padding:0 24px;border-bottom:1px solid #E8D8BC;background:#FCFBFA}
+.nav-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0}
+.nav-in img{width:176px;height:auto;display:block}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500;flex-wrap:wrap}
+.links a{color:#5C2E14;text-decoration:none}
+.links a:hover{color:#AC5A23}
+.hero{position:relative;color:#FBF4E6;padding:0 24px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_3a56606667834cbb9383f87de09e7a4f~mv2.jpeg/v1/fill/w_2400,h_806,al_c,q_80,enc_auto/hero.jpg) center 55%/cover no-repeat}
+.haze{position:absolute;inset:0;background:rgba(60,30,12,.42)}
+.hero-in{position:relative;max-width:1200px;margin:0 auto;padding:150px 0}
+h1{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:76px;line-height:1.02;letter-spacing:-.035em;max-width:900px}
+h1 span{color:#CE8843}
+.trips{padding:0 24px}
+.trips-in{max-width:1200px;margin:0 auto;padding:88px 0 96px;display:flex;flex-direction:column;gap:32px}
+.trips h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.trips .sub{margin:10px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;border-radius:26px;min-height:340px;background:#5C2E14 center/cover no-repeat;color:#FBF4E6;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;transition:transform .2s}
+.tile:hover{transform:translateY(-4px)}
+.tile .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.92) 0%,rgba(60,30,12,.35) 55%,rgba(60,30,12,.05) 100%)}
+.tile .txt{position:relative;display:flex;flex-direction:column;gap:6px}
+.tile .n{font-family:'Nunito',sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-.03em}
+.tile .d{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.tile .c{font-size:14px;color:#F3E6CE}
+.tile .go{font-weight:800;font-size:15px;color:#EBA67A;margin-top:6px}
+.guide{padding:0 24px}
+.guide-in{max-width:1200px;margin:0 auto;padding:0 0 96px}
+.guide-card{background:#FCFBFA;border:1px solid #E8D8BC;border-radius:32px;padding:56px 40px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.guide-logo{width:300px;height:auto;display:block}
+.guide h3{margin:8px 0 0;font-family:'Nunito',sans-serif;font-weight:800;font-size:52px;line-height:1.05;letter-spacing:-.025em;color:#5C2E14}
+.guide .len{font-size:18px;font-weight:700;color:#6A4A38}
+.guide .lead{margin:0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}
+.guide-mock{width:100%;max-width:900px;height:auto;display:block;margin-top:8px}
+.guide-btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:6px}
+.btn{display:inline-block;background:#CE8843;color:#5C2E14;font-family:'Nunito',sans-serif;font-weight:800;font-size:19px;padding:17px 34px;border-radius:999px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#D9995A}
+.textlink{font-weight:800;font-size:16px;color:#AC5A23;text-decoration:none}
+.visa{padding:0 24px}
+.visa-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:32px}
+.visa-top{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.visa h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.visa h2 span{color:#CE8843}
+.visa .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38}
+.visa-photo{border-radius:26px;min-height:380px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_c8f666adc95845fbb639c6db196b7457~mv2.jpeg/v1/fill/w_1200,h_840,al_c,q_80,enc_auto/solitaire.jpg) center/cover no-repeat}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.step{background:#FBF4E6;border:1px solid #E8D8BC;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.step .num{width:52px;height:52px;border-radius:16px;background:#CE8843;color:#5C2E14;font-family:'Nunito',sans-serif;font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center}
+.step .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}
+.step .b{font-size:16px;line-height:1.6;color:#6A4A38}
+.visa-row{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}
+.fees{flex:1 1 520px;background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.fees .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}
+.fee-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;font-size:15px;line-height:1.5}
+.fee-grid div{padding:12px 0;border-bottom:1px solid #EFE0C4}
+.fee-grid .h{padding:10px 0;border-bottom:2px solid #EFE0C4;font-weight:800;color:#AC5A23}
+.fee-grid .r{font-weight:700}
+.fee-grid .last{border-bottom:0}
+.note{font-size:14px;color:#7A5A47}
+.tip{flex:1 1 340px;background:#FBF4E6;border:1px solid #E8D8BC;border-left:5px solid #CE8843;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.tip .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.tip .b{font-size:16px;line-height:1.6}
+.visa-cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.safety{position:relative;padding:0 24px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_966216789e8e4e539c8680cfb19f1642~mv2.jpeg/v1/fill/w_2400,h_1600,al_c,q_80,enc_auto/dunes.jpg) center 40%/cover no-repeat;color:#FBF4E6}
+.safety .haze2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,30,12,.5) 0%,rgba(60,30,12,.25) 45%,rgba(60,30,12,.55) 100%)}
+.safety-in{position:relative;max-width:1200px;margin:0 auto;padding:120px 0;display:flex;flex-direction:column;gap:40px}
+.safety h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em}
+.safety h2 span{color:#CE8843}
+.safety .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#F3E6CE;max-width:680px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.rule{background:rgba(60,30,12,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(251,244,230,.25);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.rule .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px;color:#EBA67A}
+.rule .b{font-size:16px;line-height:1.6;color:#F3E6CE}.car{padding:0 24px}
+.car-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.car-main{flex:1.15 1 520px;display:flex;flex-direction:column;gap:28px}
+.car h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.car h2 span{color:#CE8843}
+.car .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}
+.car-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ccard{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.ccard .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px;color:#AC5A23}
+.ccard .b{font-size:16px;line-height:1.6}
+.car-photo{flex:.85 1 360px;min-height:520px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_6f297332e57d4435a4d3cbc0215b115e~mv2.png/v1/fill/w_900,h_1170,al_c,q_80,enc_auto/4x4-track.jpg) center/cover no-repeat}.partner{padding:0 24px}
+.partner-in{max-width:1200px;margin:0 auto;padding:0 0 96px}
+.plabel{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A47;font-weight:700;margin-bottom:10px}
+.pcard{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:28px;overflow:hidden;display:flex;flex-wrap:wrap;align-items:stretch}
+.pimg{flex:1.5 1 520px;max-width:682px;display:flex;align-items:center;line-height:0;background:#FCFBFA}
+.pimg img{width:100%;height:auto;display:block}
+.pbody{flex:1 1 320px;padding:32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pbody .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.pbody .b{font-size:17px;line-height:1.6;color:#6A4A38}
+.pcontact{display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
+.pcontact b{color:#AC5A23}
+.pcontact a{color:#5C2E14}.when{padding:0 24px;background:#FBF4E6}
+.when-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:36px}
+.when h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.when h2 span{color:#CE8843}
+.when .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.season{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.season .ph{height:150px;background:#5C2E14 center/cover no-repeat}
+.season .bd{padding:22px;display:flex;flex-direction:column;gap:8px}
+.season .m{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#AC5A23;font-weight:800}
+.season .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.season .b{font-size:15px;line-height:1.6;color:#6A4A38}
+.coast{font-size:15px;line-height:1.6;color:#6A4A38}
+.coast b{color:#5C2E14}.take{padding:0 24px}
+.take-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.take-top{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.take-intro{flex:1.1 1 480px;display:flex;flex-direction:column;gap:16px}
+.take h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.take h2 span{color:#CE8843}
+.take .sub{margin:0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:600px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.badge{font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:8px 16px;border-radius:999px}
+.badge.a{background:#CE8843;color:#5C2E14}
+.badge.d{background:#5C2E14;color:#FBF4E6}
+.tagline{font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#AC5A23}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700}
+.van{flex:.9 1 380px;height:320px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_10dae6afcdff440a948a89292325fe05~mv2.jpg) center/cover no-repeat}
+.take-mid{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.mosaic{flex:1 1 420px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:260px 220px;gap:12px}
+.mo{position:relative;border-radius:20px;overflow:hidden;background:#5C2E14 center/cover no-repeat}
+.mo.wide{grid-column:1/3}
+.mo span{position:absolute;left:12px;bottom:12px;background:rgba(60,30,12,.75);color:#FBF4E6;font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px}
+.itin{flex:1 1 460px;background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;padding:12px 26px;display:flex;flex-direction:column}
+.itin .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px;padding:12px 0 4px}
+.day{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #EFE0C4}
+.day:last-child{border-bottom:0}
+.day .dn{flex:none;min-width:84px;background:#5C2E14;color:#FBF4E6;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;padding:6px 10px;border-radius:8px;text-align:center}
+.day .dt{font-family:'Nunito',sans-serif;font-weight:800;font-size:17px}
+.day .dd{font-size:14px;color:#6A4A38}
+.day .ds{font-size:14px;font-weight:700;color:#AC5A23}
+.take-cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.take-cta .note a{color:#5C2E14}.pack{padding:0 24px}
+.pack-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:32px}
+.pack h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.pack h2 span{color:#CE8843}
+.pack .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.ptiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ptile{position:relative;overflow:hidden;height:240px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.ptile:hover{transform:translateY(-4px)}
+.ptile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.ptile .lb{position:absolute;left:18px;bottom:16px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}.before{padding:0 24px}
+.before-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:36px}
+.before-top{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.before h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.before h2 span{color:#CE8843}
+.before .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38}
+.before-photo{border-radius:26px;min-height:340px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_e3104d7730c1475ea129a7b84cc01023~mv2.jpeg/v1/fill/w_1200,h_760,al_c,q_80,enc_auto/road.jpg) center/cover no-repeat}
+.bcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.bcard{background:#FFFFFF;border:1px solid #E8D8BC;border-top:5px solid #CE8843;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.bcard .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.bcard .b{font-size:16px;line-height:1.6;color:#6A4A38}
+.bcard .b a{color:#AC5A23;font-weight:700}.connect{padding:0 24px;background:#FBF4E6}
+.connect-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.connect-photo{flex:.85 1 360px;min-height:520px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_3e2b12fd88314e869cf275427dca379e~mv2.jpeg/v1/fill/w_1000,h_1300,al_c,q_80,enc_auto/spitzkoppe.jpg) center/cover no-repeat}
+.connect-main{flex:1.15 1 520px;display:flex;flex-direction:column;gap:28px}
+.connect h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.connect h2 span{color:#CE8843}
+.connect .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}.camp{padding:0 24px}
+.camp-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.camp h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.camp h2 span{color:#CE8843}
+.camp .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.opt{background:#FBF4E6;border:1px solid #E8D8BC;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.opt .ph{height:300px;background:#5C2E14 center/cover no-repeat}
+.opt .bd{padding:28px;display:flex;flex-direction:column;gap:14px}
+.opt .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:30px;letter-spacing:-.01em}
+.opt .i{font-size:17px;line-height:1.6;color:#6A4A38}
+.pl{display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.55}
+.pl div{display:flex;gap:10px}
+.pl .p{color:#CE8843;font-weight:900}
+.pl .w{color:#AC5A23;font-weight:900}
+.mix{background:#FFFFFF;border:1px solid #E8D8BC;border-left:5px solid #CE8843;border-radius:20px;padding:22px 26px;font-size:17px;line-height:1.6}
+.mix b{font-family:'Nunito',sans-serif;font-size:19px}.stay{padding:0 24px;background:#FBF4E6}
+.stay-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.stay h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.stay h2 span{color:#CE8843}
+.stay .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.rtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.rtile{position:relative;overflow:hidden;height:200px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.rtile:hover{transform:translateY(-4px)}
+.rtile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.rtile .lb{position:absolute;left:16px;right:16px;bottom:14px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:20px;line-height:1.15}.towns{padding:0 24px}
+.towns-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.towns h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.towns h2 span{color:#CE8843}
+.towns .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.ttiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.ttile{position:relative;overflow:hidden;height:170px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.ttile:hover{transform:translateY(-4px)}
+.ttile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.ttile .lb{position:absolute;left:16px;bottom:14px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:20px}
+.ttile.nophoto .sh{display:none}
+.ttile.nophoto .lb{color:#5C2E14}.towns.band{background:#FBF4E6}
+.towns.cont .towns-in{padding-top:0}.foot{background:#5C2E14;border-top:1px solid #7A4A2E;color:#EBD9BC;padding:48px 24px 28px}
+.foot-in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
+.foot-in img{width:230px;height:auto;display:block;box-sizing:border-box;background:#FBF4E6;padding:12px 18px;border-radius:16px}
+.foot .tl{font-size:15px;line-height:1.55;max-width:360px}
+.foot .cr{max-width:1200px;margin:24px auto 0;border-top:1px solid #7A4A2E;padding-top:18px;font-size:13px}.ghero{position:relative;padding:36px 24px 20px;background:#FCFBFA}
+.gh-band{height:64px;background:#CE8843}
+.gh-in{position:relative;max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:48px}
+.gh-pic{position:relative;flex:0 0 400px}
+.gh-tablet{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 28px rgba(92,46,20,.28))}
+.gh-badge{position:absolute;left:-18px;bottom:70px;width:140px;height:140px;display:flex;align-items:center;justify-content:center;background:#F2CC6B;clip-path:polygon(100.0% 50.0%,92.5% 56.7%,97.6% 65.5%,88.3% 69.5%,90.5% 79.4%,80.4% 80.4%,79.4% 90.5%,69.5% 88.3%,65.5% 97.6%,56.7% 92.5%,50.0% 100.0%,43.3% 92.5%,34.5% 97.6%,30.5% 88.3%,20.6% 90.5%,19.6% 80.4%,9.5% 79.4%,11.7% 69.5%,2.4% 65.5%,7.5% 56.7%,0.0% 50.0%,7.5% 43.3%,2.4% 34.5%,11.7% 30.5%,9.5% 20.6%,19.6% 19.6%,20.6% 9.5%,30.5% 11.7%,34.5% 2.4%,43.3% 7.5%,50.0% 0.0%,56.7% 7.5%,65.5% 2.4%,69.5% 11.7%,79.4% 9.5%,80.4% 19.6%,90.5% 20.6%,88.3% 30.5%,97.6% 34.5%,92.5% 43.3%);font-family:'Nunito',sans-serif;flex-direction:column;line-height:1;text-decoration:none;cursor:pointer;transition:transform .2s;font-weight:900;font-size:34px;letter-spacing:.02em;color:#5C2E14;transform:rotate(-8deg)}
+.gh-badge small{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.gh-badge:hover{transform:rotate(-8deg) scale(1.08)}
+.gh-txt{flex:1 1 440px;max-width:480px;margin-top:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.gh-logo{width:200px;height:auto;display:block}
+.gh-txt h3{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:52px;line-height:1.05;letter-spacing:-.025em;color:#5C2E14}
+.gh-txt h3 span{color:#CE8843}
+.gh-len{font-size:18px;font-weight:700;color:#6A4A38}
+.gh-lead{margin:0;font-size:22px;line-height:1.5;color:#6A4A38}
+.gh-pill{display:inline-block;background:#CE8843;color:#FCFBFA;font-family:'Nunito',sans-serif;font-weight:900;font-size:24px;padding:10px 30px;border-radius:999px}
+.gh-btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:4px}
+.ghinside{padding:0 24px 40px;background:#FCFBFA}
+.ghi-in{max-width:1000px;margin:0 auto}
+.ghi-in .guide-mock{margin:0 auto}
+@media (max-width:700px){
+.pbody .t{font-size:36px}
+.ghinside{padding:16px 20px 48px}
+
+.ghero{padding:40px 20px 48px}
+.gh-band{height:72px}
+.gh-in{flex-direction:column;align-items:center;gap:32px}
+.gh-pic{flex:0 0 auto;width:78%;max-width:320px}
+.gh-badge{left:-14px;bottom:44px;width:104px;height:104px;font-size:26px}
+.gh-badge small{font-size:10px}
+.gh-txt{margin-top:0;max-width:none}
+.gh-logo{width:170px}
+.gh-txt h3{font-size:34px}
+.gh-lead{font-size:18px}
+
+ .towns-in{padding:64px 0;gap:24px}
+ .towns h2{font-size:36px}
+ .towns .sub{font-size:18px}
+ .ttiles{grid-template-columns:1fr 1fr;gap:12px}
+ .ttile{height:130px;border-radius:18px}
+ .ttile .lb{font-size:17px} .stay-in{padding:64px 0;gap:24px}
+ .stay h2{font-size:36px}
+ .stay .sub{font-size:18px}
+ .rtiles{grid-template-columns:1fr 1fr;gap:12px}
+ .rtile{height:150px;border-radius:18px}
+ .rtile .lb{font-size:17px} .camp-in{padding:64px 0;gap:24px}
+ .camp h2{font-size:36px}
+ .camp .sub{font-size:18px}
+ .opts{grid-template-columns:1fr}
+ .opt .ph{height:220px}
+ .opt .bd{padding:22px}
+ .opt .t{font-size:24px} .connect-in{padding:64px 0;gap:24px}
+ .connect-photo{min-height:240px;border-radius:20px;order:2}
+ .connect h2{font-size:36px}
+ .connect .sub{font-size:18px} .before-in{padding:0 0 64px;gap:24px}
+ .before-top{grid-template-columns:1fr;gap:22px}
+ .before h2{font-size:36px}
+ .before .sub{font-size:18px}
+ .before-photo{min-height:220px;border-radius:20px}
+ .bcard{padding:20px} .pack-in{padding:0 0 64px;gap:24px}
+ .pack h2{font-size:36px}
+ .pack .sub{font-size:18px}
+ .ptiles{grid-template-columns:1fr 1fr;gap:12px}
+ .ptile{height:160px;border-radius:18px}
+ .ptile .lb{font-size:19px;left:14px;bottom:12px} .take-in{padding:64px 0;gap:24px}
+ .take h2{font-size:36px}
+ .take .sub{font-size:18px}
+ .van{height:220px;border-radius:20px}
+ .mosaic{grid-template-rows:180px 150px}
+ .itin{padding:8px 18px}
+ .day .dn{min-width:70px} .when-in{padding:64px 0;gap:24px}
+ .when h2{font-size:36px}
+ .when .sub{font-size:18px}
+ .seasons{grid-template-columns:1fr 1fr;gap:12px}
+ .season .ph{height:110px}
+ .season .bd{padding:16px}
+ .season .t{font-size:18px}
+ .season .b{font-size:14px} .partner-in{padding:0 0 64px}
+ .pimg{flex-basis:100%;max-width:none}
+ .pbody{padding:22px}
+ .pbody .t{font-size:24px} .car-in{padding:64px 0;gap:28px}
+ .car h2{font-size:36px}
+ .car .sub{font-size:18px}
+ .car-cards{grid-template-columns:1fr}
+ .ccard{padding:20px}
+ .car-photo{min-height:260px;border-radius:20px} .safety-in{padding:72px 0;gap:28px}
+ .safety h2{font-size:36px}
+ .safety .sub{font-size:18px}
+ .rules{grid-template-columns:1fr}
+ .rule{padding:20px} .visa-in{padding:0 0 64px;gap:24px}
+ .visa-top{grid-template-columns:1fr;gap:22px}
+ .visa h2{font-size:36px}
+ .visa .sub{font-size:18px}
+ .visa-photo{min-height:230px;border-radius:20px}
+ .steps{grid-template-columns:1fr}
+ .step{padding:22px}
+ .fees,.tip{padding:22px}
+ .fee-grid{font-size:13px} .guide-in{padding:0 0 64px}
+ .guide-card{padding:36px 20px;border-radius:24px}
+ .guide-logo{width:220px}
+ .guide h3{font-size:34px}
+ .guide .lead{font-size:18px}
+ .btn{font-size:17px;padding:15px 28px}
+ .trips-in{padding:56px 0 64px;gap:24px}
+ .trips h2{font-size:36px}
+ .trips .sub{font-size:18px}
+ .tiles{grid-template-columns:1fr 1fr;gap:14px}
+ .tile{min-height:210px;padding:18px;border-radius:20px}
+ .tile .n{font-size:44px}
+ .tile .d{font-size:18px}
+ .nav-in img{width:140px}
+ .links{gap:18px;font-size:14px}
+ .hero-in{padding:90px 0}
+ h1{font-size:40px;line-height:1.06}
+}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a href="/"><img src="logo.png" alt="Road2Namibia home" width="176" height="51"></a>
+<nav class="links"><a href="#trips">Road trips</a><a href="#">Self-drive 101</a></nav>
+</div></header>
+<section class="hero"><div class="haze"></div><div class="hero-in">
+<h1>Everything you need to know to plan your <span>self-drive</span> road trip.</h1>
+</div></section>
+<section class="ghero" id="guide"><div class="gh-in">
+<div class="gh-pic"><img class="gh-tablet" src="https://static.wixstatic.com/media/d1ddad_d6ed29df80db49009c89386364847011~mv2.png/v1/fit/w_701,h_974,q_90,enc_auto/guide-cover.png" alt="Woestynwolf&rsquo;s Guide: Namibia&rsquo;s Best Road Trips, The Full Southern Loop" width="400" height="556" loading="lazy"><a class="gh-badge" href="#guide" aria-label="Download the guide for free"><small>Download</small>FREE</a></div>
+<div class="gh-txt">
+<img class="gh-logo" src="wolfguide.png" alt="Woestynwolf&rsquo;s Guide" width="200" height="46">
+<h3>Namibia Self-drive <span>Trip Plan</span></h3>
+<div class="gh-len">14 days &middot; 13 nights</div>
+<p class="gh-lead">The most complete Namibia road trip plan. Every stop. Every stay. Every fuel station.</p>
+<span class="gh-pill">2027 Season</span>
+<div class="gh-btns"><a class="textlink" href="#guide">Read it online</a></div>
+</div>
+</div></section>
+<section class="ghinside"><div class="ghi-in"><img class="guide-mock" src="https://static.wixstatic.com/media/d1ddad_4d83944c26ac48dfb283b161c84dc4f3~mv2.png/v1/fit/w_1620,h_954,q_90,enc_auto/guide.png" alt="Inside the free guide: day-by-day itinerary, booking links to places to stay, fuel station distances and an offline route map" width="810" height="477" loading="lazy"></div></section>
+<div class="gh-band" aria-hidden="true"></div>
+<section class="trips" id="trips"><div class="trips-in">
+<div><h2>Free road trip plans</h2><p class="sub">A rushed or unrealistic plan can turn your dream holiday into a stressful one. Get a self-drive trip plan that works.</p></div>
+<div class="tiles">
+<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_6918e6db23f9441ebee41ff20158ed52~mv2.jpeg/v1/fill/w_800,h_900,al_r,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">10</div><div class="d">days</div><div class="c">3 road trips</div><div class="go">See the trips &rarr;</div></div></a>
+<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_4bc6ab0be59044c0bc781ccfdbc6e320~mv2.jpeg/v1/fill/w_800,h_900,al_c,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">14</div><div class="d">days</div><div class="c">2 road trips</div><div class="go">See the trips &rarr;</div></div></a>
+<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_6249f5fe7236445c9674c3e330284ad8~mv2.jpeg/v1/fill/w_800,h_900,al_c,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">21</div><div class="d">days</div><div class="c">1 road trip</div><div class="go">See the trip &rarr;</div></div></a>
+<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_a913bef277f642f293b9943abd37b0ef~mv2.jpeg/v1/fill/w_800,h_900,al_c,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">30</div><div class="d">days</div><div class="c">1 road trip</div><div class="go">See the trip &rarr;</div></div></a>
+</div>
+</div></section>
+
+<section class="visa" id="visas"><div class="visa-in">
+<div class="visa-top">
+<div><h2>Do you need a <span>visa?</span></h2><p class="sub">Since 1 April 2025 most visitors to Namibia need a visa, including travellers from Europe, the UK, the USA and Canada. Sort it out before you fly.</p></div>
+<div class="visa-photo" role="img" aria-label="The Solitaire road sign and an old rusted car in the Namib Desert"></div>
+</div>
+<div class="steps">
+<div class="step"><div class="num">1</div><div class="t">Check if you need one</div><div class="b">Some countries are exempt, including South Africa, Botswana, Zambia, Zimbabwe, Angola, Kenya, Brazil and Singapore. Everyone else needs a visa.</div></div>
+<div class="step"><div class="num">2</div><div class="t">Apply online before you fly</div><div class="b">Apply for an e-visa on the official government portal. Print your approval and carry it with your passport.</div></div>
+<div class="step"><div class="num">3</div><div class="t">Visa on arrival</div><div class="b">Possible at Hosea Kutako Airport (Windhoek), Walvis Bay and the main border posts. Many smaller airports and borders accept e-visas only.</div></div>
+</div>
+<div class="visa-row">
+<div class="fees"><div class="t">Visa fees</div>
+<div class="fee-grid">
+<div class="h">Passport from</div><div class="h">Adults</div><div class="h">Age 6&ndash;11</div><div class="h">Under 6</div>
+<div class="r">African countries</div><div>N$1,200</div><div>N$600</div><div>Free</div>
+<div class="r last">All other countries</div><div class="last">N$1,600</div><div class="last">N$800</div><div class="last">Free</div>
+</div>
+<div class="note">Fees as published in 2025. Always confirm on the official portal.</div></div>
+<div class="tip"><div class="t">Our tip</div><div class="b">Apply online well before your trip. The online system can be slow, and the queue for visas on arrival at the airport can be long.</div></div>
+</div>
+<div class="visa-cta"><a class="btn" href="https://eservices.mhaiss.gov.na/" target="_blank" rel="noopener">Apply on the official visa portal &rarr;</a><span class="note">Rules change. Last checked November 2026.</span></div>
+</div></section><section class="safety" id="safety" role="region" aria-label="Safety rules"><div class="haze2"></div><div class="safety-in">
+<div><h2><span>Safety</span> rules</h2><p class="sub">Long gravel stretches, few fuel stops, no phone signal and where to stay safely catch out first-time visitors. Know these rules before you go.</p></div>
+<div class="rules">
+<div class="rule"><div class="t">Gravel roads</div><div class="b">Keep to 80 km/h on gravel, slow down for corners and loose sand, and never brake hard.</div></div>
+<div class="rule"><div class="t">Fuel</div><div class="b">Fill up at every fuel station you pass. The next one may be 200 km away, and in remote areas a station can run out of fuel.</div></div>
+<div class="rule"><div class="t">Drive in daylight</div><div class="b">Animals on the road are hard to see at night. Plan to arrive before dark.</div></div>
+<div class="rule"><div class="t">Maps</div><div class="b">Don&rsquo;t rely on Google Maps: it can send you down roads that are closed or impassable. Much of the country has no phone signal, so download offline maps before you leave.</div></div>
+<div class="rule"><div class="t">Accommodation</div><div class="b">Where is it safe to stay? Every road trip plan lists accommodation we recommend.</div></div>
+</div>
+<div><a class="btn" href="#safety">Read all our safety tips &rarr;</a></div>
+</div></section><section class="car" id="car"><div class="car-in">
+<div class="car-main">
+<div><h2>Choosing your <span>car</span></h2><p class="sub">The right car depends on your route, not on how adventurous you feel.</p></div>
+<div class="car-cards">
+<div class="ccard"><div class="t">4x4 or 2x4?</div><div class="b">Most classic routes are fine in a 2x4. You need a 4x4 for deep sand, river crossings and remote areas. Every road trip plan tells you which.</div></div>
+<div class="ccard"><div class="t">Rooftop tent or lodges?</div><div class="b">A rooftop tent gives you freedom and saves money. A car with lodges is easier after long driving days. Choose before you book.</div></div>
+<div class="ccard"><div class="t">Rental company</div><div class="b">Choose a company that services its cars for gravel and offers backup on the road. The cheapest quote is rarely the best deal.</div></div>
+<div class="ccard"><div class="t">Insurance &amp; tyres</div><div class="b">Check that your cover includes tyres, windscreen and gravel damage. Ask for two spare tyres and learn to change one.</div></div>
+</div>
+<div><a class="btn" href="#car">Read our guide to choosing a car &rarr;</a></div>
+</div>
+<div class="car-photo" role="img" aria-label="A 4x4 track through golden grassland towards the mountains in Namibia"></div>
+</div></section><section class="partner" id="partner-vanscapes"><div class="partner-in">
+<div class="plabel">Partner</div>
+<div class="pcard">
+<a class="pimg" href="https://vanscapesnamibia.com/" target="_blank" rel="noopener"><img src="https://static.wixstatic.com/media/d1ddad_b806668ff34e47c58f816069554821ba~mv2.jpg" alt="Vanscapes Namibia: 4-Motion automatic campervans with built-in bed, fridge and power. Roam your way!" width="682" height="408" loading="lazy"></a>
+<div class="pbody">
+<div class="t">Vanscapes Namibia</div>
+<div class="b">Automatic 4-Motion campervans with a built-in bed, fridge and power. Roam your way.</div>
+<div class="pcontact">
+<div><b>Website:</b> <a href="https://vanscapesnamibia.com/" target="_blank" rel="noopener">vanscapesnamibia.com</a></div>
+<div><b>Email:</b> <a href="mailto:info@vanscapesnamibia.com">info@vanscapesnamibia.com</a></div>
+<div><b>Phone:</b> <a href="tel:+264817170145">+264 81 717 0145</a></div>
+</div>
+<div><a class="btn" href="https://vanscapesnamibia.com/shop/" target="_blank" rel="noopener">Book a campervan &rarr;</a></div>
+</div>
+</div>
+</div></section><section class="when" id="when"><div class="when-in">
+<div><h2>When to <span>go</span></h2><p class="sub">Every month works. Here is what to expect from the weather, and how it changes your trip.</p></div>
+<div class="seasons">
+<div class="season"><div class="ph" role="img" aria-label="The Kunene region in the rainy season" style="background-image:url(https://static.wixstatic.com/media/d1ddad_9ab07afe3e664105bee82945872b9c28~mv2.jpeg/v1/fill/w_700,h_300,al_c,q_80,enc_auto/s.jpg)"></div><div class="bd"><div class="m">December &ndash; March</div><div class="t">Rainy season</div><div class="b">Hot days with afternoon thunderstorms, mostly in the north and east. Gravel roads and river crossings can flood. Green landscapes and fewer visitors.</div></div></div>
+<div class="season"><div class="ph" role="img" aria-label="Epupa Falls on the Kunene River" style="background-image:url(https://static.wixstatic.com/media/d1ddad_1cd072aa4dc244b4ab93b230d627e40b~mv2.jpeg/v1/fill/w_700,h_300,al_c,q_80,enc_auto/s.jpg)"></div><div class="bd"><div class="m">April &ndash; May</div><div class="t">After the rains</div><div class="b">Mild days, cooler nights and still-green veld. Rivers and waterfalls are full. A quiet, comfortable time to drive.</div></div></div>
+<div class="season"><div class="ph" role="img" aria-label="Red dunes at Sossusvlei" style="background-image:url(https://static.wixstatic.com/media/d1ddad_d0a954c604b546109c7904b2710d60ee~mv2.jpeg/v1/fill/w_700,h_300,al_c,q_80,enc_auto/s.jpg)"></div><div class="bd"><div class="m">June &ndash; August</div><div class="t">Dry winter</div><div class="b">Sunny, warm days and cold nights, close to freezing in the desert. Peak season: book accommodation early.</div></div></div>
+<div class="season"><div class="ph" role="img" aria-label="Animals at a waterhole in Etosha" style="background-image:url(https://static.wixstatic.com/media/d1ddad_419ff4c94d8e474d884b3a7dbdd529e9~mv2.jpeg/v1/fill/w_700,h_300,al_c,q_80,enc_auto/s.jpg)"></div><div class="bd"><div class="m">September &ndash; November</div><div class="t">Hot and dry</div><div class="b">The heat builds. Animals gather at waterholes, so game viewing in Etosha is at its best. Start drives early.</div></div></div>
+</div>
+<div class="coast"><b>On the coast</b> it is cool and often foggy all year, even when the desert is hot.</div>
+<div><a class="btn" href="#when">See weather month by month &rarr;</a></div>
+</div></section><section class="take" id="takeover"><div class="take-in">
+<div class="take-top">
+<div class="take-intro">
+<h2>Can&rsquo;t get a <span>booking?</span></h2>
+<p class="sub">Take over a 10-day camper-van trip that is already booked: the camper van and every campsite. The dates are set and can&rsquo;t be moved.</p>
+<div class="badges"><span class="badge a">10 days &middot; 9 nights</span><span class="badge d">Fixed dates: 10&ndash;19 June 2027</span><span class="tagline">Dunes &middot; Wildlife &middot; Wide open spaces</span></div>
+<div class="chips"><span class="chip">4-Motion automatic camper van</span><span class="chip">Built-in bed</span><span class="chip">Fridge &amp; power</span><span class="chip">Self-drive freedom</span><span class="chip">Big 5</span><span class="chip">Breathtaking scenery</span></div>
+</div>
+<div class="van" role="img" aria-label="Vanscapes camper van in Namibia"></div>
+</div>
+<div class="take-mid">
+<div class="mosaic">
+<div class="mo wide" role="img" aria-label="Wildlife in Etosha" style="background-image:url(https://static.wixstatic.com/media/d1ddad_f32567cb3ff1436db52cda0255b270b9~mv2.jpeg/v1/fill/w_1200,h_520,al_c,q_80,enc_auto/p.jpg)"><span>Etosha &middot; 3 nights</span></div>
+<div class="mo" role="img" aria-label="Deadvlei near Sossusvlei" style="background-image:url(https://static.wixstatic.com/media/d1ddad_6aca132eee7d4653977bc8825f00a6f8~mv2.jpeg/v1/fill/w_600,h_440,al_c,q_80,enc_auto/p.jpg)"><span>Sossusvlei &middot; 3 nights</span></div>
+<div class="mo" role="img" aria-label="Urban Camp in Windhoek" style="background-image:url(https://static.wixstatic.com/media/d1ddad_a86a657a7651484f9dca73a7de3affda~mv2.webp/v1/fill/w_600,h_440,al_c,q_80,enc_auto/p.jpg)"><span>Windhoek &middot; 3 nights</span></div>
+</div>
+<div class="itin"><div class="t">Your 10-day self-drive itinerary</div>
+<div class="day"><span class="dn">Day 1</span><div><div class="dt">Arrive in Windhoek</div><div class="dd"><b>Thu 10 Jun</b> &middot; Airport pickup &middot; Get your van</div><div class="ds">Sleep: Urban Camp</div></div></div>
+<div class="day"><span class="dn">Day 2</span><div><div class="dt">Drive to Etosha</div><div class="dd"><b>Fri 11 Jun</b> &middot; &plusmn; 5 hours &middot; via Outjo</div><div class="ds">Sleep: Etosha Village Camp (3 nights)</div></div></div>
+<div class="day"><span class="dn">Days 3&ndash;4</span><div><div class="dt">Visit Etosha</div><div class="dd"><b>Sat 12 &amp; Sun 13 Jun</b> &middot; Andersson Gate &middot; 2 full days</div><div class="ds">Sleep: Etosha Village Camp</div></div></div>
+<div class="day"><span class="dn">Day 5</span><div><div class="dt">Drive to Windhoek</div><div class="dd"><b>Mon 14 Jun</b> &middot; &plusmn; 5 hours</div><div class="ds">Sleep: Urban Camp</div></div></div>
+<div class="day"><span class="dn">Day 6</span><div><div class="dt">Drive to Sossusvlei</div><div class="dd"><b>Tue 15 Jun</b> &middot; &plusmn; 5 hours via Spreetshoogte Pass</div><div class="ds">Sleep: Sossus Oasis Camp (3 nights)</div></div></div>
+<div class="day"><span class="dn">Days 7&ndash;8</span><div><div class="dt">Sossusvlei &amp; surrounds</div><div class="dd"><b>Wed 16 &amp; Thu 17 Jun</b> &middot; Dunes &middot; Deadvlei &middot; Sesriem Canyon</div><div class="ds">Sleep: Sossus Oasis Camp</div></div></div>
+<div class="day"><span class="dn">Day 9</span><div><div class="dt">Drive to Windhoek</div><div class="dd"><b>Fri 18 Jun</b> &middot; &plusmn; 5 hours via Spreetshoogte Pass</div><div class="ds">Sleep: Urban Camp</div></div></div>
+<div class="day"><span class="dn">Day 10</span><div><div class="dt">Return to the airport</div><div class="dd"><b>Sat 19 Jun</b> &middot; Return your van</div></div></div>
+</div>
+</div>
+<div class="take-cta"><a class="btn" href="https://vanscapesnamibia.com/" target="_blank" rel="noopener">Take over this booking &rarr;</a><span class="note">With Vanscapes Namibia &middot; <a href="mailto:info@vanscapesnamibia.com">info@vanscapesnamibia.com</a> &middot; +264 81 717 0145</span></div>
+</div></section><section class="pack" id="pack"><div class="pack-in">
+<div><h2>What to <span>pack</span></h2><p class="sub">Hot days, cold nights and long distances between shops. Choose a category to see our packing list.</p></div>
+<div class="ptiles">
+<a class="ptile" href="#pack" style="background-image:url(https://static.wixstatic.com/media/d1ddad_8158db1c76634ba888872c383db1d1d3~mv2.jpeg/v1/fill/w_700,h_560,al_c,q_80,enc_auto/p.jpg)" aria-label="Clothing: Camping under the stars"><span class="sh"></span><span class="lb">Clothing</span></a>
+<a class="ptile" href="#pack" style="background-image:url(https://static.wixstatic.com/media/d1ddad_ff9055cf8ea04939ad04d5925bdaad0c~mv2.jpeg/v1/fill/w_700,h_560,al_c,q_80,enc_auto/p.jpg)" aria-label="Shoes: Fish River Canyon at sunset"><span class="sh"></span><span class="lb">Shoes</span></a>
+<a class="ptile" href="#pack" style="background-image:url(https://static.wixstatic.com/media/d1ddad_d52cc94f5bdc443ca9972a1733489009~mv2.jpeg/v1/fill/w_700,h_560,al_c,q_80,enc_auto/p.jpg)" aria-label="Medicine: Dead trees in front of red dunes"><span class="sh"></span><span class="lb">Medicine</span></a>
+<a class="ptile" href="#pack" style="background-image:url(https://static.wixstatic.com/media/d1ddad_f47ac990a95c45f5b525dfa068b4273a~mv2.jpeg/v1/fill/w_700,h_560,al_c,q_80,enc_auto/p.jpg)" aria-label="Extras: Spitzkoppe at sunset"><span class="sh"></span><span class="lb">Extras</span></a>
+</div>
+</div></section><section class="before" id="before"><div class="before-in">
+<div class="before-top">
+<div><h2>Before you <span>go</span></h2><p class="sub">Sort these out at home, so nothing stops you at the airport or the border.</p></div>
+<div class="before-photo" role="img" aria-label="An open gravel road leading towards the mountains"></div>
+</div>
+<div class="bcards">
+<div class="bcard"><div class="t">Visa</div><div class="b">Most visitors need a visa. See our <a href="#visas">visa section</a> above, and apply online before you fly.</div></div>
+<div class="bcard"><div class="t">Money &amp; ATMs</div><div class="b">The Namibian dollar equals the South African rand, and rands are accepted everywhere. Cards work in towns, but carry cash for remote fuel stops and campsites. Draw cash in the bigger towns: ATMs are hard to find in remote areas and can run empty.</div></div>
+<div class="bcard"><div class="t">Health</div><div class="b">Malaria is a risk in the north and north-east, most of all in the rainy season. See a travel clinic six to eight weeks before you leave.</div></div>
+<div class="bcard"><div class="t">Borders</div><div class="b">Driving into Botswana or Zambia? You need a written cross-border letter from your rental company, and there are extra fees at the border.</div></div>
+</div>
+<div class="visa-cta"><a class="btn" href="#before">Read the full before-you-go guide &rarr;</a><span class="note">Rules change. Last checked November 2026.</span></div>
+</div></section><section class="connect" id="connect"><div class="connect-in">
+<div class="connect-photo" role="img" aria-label="Spitzkoppe under the night sky, far from any signal"></div>
+<div class="connect-main">
+<div><h2>Phone &amp; <span>internet</span></h2><p class="sub">Don&rsquo;t count on being connected. Plan for long stretches with no signal at all.</p></div>
+<div class="car-cards">
+<div class="ccard"><div class="t">Buy a local SIM</div><div class="b">Get a local SIM card at the airport when you land. You need your passport, and expect a long queue at the shop.</div></div>
+<div class="ccard"><div class="t">Travel eSIMs</div><div class="b">Many travel eSIMs don&rsquo;t work properly in Namibia. Don&rsquo;t rely on one: a local SIM is the safer choice.</div></div>
+<div class="ccard"><div class="t">Dead spots</div><div class="b">There are many places with no phone signal at all. Download offline maps and tell someone your route for the day.</div></div>
+<div class="ccard"><div class="t">No Starlink</div><div class="b">Starlink is not licensed in Namibia, so you can&rsquo;t use it here. Don&rsquo;t pack a terminal.</div></div>
+</div>
+<div><a class="btn" href="#connect">Read our guide to staying connected &rarr;</a></div>
+</div>
+</div></section><section class="camp" id="camping"><div class="camp-in">
+<div><h2>Camping or <span>lodges?</span></h2><p class="sub">Both are a great way to see Namibia. Here is what to know before you choose.</p></div>
+<div class="opts">
+<div class="opt"><div class="ph" role="img" aria-label="A campsite with a fire pit" style="background-image:url(https://static.wixstatic.com/media/d1ddad_759d6322e30a42e494e366ec5202c538~mv2.jpg);background-position:center 60%"></div><div class="bd"><div class="t">Camping</div><div class="i">Sleep under the stars in a rooftop tent or ground tent.</div><div class="pl"><div><span class="p">+</span><span>More freedom, and it costs less.</span></div><div><span class="p">+</span><span>Most campsites have ablutions and a braai area.</span></div><div><span class="w">!</span><span>Nights get very cold in winter. Pack warm sleeping bags.</span></div><div><span class="w">!</span><span>Set up camp before dark, and plan time to pack up every morning.</span></div><div><span class="w">!</span><span>Popular campsites fill up months ahead. Book early.</span></div></div></div></div>
+<div class="opt"><div class="ph" role="img" aria-label="A lodge courtyard" style="background-image:url(https://static.wixstatic.com/media/d1ddad_86a6da0257ea4a5cafed6f766901ba30~mv2.jpg)"></div><div class="bd"><div class="t">Lodges &amp; guesthouses</div><div class="i">A proper bed, a shower and often dinner waiting.</div><div class="pl"><div><span class="p">+</span><span>Comfortable after long driving days.</span></div><div><span class="p">+</span><span>No setting up or packing up, so you have more time to explore.</span></div><div><span class="w">!</span><span>Costs more, especially in peak season.</span></div><div><span class="w">!</span><span>Some lodges are far off the main road. Check the last stretch.</span></div><div><span class="w">!</span><span>The best lodges book out early. Book as soon as your dates are fixed.</span></div></div></div></div>
+</div>
+<div class="mix"><b>Mix both.</b> Many travellers camp at the most scenic spots and stay in lodges or guesthouses in the towns.</div>
+<div><a class="btn" href="#camping">See where to stay &rarr;</a></div>
+</div></section><section class="stay" id="stay"><div class="stay-in">
+<div><h2>Where to <span>stay</span></h2><p class="sub">Every free road trip plan lists our recommended places to stay. Choose a region to see more options, from camping to luxury lodges.</p></div>
+<div class="rtiles">
+<a class="rtile" href="#stay" style="background-image:url(https://static.wixstatic.com/media/d1ddad_2d9b259050504b95b55fb5813fd7d32d~mv2.jpeg/v1/fill/w_600,h_500,al_c,q_80,enc_auto/r.jpg)" aria-label="Central Namibia: Spreetshoogte Pass"><span class="sh"></span><span class="lb">Central Namibia</span></a>
+<a class="rtile" href="#stay" style="background-image:url(https://static.wixstatic.com/media/d1ddad_343e0040ffb94faca7d630a36a73f2e2~mv2.jpeg/v1/fill/w_600,h_500,al_c,q_80,enc_auto/r.jpg)" aria-label="Southern Namibia: Inside a house at Kolmanskop"><span class="sh"></span><span class="lb">Southern Namibia</span></a>
+<a class="rtile" href="#stay" style="background-image:url(https://static.wixstatic.com/media/d1ddad_5bbcb65064d3479ebc5496cf13bb9c6c~mv2.jpeg/v1/fill/w_600,h_500,al_c,q_80,enc_auto/r.jpg)" aria-label="Western Namibia: Historic building in Swakopmund"><span class="sh"></span><span class="lb">Western Namibia</span></a>
+<a class="rtile" href="#stay" style="background-image:url(https://static.wixstatic.com/media/d1ddad_9b21366f53394a92bc89617bca482e02~mv2.jpeg/v1/fill/w_600,h_500,al_c,q_80,enc_auto/r.jpg)" aria-label="Northern Namibia: Springbok in Etosha"><span class="sh"></span><span class="lb">Northern Namibia</span></a>
+<a class="rtile" href="#stay" style="background-image:url(https://static.wixstatic.com/media/d1ddad_ad238c95a7874f43ae71cd5bbe09d913~mv2.jpeg/v1/fill/w_600,h_500,al_c,q_80,enc_auto/r.jpg)" aria-label="North Eastern Namibia: Elephants in the Zambezi region"><span class="sh"></span><span class="lb">North Eastern Namibia</span></a>
+</div>
+</div></section><section class="towns" id="eat"><div class="towns-in">
+<div><h2>Where to <span>eat</span></h2><p class="sub">Our free road trip plans cover where to eat on every route. Choose a town to see our recommended restaurants.</p></div>
+<div class="ttiles">
+<a class="ttile" href="#eat" style="background-image:url(https://static.wixstatic.com/media/d1ddad_729975bccffb4ca882972b175b9cc000~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Windhoek</span></a>
+<a class="ttile" href="#eat" style="background-image:url(https://static.wixstatic.com/media/d1ddad_35b8c8963a1d49a0b0e387602b8fd98f~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Swakopmund</span></a>
+<a class="ttile" href="#eat" style="background-image:url(https://static.wixstatic.com/media/d1ddad_74d93dc9271d4b849e5db0df4154e273~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Walvis Bay</span></a>
+<a class="ttile" href="#eat" style="background-image:url(https://static.wixstatic.com/media/d1ddad_f91af4147f444e38b26b48775ccad09e~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">L&uuml;deritz</span></a>
+<a class="ttile" href="#eat" style="background-image:url(https://static.wixstatic.com/media/d1ddad_c58c1b59f7c2422ead51dc00ad8befd0~mv2.jpg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Otjiwarongo</span></a>
+<a class="ttile" href="#eat" style="background-image:url(https://static.wixstatic.com/media/d1ddad_2bb7446481b0415085092bd40fe7e1c4~mv2.jpg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Outjo</span></a>
+</div>
+</div></section><section class="towns cont" id="shop"><div class="towns-in">
+<div><h2>Where to <span>shop</span></h2><p class="sub">The best places in the main towns for groceries, liquor, pharmacies and souvenirs. Choose a town.</p></div>
+<div class="ttiles">
+<a class="ttile" href="#shop" style="background-image:url(https://static.wixstatic.com/media/d1ddad_729975bccffb4ca882972b175b9cc000~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Windhoek</span></a>
+<a class="ttile" href="#shop" style="background-image:url(https://static.wixstatic.com/media/d1ddad_8dfa25aa873c4e4d992d7d59fca0da45~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Swakopmund</span></a>
+<a class="ttile" href="#shop" style="background-image:url(https://static.wixstatic.com/media/d1ddad_74d93dc9271d4b849e5db0df4154e273~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Walvis Bay</span></a>
+<a class="ttile" href="#shop" style="background-image:url(https://static.wixstatic.com/media/d1ddad_9d6f1663a8114446b695f79f3377efc1~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">L&uuml;deritz</span></a>
+<a class="ttile" href="#shop" style="background-image:url(https://static.wixstatic.com/media/d1ddad_c58c1b59f7c2422ead51dc00ad8befd0~mv2.jpg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Otjiwarongo</span></a>
+<a class="ttile" href="#shop" style="background-image:url(https://static.wixstatic.com/media/d1ddad_2bb7446481b0415085092bd40fe7e1c4~mv2.jpg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Outjo</span></a>
+</div>
+</div></section>
+<section class="towns band" id="do"><div class="towns-in">
+<div><h2>What to <span>do</span></h2><p class="sub">Activities are included in every free road trip plan. Or choose a town to see the best things to do there.</p></div>
+<div class="ttiles">
+<a class="ttile" href="#do" style="background-image:url(https://static.wixstatic.com/media/d1ddad_729975bccffb4ca882972b175b9cc000~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Windhoek</span></a>
+<a class="ttile" href="#do" style="background-image:url(https://static.wixstatic.com/media/d1ddad_99abb48266ed43f6ba6b1f6360409ae0~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Swakopmund</span></a>
+<a class="ttile" href="#do" style="background-image:url(https://static.wixstatic.com/media/d1ddad_74d93dc9271d4b849e5db0df4154e273~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Walvis Bay</span></a>
+<a class="ttile" href="#do" style="background-image:url(https://static.wixstatic.com/media/d1ddad_ecbb5ed079c04309be48353d04b0f9ba~mv2.jpeg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">L&uuml;deritz</span></a>
+<a class="ttile" href="#do" style="background-image:url(https://static.wixstatic.com/media/d1ddad_c58c1b59f7c2422ead51dc00ad8befd0~mv2.jpg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Otjiwarongo</span></a>
+<a class="ttile" href="#do" style="background-image:url(https://static.wixstatic.com/media/d1ddad_2bb7446481b0415085092bd40fe7e1c4~mv2.jpg/v1/fill/w_520,h_420,al_c,q_80,enc_auto/t.jpg)"><span class="sh"></span><span class="lb">Outjo</span></a>
+</div>
+</div></section><footer class="foot"><div class="foot-in">
+<img src="logo.png" alt="Road2Namibia" width="230" height="66">
+<div class="tl">Free, well-paced self-drive road trips through Namibia.</div>
+</div>
+<div class="cr">&copy; 2026 Road2Namibia. All rights reserved. Photos: Adobe Stock.</div>
+</footer></body>
+</html>
