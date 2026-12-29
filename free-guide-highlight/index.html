@@ -1607,5 +1607,9 @@ page.querySelector('.mapsvg').addEventListener('click',function(){if(cur)close()
 <script>
 (function(){[].forEach.call(document.querySelectorAll(".sleep"),function(s){var bs=s.querySelectorAll(".tabs button");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-selected",on);s.querySelector("#tp-"+x.dataset.t+"-"+s.id).hidden=!on;});});});var d=s.querySelector(".tabs button.on")||bs[0];if(d)d.click();});})();
 </script>
+<style id="h2-nowrap">.page.sleep h2{white-space:nowrap!important}</style>
+<script id="h2-fit">(function(){function fit(){document.querySelectorAll('.page.sleep h2').forEach(function(h){h.style.fontSize='';var lim=h.parentElement.clientWidth*0.92,fs=parseFloat(getComputedStyle(h).fontSize),n=0,r=document.createRange();function w(){r.selectNodeContents(h);return r.getBoundingClientRect().width}
+while(w()>lim&&fs>8&&n++<80){fs-=0.5;h.style.fontSize=fs+'px';}})}
+window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();</script>
 </body>
 </html>

@@ -745,5 +745,6 @@ function fit(){document.querySelectorAll('.slp-grid .page h2').forEach(function(
 while(w()>lim&&fs>14&&n++<60){fs-=1;h.style.fontSize=fs+'px';}})}
 function init(){document.querySelectorAll('.slp-grid .sleep').forEach(function(s){var tp=s.querySelectorAll('.tp');if(tp.length>1){var on=s.querySelector('.tabs button.on');var pre=on?'tp-'+on.dataset.t+'-':tp[0].id;tp.forEach(function(p){p.hidden=on?(p.id.indexOf(pre)!==0):(p!==tp[0])})}})}
 init();window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();</script>
+<style id="h2-nowrap">.page.sleep h2{white-space:nowrap!important}</style>
 </body>
 </html>
