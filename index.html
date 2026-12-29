@@ -247,6 +247,11 @@ h1 span{color:#CE8843}
 .tile.cv .cvimg.fr::before,.tile.cv .cvimg.fr::after{content:"";position:absolute;left:50%;width:12.5cqw;height:12.5cqw;margin-left:-6.25cqw;border-radius:50%;background:#fff;z-index:2}
 .tile.cv .cvimg.fr::before{top:-2.95cqw}
 .tile.cv .cvimg.fr::after{bottom:-2.95cqw}
+.ghi-in{max-width:1100px;margin:0 auto}
+.gi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;justify-content:center}
+.gi-item{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.gi-item img{width:100%;max-width:340px;height:auto;border-radius:6px;box-shadow:0 14px 34px rgba(92,46,20,.22)}
+.gi-item figcaption{font-family:'Gaegu','Nunito',cursive;font-weight:700;font-size:26px;line-height:1.15;color:#8B5E3C;max-width:300px}
 @media (max-width:700px){.tile.cv{min-height:0;padding:0;border-radius:0}.tile.cv .cap b{font-size:20px}.tile.cv .cap span{font-size:15px}.tile.cv .cvp strong{font-size:17px}.tile.cv .cvp i{font-size:13px}.tile.cv .cvt{font-size:11px}
 .pbody .t{font-size:36px}
 .ghinside{padding:16px 20px 48px}
@@ -343,7 +348,7 @@ h1 span{color:#CE8843}
  h1{font-size:40px;line-height:1.06}
 }
 </style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap" rel="stylesheet"></head>
 <body>
 <header class="nav"><div class="nav-in">
 <a href="/"><img src="logo.png" alt="Road2Namibia home" width="176" height="51"></a>
@@ -363,7 +368,9 @@ h1 span{color:#CE8843}
 <div class="gh-btns"><a class="textlink" href="/free-guide/">Read it online</a></div>
 </div>
 </div></section>
-<section class="ghinside"><div class="ghi-in"><img class="guide-mock" src="https://static.wixstatic.com/media/d1ddad_4d83944c26ac48dfb283b161c84dc4f3~mv2.png/v1/fit/w_1620,h_954,q_90,enc_auto/guide.png" alt="Inside the free guide: day-by-day itinerary, booking links to places to stay, fuel station distances and an offline route map" width="810" height="477" loading="lazy"></div></section>
+<section class="ghinside"><div class="ghi-in"><div class="gi-grid">
+<figure class="gi-item"><img src="img/inside-day.jpg" alt="A day page from the guide: Day 6, visit to L&uuml;deritz and Kolmanskop, with distance, drive time and roads" width="691" height="1228" loading="lazy"><figcaption>Day to day itinerary with distance, drive time and exact roads to take</figcaption></figure>
+</div></div></section>
 <div class="gh-band" aria-hidden="true"></div>
 <section class="trips" id="trips"><div class="trips-in">
 <div><h2>Free road trip plans</h2><p class="sub">A rushed or unrealistic plan can turn your dream holiday into a stressful one. Get a self-drive trip plan that works.</p></div>
