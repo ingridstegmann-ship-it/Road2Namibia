@@ -730,7 +730,10 @@ h1 span{color:#CE8843}
 <div class="tl">Free, well-paced self-drive road trips through Namibia.</div>
 </div>
 <div class="cr">&copy; 2026 Road2Namibia. All rights reserved. Photos: Adobe Stock.</div>
-</footer><script>(function(){function fit(){document.querySelectorAll('.slp-grid .page h2').forEach(function(h){h.style.fontSize='';var lim=h.parentElement.clientWidth*0.92,fs=parseFloat(getComputedStyle(h).fontSize),n=0;while(h.scrollWidth>lim&&fs>14&&n++<60){fs-=1;h.style.fontSize=fs+'px';}})}
-window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();</script>
+</footer><script>(function(){
+function fit(){document.querySelectorAll('.slp-grid .page h2').forEach(function(h){h.style.fontSize='';var lim=h.parentElement.clientWidth*0.92,fs=parseFloat(getComputedStyle(h).fontSize),n=0,r=document.createRange();function w(){r.selectNodeContents(h);return r.getBoundingClientRect().width}
+while(w()>lim&&fs>14&&n++<60){fs-=1;h.style.fontSize=fs+'px';}})}
+function init(){document.querySelectorAll('.slp-grid .sleep').forEach(function(s){var tp=s.querySelectorAll('.tp');if(tp.length>1){var on=s.querySelector('.tabs button.on');var id=on?'tp-'+on.dataset.t+'-'+s.id:tp[0].id;tp.forEach(function(p){p.hidden=(p.id!==id)})}})}
+init();window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);})();</script>
 </body>
 </html>
