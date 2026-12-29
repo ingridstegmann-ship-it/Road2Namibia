@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>See Namibia | Road2Namibia</title>
+<meta name="description" content="Photos of the places along our Namibia self-drive routes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&family=Nunito+Sans:wght@400;500;600;700&family=Italiana&family=Marcellus&display=swap&family=Gaegu:wght@400;700&family=Raleway:wght@600;700;800" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FCFBFA;color:#5C2E14;font-family:'Nunito Sans',system-ui,sans-serif}
+a{color:#AC5A23}
+.nav{padding:0 24px;border-bottom:1px solid #E8D8BC;background:#FCFBFA}
+.nav-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0}
+.nav-in img{width:176px;height:auto;display:block}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500;flex-wrap:wrap}
+.links a{color:#5C2E14;text-decoration:none}
+.links a:hover{color:#AC5A23}
+.hero{position:relative;color:#FBF4E6;padding:0 24px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_3a56606667834cbb9383f87de09e7a4f~mv2.jpeg/v1/fill/w_2400,h_806,al_c,q_80,enc_auto/hero.jpg) center 55%/cover no-repeat}
+.haze{position:absolute;inset:0;background:rgba(60,30,12,.42)}
+.hero-in{position:relative;max-width:1200px;margin:0 auto;padding:150px 0}
+h1{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:76px;line-height:1.02;letter-spacing:-.035em;max-width:900px}
+h1 span{color:#CE8843}
+.trips{padding:0 24px}
+.trips-in{max-width:1200px;margin:0 auto;padding:88px 0 96px;display:flex;flex-direction:column;gap:32px}
+.trips h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.trips .sub{margin:10px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;border-radius:26px;min-height:340px;background:#5C2E14 center/cover no-repeat;color:#FBF4E6;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;transition:transform .2s}
+.tile:hover{transform:translateY(-4px)}
+.tile .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.92) 0%,rgba(60,30,12,.35) 55%,rgba(60,30,12,.05) 100%)}
+.tile .txt{position:relative;display:flex;flex-direction:column;gap:6px}
+.tile .n{font-family:'Nunito',sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-.03em}
+.tile .d{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.tile .c{font-family:'Nunito',sans-serif;font-weight:800;font-size:20px;line-height:1.2;color:#FBF4E6}
+.tile .go{font-weight:800;font-size:15px;color:#EBA67A;margin-top:6px}
+.guide{padding:0 24px}
+.guide-in{max-width:1200px;margin:0 auto;padding:0 0 96px}
+.guide-card{background:#FCFBFA;border:1px solid #E8D8BC;border-radius:32px;padding:56px 40px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.guide-logo{width:300px;height:auto;display:block}
+.guide h3{margin:8px 0 0;font-family:'Nunito',sans-serif;font-weight:800;font-size:52px;line-height:1.05;letter-spacing:-.025em;color:#5C2E14}
+.guide .len{font-size:18px;font-weight:700;color:#6A4A38}
+.guide .lead{margin:0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}
+.guide-mock{width:100%;max-width:900px;height:auto;display:block;margin-top:8px}
+.guide-btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:6px}
+.btn{display:inline-block;background:#CE8843;color:#5C2E14;font-family:'Nunito',sans-serif;font-weight:800;font-size:19px;padding:17px 34px;border-radius:999px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#D9995A}
+.textlink{font-weight:800;font-size:16px;color:#AC5A23;text-decoration:none}
+.visa{padding:0 24px}
+.visa-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:32px}
+.visa-top{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.visa h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.visa h2 span{color:#CE8843}
+.visa .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38}
+.visa-photo{border-radius:26px;min-height:380px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_c8f666adc95845fbb639c6db196b7457~mv2.jpeg/v1/fill/w_1200,h_840,al_c,q_80,enc_auto/solitaire.jpg) center/cover no-repeat}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.step{background:#FBF4E6;border:1px solid #E8D8BC;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.step .num{width:52px;height:52px;border-radius:16px;background:#CE8843;color:#5C2E14;font-family:'Nunito',sans-serif;font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center}
+.step .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}
+.step .b{font-size:16px;line-height:1.6;color:#6A4A38}
+.visa-row{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}
+.fees{flex:1 1 520px;background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.fees .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}
+.fee-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;font-size:15px;line-height:1.5}
+.fee-grid div{padding:12px 0;border-bottom:1px solid #EFE0C4}
+.fee-grid .h{padding:10px 0;border-bottom:2px solid #EFE0C4;font-weight:800;color:#AC5A23}
+.fee-grid .r{font-weight:700}
+.fee-grid .last{border-bottom:0}
+.note{font-size:14px;color:#7A5A47}
+.tip{flex:1 1 340px;background:#FBF4E6;border:1px solid #E8D8BC;border-left:5px solid #CE8843;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.tip .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.tip .b{font-size:16px;line-height:1.6}
+.visa-cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.safety{position:relative;padding:0 24px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_966216789e8e4e539c8680cfb19f1642~mv2.jpeg/v1/fill/w_2400,h_1600,al_c,q_80,enc_auto/dunes.jpg) center 40%/cover no-repeat;color:#FBF4E6}
+.safety .haze2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,30,12,.5) 0%,rgba(60,30,12,.25) 45%,rgba(60,30,12,.55) 100%)}
+.safety-in{position:relative;max-width:1200px;margin:0 auto;padding:120px 0;display:flex;flex-direction:column;gap:40px}
+.safety h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em}
+.safety h2 span{color:#CE8843}
+.safety .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#F3E6CE;max-width:680px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.rule{background:rgba(60,30,12,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(251,244,230,.25);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.rule .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px;color:#EBA67A}
+.rule .b{font-size:16px;line-height:1.6;color:#F3E6CE}.car{padding:0 24px}
+.car-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.car-main{flex:1.15 1 520px;display:flex;flex-direction:column;gap:28px}
+.car h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.car h2 span{color:#CE8843}
+.car .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}
+.car-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ccard{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.ccard .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px;color:#AC5A23}
+.ccard .b{font-size:16px;line-height:1.6}
+.car-photo{flex:.85 1 360px;min-height:520px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_6f297332e57d4435a4d3cbc0215b115e~mv2.png/v1/fill/w_900,h_1170,al_c,q_80,enc_auto/4x4-track.jpg) center/cover no-repeat}.partner{padding:0 24px}
+.partner-in{max-width:1200px;margin:0 auto;padding:0 0 96px}
+.plabel{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A47;font-weight:700;margin-bottom:10px}
+.pcard{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:28px;overflow:hidden;display:flex;flex-wrap:wrap;align-items:stretch}
+.pimg{flex:1.5 1 520px;max-width:682px;display:flex;align-items:center;line-height:0;background:#FCFBFA}
+.pimg img{width:100%;height:auto;display:block}
+.pbody{flex:1 1 320px;padding:32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pbody .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.pbody .b{font-size:17px;line-height:1.6;color:#6A4A38}
+.pcontact{display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
+.pcontact b{color:#AC5A23}
+.pcontact a{color:#5C2E14}.when{padding:0 24px;background:#FBF4E6}
+.when-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:36px}
+.when h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.when h2 span{color:#CE8843}
+.when .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.season{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.season .ph{height:150px;background:#5C2E14 center/cover no-repeat}
+.season .bd{padding:22px;display:flex;flex-direction:column;gap:8px}
+.season .m{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#AC5A23;font-weight:800}
+.season .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.season .b{font-size:15px;line-height:1.6;color:#6A4A38}
+.coast{font-size:15px;line-height:1.6;color:#6A4A38}
+.coast b{color:#5C2E14}.take{padding:0 24px}
+.take-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.take-top{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.take-intro{flex:1.1 1 480px;display:flex;flex-direction:column;gap:16px}
+.take h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.take h2 span{color:#CE8843}
+.take .sub{margin:0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:600px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.badge{font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:8px 16px;border-radius:999px}
+.badge.a{background:#CE8843;color:#5C2E14}
+.badge.d{background:#5C2E14;color:#FBF4E6}
+.tagline{font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#AC5A23}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700}
+.van{flex:.9 1 380px;height:320px;border-radius:26px;background:url(https://static.wixstatic.com/media/d1ddad_6a9869b660514b538bfd089f9ca6fd5d~mv2.png/v1/fit/w_1200,h_600,q_90/van.png) center 82%/80% auto no-repeat,#5C2E14 url(https://static.wixstatic.com/media/d1ddad_6918e6db23f9441ebee41ff20158ed52~mv2.jpeg/v1/fill/w_1000,h_700,al_c,q_85,enc_auto/bg.jpg) center/cover no-repeat}.van{position:relative;height:440px;background-position:center 98%,center!important;background-size:68% auto,cover!important}.van .vt{position:absolute;left:4%;top:5%;width:62%;font-family:Gaegu,"Patrick Hand",cursive;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.5);line-height:1.1}.van .vt b{display:block;font-size:30px;font-weight:700;margin-bottom:6px}.van .vt span{display:block;font-size:22px;font-weight:700}.van .va{position:absolute;left:62%;top:4%;width:12%;height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.take-mid{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.mosaic{flex:1 1 420px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:260px 220px;gap:12px}
+.mo{position:relative;border-radius:20px;overflow:hidden;background:#5C2E14 center/cover no-repeat}
+.mo.wide{grid-column:1/3}
+.mo span{position:absolute;left:12px;bottom:12px;background:rgba(60,30,12,.75);color:#FBF4E6;font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px}
+.itin{flex:1 1 460px;background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;padding:12px 26px;display:flex;flex-direction:column}
+.itin .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px;padding:12px 0 4px}
+.day{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #EFE0C4}
+.day:last-child{border-bottom:0}
+.day .dn{flex:none;min-width:84px;background:#5C2E14;color:#FBF4E6;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;padding:6px 10px;border-radius:8px;text-align:center}
+.day .dt{font-family:'Nunito',sans-serif;font-weight:800;font-size:17px}
+.day .dd{font-size:14px;color:#6A4A38}
+.day .ds{font-size:14px;font-weight:700;color:#AC5A23}
+.take-cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.take-cta .note a{color:#5C2E14}.pack{padding:0 24px}
+.pack-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:32px}
+.pack h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.pack h2 span{color:#CE8843}
+.pack .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.ptiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ptile{position:relative;overflow:hidden;height:240px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.ptile:hover{transform:translateY(-4px)}
+.ptile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.ptile .lb{position:absolute;left:18px;bottom:16px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}.before{padding:0 24px}
+.before-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:36px}
+.before-top{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.before h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.before h2 span{color:#CE8843}
+.before .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38}
+.before-photo{border-radius:26px;min-height:340px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_e3104d7730c1475ea129a7b84cc01023~mv2.jpeg/v1/fill/w_1200,h_760,al_c,q_80,enc_auto/road.jpg) center/cover no-repeat}
+.bcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.bcard{background:#FFFFFF;border:1px solid #E8D8BC;border-top:5px solid #CE8843;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.bcard .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.bcard .b{font-size:16px;line-height:1.6;color:#6A4A38}
+.bcard .b a{color:#AC5A23;font-weight:700}.connect{padding:0 24px;background:#FBF4E6}
+.connect-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.connect-photo{flex:.85 1 360px;min-height:520px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_3e2b12fd88314e869cf275427dca379e~mv2.jpeg/v1/fill/w_1000,h_1300,al_c,q_80,enc_auto/spitzkoppe.jpg) center/cover no-repeat}
+.connect-main{flex:1.15 1 520px;display:flex;flex-direction:column;gap:28px}
+.connect h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.connect h2 span{color:#CE8843}
+.connect .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}.camp{padding:0 24px}
+.camp-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.camp h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.camp h2 span{color:#CE8843}
+.camp .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.opt{background:#FBF4E6;border:1px solid #E8D8BC;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.opt .ph{height:300px;background:#5C2E14 center/cover no-repeat}
+.opt .bd{padding:28px;display:flex;flex-direction:column;gap:14px}
+.opt .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:30px;letter-spacing:-.01em}
+.opt .i{font-size:17px;line-height:1.6;color:#6A4A38}
+.pl{display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.55}
+.pl div{display:flex;gap:10px}
+.pl .p{color:#CE8843;font-weight:900}
+.pl .w{color:#AC5A23;font-weight:900}
+.mix{background:#FFFFFF;border:1px solid #E8D8BC;border-left:5px solid #CE8843;border-radius:20px;padding:22px 26px;font-size:17px;line-height:1.6}
+.mix b{font-family:'Nunito',sans-serif;font-size:19px}.stay{padding:0 24px;background:#FBF4E6}
+.stay-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.stay h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.stay h2 span{color:#CE8843}
+.stay .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.rtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.rtile{position:relative;overflow:hidden;height:200px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.rtile:hover{transform:translateY(-4px)}
+.rtile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.rtile .lb{position:absolute;left:16px;right:16px;bottom:14px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:20px;line-height:1.15}.towns{padding:0 24px}
+.towns-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.towns h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.towns h2 span{color:#CE8843}
+.towns .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.ttiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.ttile{position:relative;overflow:hidden;height:170px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.ttile:hover{transform:translateY(-4px)}
+.ttile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.ttile .lb{position:absolute;left:16px;bottom:14px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:20px}
+.ttile.nophoto .sh{display:none}
+.ttile.nophoto .lb{color:#5C2E14}.towns.band{background:#FBF4E6}
+.towns.cont .towns-in{padding-top:0}.foot{background:#5C2E14;border-top:1px solid #7A4A2E;color:#EBD9BC;padding:48px 24px 28px}
+.foot-in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
+.foot-in img{width:230px;height:auto;display:block;box-sizing:border-box;background:#FBF4E6;padding:12px 18px;border-radius:16px}
+.foot .tl{font-size:15px;line-height:1.55;max-width:360px}
+.foot .cr{max-width:1200px;margin:24px auto 0;border-top:1px solid #7A4A2E;padding-top:18px;font-size:13px}.ghero{position:relative;padding:36px 24px 20px;background:#FCFBFA}
+.gh-band{height:64px;background:#CE8843}
+.gh-in{position:relative;max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:48px}
+.gh-pic{position:relative;flex:0 0 400px}
+.gh-tablet{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 28px rgba(92,46,20,.28))}
+.gh-badge{position:absolute;left:-18px;bottom:70px;width:140px;height:140px;display:flex;align-items:center;justify-content:center;background:#F2CC6B;clip-path:polygon(100.0% 50.0%,92.5% 56.7%,97.6% 65.5%,88.3% 69.5%,90.5% 79.4%,80.4% 80.4%,79.4% 90.5%,69.5% 88.3%,65.5% 97.6%,56.7% 92.5%,50.0% 100.0%,43.3% 92.5%,34.5% 97.6%,30.5% 88.3%,20.6% 90.5%,19.6% 80.4%,9.5% 79.4%,11.7% 69.5%,2.4% 65.5%,7.5% 56.7%,0.0% 50.0%,7.5% 43.3%,2.4% 34.5%,11.7% 30.5%,9.5% 20.6%,19.6% 19.6%,20.6% 9.5%,30.5% 11.7%,34.5% 2.4%,43.3% 7.5%,50.0% 0.0%,56.7% 7.5%,65.5% 2.4%,69.5% 11.7%,79.4% 9.5%,80.4% 19.6%,90.5% 20.6%,88.3% 30.5%,97.6% 34.5%,92.5% 43.3%);font-family:'Nunito',sans-serif;flex-direction:column;line-height:1;text-decoration:none;cursor:pointer;transition:transform .2s;font-weight:900;font-size:34px;letter-spacing:.02em;color:#5C2E14;transform:rotate(-8deg)}
+.gh-badge small{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.gh-badge:hover{transform:rotate(-8deg) scale(1.08)}
+.gh-txt{flex:1 1 440px;max-width:480px;margin-top:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.gh-logo{width:200px;height:auto;display:block}
+.gh-txt h3{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:52px;line-height:1.05;letter-spacing:-.025em;color:#5C2E14}
+.gh-txt h3 span{color:#CE8843}
+.gh-len{font-size:18px;font-weight:700;color:#6A4A38}
+.gh-lead{margin:0;font-size:22px;line-height:1.5;color:#6A4A38}
+.gh-pill{display:inline-block;background:#CE8843;color:#FCFBFA;font-family:'Nunito',sans-serif;font-weight:900;font-size:24px;padding:10px 30px;border-radius:999px}
+.gh-btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:4px}
+.ghinside{padding:0 24px 40px;background:#FCFBFA}
+.ghi-in{max-width:1000px;margin:0 auto}
+.ghi-in .guide-mock{margin:0 auto}
+.tile.cv{min-height:0;padding:0;background:none;overflow:visible;display:flex;flex-direction:column;gap:14px;color:#5C2E14}
+.tile.cv .cvimg{position:relative;display:block;aspect-ratio:1000/1414;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(92,46,20,.22);background:#EFE0C4}
+.tile.cv .cvimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tile.cv .cvt{position:absolute;left:0;right:0;top:7%;text-align:center;font-family:'Nunito',sans-serif;font-weight:700;font-size:15px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tile.cv .cvp{position:absolute;left:0;right:0;top:38%;text-align:center;color:#fff;padding:0 8%;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.tile.cv .cvp strong{display:block;font-family:'Nunito',sans-serif;font-weight:800;font-size:28px;line-height:1.1}
+.tile.cv .cvp i{display:block;font-style:normal;font-family:'Nunito',sans-serif;font-weight:700;font-size:18px;margin-top:8px}
+.tile.cv .cvband{position:absolute;left:3.3cqw;right:3.3cqw;top:14%;height:28%;background:rgba(212,186,158,.5);z-index:1}
+.tile.cv .cvgt{position:absolute;left:0;right:0;top:6.5%;text-align:center;color:#fff;font:4.4cqw 'Marcellus',Georgia,serif;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.3);z-index:1}
+.tile.cv .cvti{position:absolute;left:0;right:0;top:15%;text-align:center;color:#fff;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.2)}
+.tile.cv .cvti strong{display:block;font:400 13.4cqw/1 'Italiana',Georgia,serif}
+.tile.cv .cvti i{display:block;font:normal 6.4cqw 'Marcellus',Georgia,serif;margin-top:1.6cqw}
+.tile.cv .cvhl{position:absolute;left:3.3cqw;right:3.3cqw;top:42%;height:7.2%;background:#8B5A3C;color:#fff;font:3.5cqw 'Marcellus',Georgia,serif;letter-spacing:.02em;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.2cqw;z-index:1}
+.tile.cv .cap{display:flex;flex-direction:column;gap:2px}
+.tile.cv .cap b{font-family:'Nunito',sans-serif;font-weight:900;font-size:26px;line-height:1.1}
+.tile.cv .cap span{font-family:'Nunito',sans-serif;font-weight:800;font-size:19px}
+.tile.cv .cap em{font-style:normal;font-weight:800;font-size:15px;color:#AC5A23;margin-top:4px}
+.tile.cv:hover{transform:translateY(-4px)}
+.tile.cv .cvimg.fr{container-type:inline-size;background:#fff;box-shadow:0 14px 34px rgba(92,46,20,.22)}
+.tile.cv .cvimg.fr img{inset:3.3cqw;width:calc(100% - 6.6cqw);height:calc(100% - 6.6cqw);border-radius:2px}
+.tile.cv .cvimg.fr::before,.tile.cv .cvimg.fr::after{content:"";position:absolute;left:50%;width:12.5cqw;height:12.5cqw;margin-left:-6.25cqw;border-radius:50%;background:#fff;z-index:2}
+.tile.cv .cvimg.fr::before{top:-2.95cqw}
+.tile.cv .cvimg.fr::after{bottom:-2.95cqw}
+.ghi-in{max-width:1100px;margin:0 auto}
+.gi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;justify-content:center}
+.gi-item{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.gi-item img{width:100%;max-width:340px;height:auto;border-radius:6px;box-shadow:0 14px 34px rgba(92,46,20,.22)}
+.gi-item figcaption{font-family:inherit;font-weight:400;font-size:20px;line-height:1.5;color:#6A4A38;max-width:320px}
+.tile.cv .cap b i{font-style:normal;font-weight:700;font-size:17px;white-space:nowrap}
+@media (max-width:700px){.tile.cv .cap b i{display:block;font-size:14px;margin-top:2px}.tile.cv{min-height:0;padding:0;border-radius:0}.tile.cv .cap b{font-size:20px}.tile.cv .cap span{font-size:15px}.tile.cv .cvp strong{font-size:17px}.tile.cv .cvp i{font-size:13px}.tile.cv .cvt{font-size:11px}
+.pbody .t{font-size:36px}
+.ghinside{padding:16px 20px 48px}
+
+.ghero{padding:40px 20px 48px}
+.gh-band{height:72px}
+.gh-in{flex-direction:column;align-items:center;gap:32px}
+.gh-pic{flex:0 0 auto;width:78%;max-width:320px}
+.gh-badge{left:-14px;bottom:44px;width:104px;height:104px;font-size:26px}
+.gh-badge small{font-size:10px}
+.gh-txt{margin-top:0;max-width:none}
+.gh-logo{width:170px}
+.gh-txt h3{font-size:34px}
+.gh-lead{font-size:18px}
+
+ .towns-in{padding:64px 0;gap:24px}
+ .towns h2{font-size:36px}
+ .towns .sub{font-size:18px}
+ .ttiles{grid-template-columns:1fr 1fr;gap:12px}
+ .ttile{height:130px;border-radius:18px}
+ .ttile .lb{font-size:17px} .stay-in{padding:64px 0;gap:24px}
+ .stay h2{font-size:36px}
+ .stay .sub{font-size:18px}
+ .rtiles{grid-template-columns:1fr 1fr;gap:12px}
+ .rtile{height:150px;border-radius:18px}
+ .rtile .lb{font-size:17px} .camp-in{padding:64px 0;gap:24px}
+ .camp h2{font-size:36px}
+ .camp .sub{font-size:18px}
+ .opts{grid-template-columns:1fr}
+ .opt .ph{height:220px}
+ .opt .bd{padding:22px}
+ .opt .t{font-size:24px} .connect-in{padding:64px 0;gap:24px}
+ .connect-photo{min-height:240px;border-radius:20px;order:2}
+ .connect h2{font-size:36px}
+ .connect .sub{font-size:18px} .before-in{padding:0 0 64px;gap:24px}
+ .before-top{grid-template-columns:1fr;gap:22px}
+ .before h2{font-size:36px}
+ .before .sub{font-size:18px}
+ .before-photo{min-height:220px;border-radius:20px}
+ .bcard{padding:20px} .pack-in{padding:0 0 64px;gap:24px}
+ .pack h2{font-size:36px}
+ .pack .sub{font-size:18px}
+ .ptiles{grid-template-columns:1fr 1fr;gap:12px}
+ .ptile{height:160px;border-radius:18px}
+ .ptile .lb{font-size:19px;left:14px;bottom:12px} .take-in{padding:64px 0;gap:24px}
+ .take h2{font-size:36px}
+ .take .sub{font-size:18px}
+ .van{border-radius:20px}.van{height:330px!important}.van .vt{width:92%}.van .vt b{font-size:24px}.van .vt span{font-size:18px}.van .va{display:none}
+ .mosaic{grid-template-rows:180px 150px}
+ .itin{padding:8px 18px}
+ .day .dn{min-width:70px} .when-in{padding:64px 0;gap:24px}
+ .when h2{font-size:36px}
+ .when .sub{font-size:18px}
+ .seasons{grid-template-columns:1fr 1fr;gap:12px}
+ .season .ph{height:110px}
+ .season .bd{padding:16px}
+ .season .t{font-size:18px}
+ .season .b{font-size:14px} .partner-in{padding:0 0 64px}
+ .pimg{flex-basis:100%;max-width:none}
+ .pbody{padding:22px}
+ .pbody .t{font-size:24px} .car-in{padding:64px 0;gap:28px}
+ .car h2{font-size:36px}
+ .car .sub{font-size:18px}
+ .car-cards{grid-template-columns:1fr}
+ .ccard{padding:20px}
+ .car-photo{min-height:260px;border-radius:20px} .safety-in{padding:72px 0;gap:28px}
+ .safety h2{font-size:36px}
+ .safety .sub{font-size:18px}
+ .rules{grid-template-columns:1fr}
+ .rule{padding:20px} .visa-in{padding:0 0 64px;gap:24px}
+ .visa-top{grid-template-columns:1fr;gap:22px}
+ .visa h2{font-size:36px}
+ .visa .sub{font-size:18px}
+ .visa-photo{min-height:230px;border-radius:20px}
+ .steps{grid-template-columns:1fr}
+ .step{padding:22px}
+ .fees,.tip{padding:22px}
+ .fee-grid{font-size:13px} .guide-in{padding:0 0 64px}
+ .guide-card{padding:36px 20px;border-radius:24px}
+ .guide-logo{width:220px}
+ .guide h3{font-size:34px}
+ .guide .lead{font-size:18px}
+ .btn{font-size:17px;padding:15px 28px}
+ .trips-in{padding:56px 0 64px;gap:24px}
+ .trips h2{font-size:36px}
+ .trips .sub{font-size:18px}
+ .tiles{grid-template-columns:1fr 1fr;gap:14px}
+ .tile{min-height:210px;padding:18px;border-radius:20px}
+ .tile .n{font-size:44px}
+ .tile .d{font-size:18px}
+ .nav-in img{width:140px}
+ .links{gap:18px;font-size:14px}
+ .hero-in{padding:90px 0}
+ h1{font-size:40px;line-height:1.06}
+}
+</style>
+<style id="see-css">.see-h h1{font:800 clamp(36px,5vw,64px)/1.05 Nunito,sans-serif;color:#5C2E14;margin:0 0 10px}.see-h p{font-size:19px;color:#6A4A38;margin:0 0 24px;max-width:760px}
+.see-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px}.see-chips a{background:#fff;border:1.5px solid #EBA67A;color:#5C2E14;text-decoration:none;font-weight:700;font-size:15px;padding:7px 14px;border-radius:99px}.see-chips a:hover{background:#FBF4E6}
+.see-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:26px;align-items:start}
+.see-grid .page{width:100%!important;max-width:520px;height:auto!important;aspect-ratio:9/16;margin:0 auto;border-radius:18px;box-shadow:0 8px 28px rgba(60,35,20,.2);scroll-margin-top:90px;position:relative;overflow:hidden;container-type:inline-size;font-family:Raleway,system-ui,sans-serif}.see-grid{--brown:#3b2417;--panel:rgba(214,187,163,.78); --display:'The Seasons','Italiana',Georgia,serif;}
+.see-grid *{box-sizing:border-box;margin:0;padding:0}
+.page{scroll-snap-align:start;position:relative;z-index:1;box-shadow:0 0 60px rgba(60,35,20,.25);container-type:inline-size;width:min(100vw, calc(100vh * 9 / 16));aspect-ratio:9/16;overflow:hidden;background:linear-gradient(#5b8ac8 0%,#8fb0dc 38%,#e2a56c 60%,#e9cfa6 100%);color:#fff;font-family:'Raleway',system-ui,sans-serif;}
+.sleep{background:#f4f4f4;color:#3b2417}
+.sleep h2{position:absolute;left:0;right:0;top:9cqw;text-align:center;font-family:var(--display);font-weight:400;font-size:12cqw;line-height:1;color:#3b2417}
+.sleep .sub{position:absolute;left:0;right:0;top:25cqw;text-align:center;font-family:'Marcellus',Georgia,serif;font-size:3.6cqw;letter-spacing:.03em}
+.sleep .tabs{position:absolute;left:4cqw;right:4cqw;top:35cqw;display:flex;gap:1.6cqw}
+.sleep .tabs button{flex:1;border:.35cqw solid #9e624c;background:transparent;color:#9e624c;font-family:'Marcellus',Georgia,serif;font-size:3.3cqw;line-height:1.15;padding:2.4cqw 1cqw;border-radius:7cqw;cursor:pointer}
+.sleep .tabs button.on{background:#9e624c;color:#fff}
+.sleep .body{position:absolute;left:4cqw;right:4cqw;top:52cqw}
+.sleep .tp h3{display:none;font-family:var(--display);font-weight:400;font-size:6cqw;margin-bottom:2cqw;color:#9a5f4a}
+.sleep .grid{display:grid;grid-template-columns:1fr 1fr;gap:6cqw 3.5cqw}
+.sleep .card{display:block;text-decoration:none;color:inherit;text-align:center}
+.sleep .card img{display:block;width:100%;aspect-ratio:510/436;object-fit:cover;border-radius:3.2cqw}
+.sleep .nm{display:block;font-family:'Raleway',system-ui,sans-serif;font-weight:500;font-size:3.5cqw;line-height:1.25;margin:2cqw 0 1.6cqw;min-height:4.4cqw}
+.sleep .bk{display:inline-block;background:#ff9248;color:#fff;font-family:'Raleway',system-ui,sans-serif;font-weight:700;font-size:2.9cqw;letter-spacing:.06em;text-transform:uppercase;padding:1.3cqw 3.6cqw;border-radius:4cqw}
+.sleep .bk i{font-style:normal;margin-left:.8cqw}
+.sleep .fl{position:absolute;left:4cqw;right:0;bottom:3cqw;height:.5cqw;background:#9e624c}
+.sleep .pg{position:absolute;right:0;bottom:0;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw}
+.page.shop>h2{left:0!important;right:0!important;width:100%!important;text-align:center!important}
+.sleep .ph{display:block;width:100%;aspect-ratio:510/436;border-radius:3.2cqw;background:#efe0c4}
+.sleep .cred{position:absolute;left:4cqw;right:4cqw;bottom:9cqw;margin:0;text-align:center;font-size:2.1cqw;line-height:1.3;color:#5C2E14;opacity:.75}
+.sleep .fill{margin:4cqw 0 0;height:80cqw;border-radius:4cqw;overflow:hidden}
+.sleep .fill img{width:100%;height:100%;object-fit:cover;display:block}
+#fishriver .bgp{position:absolute;inset:0;overflow:hidden}
+#fishriver .bgp img{position:absolute!important;inset:-3%!important;width:106%!important;height:106%!important;object-fit:cover;filter:blur(3px)!important;transform:none!important}
+#fishriver .bgp::after{content:"";position:absolute;inset:0;background:rgba(244,244,244,.66)}
+#luderitz .brush{background:#22406b}
+#aus .brush{background:#e07b2a}
+#aus .b{width:100cqw;object-position:50% 62%}
+#kolmanskop img{position:absolute;object-fit:cover;display:block}
+#kolmanskop .a{left:0;top:0;width:49.4cqw;height:88.4cqw}
+#kolmanskop .b{left:50.6cqw;top:0;width:49.4cqw;height:88.4cqw}
+#kolmanskop .c{left:0;top:89.4cqw;width:49.4cqw;height:88.4cqw}
+#kolmanskop .d{left:50.6cqw;top:89.4cqw;width:49.4cqw;height:88.4cqw}
+#kolmanskop .brush{top:79.5cqw}
+#kolmanskop .t{top:82.5cqw}
+#tiras img{position:absolute;object-fit:cover;display:block}
+#tiras .a{left:0;top:0;width:49.4cqw;height:88.4cqw}
+#tiras .b{left:50.6cqw;top:0;width:49.4cqw;height:88.4cqw}
+#tiras .c{left:0;top:89.4cqw;width:49.4cqw;height:88.4cqw}
+#tiras .d{left:50.6cqw;top:89.4cqw;width:49.4cqw;height:88.4cqw}
+#tiras .brush{top:79.5cqw}
+#tiras .t{top:82.5cqw}
+#sossusvlei img{position:absolute;object-fit:cover;display:block}
+#sossusvlei .a{left:0;top:0;width:49.4cqw;height:88.4cqw}
+#sossusvlei .b{left:50.6cqw;top:0;width:49.4cqw;height:88.4cqw}
+#sossusvlei .c{left:0;top:89.4cqw;width:49.4cqw;height:88.4cqw}
+#sossusvlei .d{left:50.6cqw;top:89.4cqw;width:49.4cqw;height:88.4cqw}
+#sossusvlei .brush{top:79.5cqw}
+#sossusvlei .t{top:82.5cqw}
+#swakopmund .b{width:100cqw;object-position:0% 50%}
+#goanikontes .a{left:0;top:0;width:32.5cqw;height:99cqw}
+#goanikontes .b{left:34cqw;top:0;width:66cqw;height:99cqw}
+#goanikontes .c{left:0;top:101cqw;width:62cqw;height:76.8cqw}
+#goanikontes .d{left:63.5cqw;top:101cqw;width:36.5cqw;height:76.8cqw}
+#goanikontes .brush{top:91cqw;background:#8a6a55}
+#goanikontes .t{top:94cqw}
+#walvisbay .a{left:0;top:0;width:100cqw;height:78cqw}
+#walvisbay .b{left:0;top:80cqw;width:51.3cqw;height:97.8cqw}
+#walvisbay .c{left:52.8cqw;top:80cqw;width:47.2cqw;height:97.8cqw}
+#walvisbay .brush{top:68cqw;background:#3d5a73}
+#walvisbay .t{top:71cqw}
+#walvisbay .pcs{gap:2.5cqw!important}
+#walvisbay .pc{width:49.5cqw!important;height:33cqw!important}
+#walvisbay .pc.p4{transform:rotate(-.9deg)}
+#spitzkoppe .a{left:0;top:0;width:100cqw;height:78cqw}
+#spitzkoppe .b{left:0;top:80cqw;width:51.3cqw;height:97.8cqw}
+#spitzkoppe .c{left:52.8cqw;top:80cqw;width:47.2cqw;height:97.8cqw}
+#spitzkoppe .brush{top:69cqw;background:#a68b7a}
+#spitzkoppe .t{top:72cqw}
+#brandberg-collage h2{top:10cqw!important;font-size:8.6cqw!important}
+#brandberg-collage .h{position:absolute;margin:0;overflow:hidden;border-radius:1.4cqw;box-shadow:0 .6cqw 2cqw rgba(92,46,20,.25)}
+#brandberg-collage .h img{width:100%;height:100%;object-fit:cover;display:block}
+#brandberg-collage figcaption{position:absolute;left:0;right:0;bottom:0;padding:5cqw 2.4cqw 2cqw;background:linear-gradient(transparent,rgba(40,20,8,.7));color:#fff;line-height:1.25}
+#brandberg-collage figcaption b{display:block;font-size:3.5cqw;font-weight:800}
+#brandberg-collage figcaption span{display:block;font-size:2.7cqw;color:#F4D9BC}
+#brandberg-collage .a{left:6cqw;top:25cqw;width:42cqw;height:58cqw}
+#brandberg-collage .b{left:52cqw;top:25cqw;width:42cqw;height:27cqw}
+#brandberg-collage .c{left:52cqw;top:56cqw;width:42cqw;height:27cqw}
+#brandberg-collage .d{left:6cqw;top:87cqw;width:42cqw;height:42cqw}
+#brandberg-collage .e{left:52cqw;top:87cqw;width:42cqw;height:42cqw}
+#brandberg-collage .f{left:6cqw;top:133cqw;width:27cqw;height:38cqw}
+#brandberg-collage .g{left:37cqw;top:133cqw;width:57cqw;height:38cqw}
+#epupa-collage h2{top:7cqw;font-size:7.6cqw!important}
+#epupa-collage .sub{top:20cqw}
+#epupa-collage img{position:absolute;display:block}
+#epupa-collage .c1{left:6cqw;top:34cqw;width:88cqw;height:57cqw}
+#epupa-collage .c2{left:6cqw;top:95cqw;width:42cqw;height:66cqw}
+#epupa-collage .c3{left:52cqw;top:95cqw;width:42cqw;height:66cqw}
+#etosha-collage-1 h2{top:7cqw;font-size:8.6cqw!important}
+#etosha-collage-1 .sub{top:20cqw}
+#etosha-collage-1 .h{position:absolute;margin:0;overflow:hidden;border-radius:1.4cqw;box-shadow:0 .6cqw 2cqw rgba(92,46,20,.25)}
+#etosha-collage-1 .h img{width:100%;height:100%;object-fit:cover;display:block}
+#etosha-collage-1 figcaption{position:absolute;left:0;right:0;bottom:0;padding:5cqw 2.4cqw 2cqw;background:linear-gradient(transparent,rgba(40,20,8,.7));color:#fff;line-height:1.25}
+#etosha-collage-1 figcaption b{display:block;font-size:3.5cqw;font-weight:800}
+#etosha-collage-1 figcaption span{display:block;font-size:2.7cqw;color:#F4D9BC}
+#etosha-collage-1 .a{left:6cqw;top:8.0cqw;width:88cqw;height:54.7cqw}
+#etosha-collage-1 .b{left:6cqw;top:67.2cqw;width:42cqw;height:45.5cqw}
+#etosha-collage-1 .c{left:52cqw;top:67.2cqw;width:42cqw;height:45.5cqw}
+#etosha-collage-1 .d{left:6cqw;top:117.3cqw;width:27cqw;height:46.7cqw}
+#etosha-collage-1 .e{left:37cqw;top:117.3cqw;width:57cqw;height:46.7cqw}
+#etosha-collage-2 h2{top:7cqw;font-size:8.6cqw!important}
+#etosha-collage-2 .sub{top:20cqw}
+#etosha-collage-2 .h{position:absolute;margin:0;overflow:hidden;border-radius:1.4cqw;box-shadow:0 .6cqw 2cqw rgba(92,46,20,.25)}
+#etosha-collage-2 .h img{width:100%;height:100%;object-fit:cover;display:block}
+#etosha-collage-2 figcaption{position:absolute;left:0;right:0;bottom:0;padding:5cqw 2.4cqw 2cqw;background:linear-gradient(transparent,rgba(40,20,8,.7));color:#fff;line-height:1.25}
+#etosha-collage-2 figcaption b{display:block;font-size:3.5cqw;font-weight:800}
+#etosha-collage-2 figcaption span{display:block;font-size:2.7cqw;color:#F4D9BC}
+#etosha-collage-2 .a{left:6cqw;top:8.0cqw;width:88cqw;height:54.7cqw}
+#etosha-collage-2 .b{left:6cqw;top:67.2cqw;width:42cqw;height:45.5cqw}
+#etosha-collage-2 .c{left:52cqw;top:67.2cqw;width:42cqw;height:45.5cqw}
+#etosha-collage-2 .d{left:6cqw;top:117.3cqw;width:27cqw;height:46.7cqw}
+#etosha-collage-2 .e{left:37cqw;top:117.3cqw;width:57cqw;height:46.7cqw}
+#caprivi-3parks h2{top:7cqw;left:0;width:100%;text-align:center;font-size:8.4cqw!important;line-height:1.02;white-space:nowrap}
+#caprivi-3parks .sub{top:20cqw!important;left:0;width:100%;text-align:center}
+#caprivi-3parks .p3{position:absolute;left:5.5cqw;width:89cqw;top:30cqw;display:grid;gap:3cqw}
+#caprivi-3parks .pk{display:grid;grid-template-columns:33cqw 1fr;gap:3cqw;background:#fbf4e6;border-radius:3cqw;padding:2.4cqw;box-sizing:border-box;align-items:stretch}
+#caprivi-3parks .pt{display:block;border-radius:2cqw;overflow:hidden;min-height:38cqw;background:#efe0c4}
+#caprivi-3parks .pt img{display:block;width:100%;height:100%;object-fit:cover}
+#caprivi-3parks .pk h4{margin:0 0 1.2cqw;font-size:3.8cqw;line-height:1.15;color:#5C2E14}
+#caprivi-3parks .pk p{margin:0;font-size:2.8cqw;line-height:1.3;color:#5C2E14}
+#buffalo .cp{display:flex;gap:3cqw;align-items:stretch}
+#buffalo .cp .tx{flex:1;min-width:0}
+#buffalo .cp .th{flex:0 0 19cqw;width:19cqw;height:auto;min-height:16cqw;object-fit:cover;border-radius:2.5cqw}
+#buffalo h2,#buffalo-wildlife h2{top:7cqw;left:0;width:100%;text-align:center;font-size:8.6cqw;line-height:1.02}
+#buffalo .sub,#buffalo-wildlife .sub{top:20.5cqw!important;left:0;width:100%;text-align:center;line-height:1.2}
+#buffalo .bcs{position:absolute;left:5.5cqw;width:89cqw;top:31cqw;display:grid;gap:3cqw}
+#buffalo-wildlife .chips.wph{display:grid!important;grid-template-columns:repeat(3,1fr);gap:2cqw}
+#buffalo-wildlife .chips.wph img{display:block;width:100%;height:19.5cqw;object-fit:cover;border-radius:2.5cqw}
+#buffalo-wildlife h2{font-size:7.8cqw}
+#buffalo-wildlife .bcs{position:absolute;left:5.5cqw;width:89cqw;top:75cqw;display:grid;gap:3cqw}
+#buffalo-wildlife .chips{position:absolute;left:5.5cqw;width:89cqw;top:32cqw;display:flex;flex-wrap:wrap;gap:2cqw}
+#buffalo-wildlife .chips span{background:#AC5A23;color:#fff;border-radius:99px;padding:1.2cqw 3.4cqw;font-size:3.3cqw;font-weight:700;line-height:1.2}
+#caprivi-wildlife .wcol{position:absolute;left:5.5cqw;width:89cqw;top:29cqw;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:25cqw;gap:2cqw}
+#caprivi-wildlife .wt{position:relative;margin:0;overflow:hidden;border-radius:3cqw;background:#efe0c4}
+#caprivi-wildlife .wt.w2{grid-column:span 2}
+#caprivi-wildlife .wt img{display:block;width:100%;height:100%;object-fit:cover}
+#caprivi-wildlife .wt figcaption{position:absolute;left:0;right:0;bottom:0;padding:5cqw 2cqw 1.6cqw;font-size:3.1cqw;font-weight:800;line-height:1.1;color:#fff;background:linear-gradient(to top,rgba(40,20,8,.72),rgba(40,20,8,0))}
+#caprivi-wildlife .walso{position:absolute;left:5.5cqw;width:89cqw;top:147cqw;color:#5C2E14}
+#caprivi-wildlife .walso b{display:block;font-size:3.4cqw;margin-bottom:1.6cqw}
+#caprivi-wildlife .walso p{margin:0;display:flex;flex-wrap:wrap;gap:1.6cqw}
+#caprivi-wildlife .walso span{background:#AC5A23;color:#fff;border-radius:99px;padding:1cqw 3cqw;font-size:3cqw;font-weight:700;line-height:1.2}
+#caprivi h2,#caprivi-wildlife h2{top:7cqw;left:0;width:100%;text-align:center;font-size:9cqw;line-height:1.02}
+#caprivi-wildlife h2{font-size:7.8cqw}
+#caprivi .sub,#caprivi-wildlife .sub{top:20.5cqw!important;left:0;width:100%;text-align:center;line-height:1.2}
+#caprivi-wildlife .chips{position:absolute;left:5.5cqw;width:89cqw;top:32cqw;display:flex;flex-wrap:wrap;gap:2cqw}
+#caprivi-wildlife .chips span{background:#AC5A23;color:#fff;border-radius:99px;padding:1.2cqw 3.4cqw;font-size:3.3cqw;font-weight:700;line-height:1.2}
+#caprivi-wildlife .bird{position:absolute;left:5.5cqw;width:89cqw;top:92cqw;box-sizing:border-box;background:#fbf4e6;border-left:1cqw solid #AC5A23;border-radius:2cqw;padding:2.6cqw 4cqw;display:flex;align-items:baseline;gap:2.4cqw;color:#5C2E14}
+#caprivi-wildlife .bird b{font-size:7cqw;color:#AC5A23;line-height:1}
+#caprivi-wildlife .bird span{font-size:4cqw;font-weight:700}
+#caprivi-wildlife .eph{position:absolute;left:5.5cqw;width:89cqw;top:110cqw;display:grid;grid-template-columns:1fr 1fr;gap:3cqw}
+#caprivi-wildlife .eph span{display:block;height:34cqw;border-radius:3cqw;background:#efe0c4}
+#caprivi-kwando h2,#caprivi-parks h2{top:7cqw;left:0;width:100%;text-align:center;font-size:9cqw;line-height:1.02}
+#caprivi-kwando .sub,#caprivi-parks .sub{top:19.5cqw!important;left:0;width:100%;text-align:center;line-height:1.2}
+#caprivi-kwando .pcs,#caprivi-parks .pcs{position:absolute;left:5.5cqw;width:89cqw;top:29cqw;display:grid;gap:3cqw}
+#caprivi-parks h2{font-size:4.6cqw!important;white-space:nowrap!important;letter-spacing:0!important}
+.wolf{position:absolute;right:-2.5%;bottom:-3%;width:30%;height:auto;display:block}
+.places .row:first-child i:first-child{display:none}
+.route{background:#efe6dd;color:#2b2018}
+.route .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.55)}
+.route::after{content:'';position:absolute;inset:0;background:rgba(250,246,242,.66)}
+.route header{position:absolute;left:0;right:0;top:9cqw;text-align:center;z-index:2}
+.route header h2{font-family:var(--display);font-weight:400;font-size:12.5cqw;line-height:1;color:#9a5f4a}
+.route header p{font-family:'Marcellus',Georgia,serif;font-size:4.4cqw;letter-spacing:.03em;margin-top:2.4cqw;color:#3b2417}
+.route ol{list-style:none;position:absolute;left:5cqw;right:5cqw;bottom:7cqw;display:flex;flex-direction:column;justify-content:space-between;z-index:2}
+.route.p1 ol{top:40cqw}
+.route.p2 ol{top:9cqw}
+.route li{display:grid;grid-template-columns:11cqw 16cqw 6cqw 1fr;align-items:center}
+.route .day{font-family:'Marcellus',Georgia,serif;font-size:4.6cqw;letter-spacing:.02em;color:#3b2417}
+.route .num{font-family:var(--display);font-size:14.5cqw;line-height:1;color:#9a5f4a;text-align:left;padding-left:1cqw}
+.route .rule{height:1px;background:#3b2417;width:100%}
+.route .txt{min-width:0;padding-left:3cqw;overflow-wrap:anywhere;font-family:'Raleway',system-ui,sans-serif}
+.route .txt b{display:block;font-weight:700;font-size:3.5cqw;line-height:1.25;color:#1d1511;margin-bottom:.9cqw}
+.route .txt span{display:block;font-weight:400;font-size:3cqw;line-height:1.4;color:#4a3d35}
+.land .c-na{fill:#efe6d9}
+.land .c-za,.land .c-bw,.land .c-ao{fill:#e2dad0}
+.maps .region{font:400 38px 'Marcellus',serif;fill:#b8a898;letter-spacing:.22em}
+.route-case{fill:none;stroke:#fff;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.route{fill:none;stroke:#9a5f4a;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.town circle{fill:#3b2417}
+.town text{font:600 23px 'Raleway',sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px;stroke-linejoin:round}
+.pin .hit{fill:transparent}
+.pin .drop{fill:#4e3122;stroke:#fff;stroke-width:3;transition:fill .2s}
+.pin .dot{fill:#faf3ea}
+.pin.on .drop{fill:#9a5f4a}
+.pin:focus-visible .drop{stroke:#d6bba3;stroke-width:6}
+.t4a{position:absolute;left:4cqw;bottom:3cqw;z-index:3;font:500 3cqw 'Raleway',sans-serif;color:#3b2417;background:rgba(250,245,239,.9);padding:1.6cqw 2.6cqw;border-radius:6cqw;text-decoration:none}
+.maps.open .t4a{display:none}
+.sheet .grab{width:12cqw;height:1.1cqw;border-radius:1cqw;background:#d6bba3;margin:0 auto 3cqw}
+.sheet .tag{display:inline-block;font:700 3cqw 'Raleway',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:#9a5f4a;padding:1.2cqw 3cqw;border-radius:5cqw}
+.sheet .body{font:400 3.5cqw/1.5 'Raleway',sans-serif;color:#3b2417}
+.coll{background:#fff;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:27fr 24.5fr 24.5fr 24.5fr;gap:.9cqw;padding:.9cqw}
+.coll img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block;min-height:0;min-width:0}
+.coll .w{grid-column:1/3}
+.coll .a{grid-column:1;grid-row:2}
+.coll .b{grid-column:1;grid-row:3}
+.coll .c{grid-column:1;grid-row:4}
+.coll .r{grid-column:2;grid-row:2/4}
+.coll .e{grid-column:2;grid-row:4}
+.day1{background:#fff;color:#3b2417}
+.day1 img{position:absolute;object-fit:cover;display:block}
+.day1 .church{left:55.3cqw;top:0;width:44.7cqw;height:70cqw}
+.day1 .statue{left:0;top:104cqw;width:44.7cqw;height:66cqw}
+.day1 .sq{position:absolute;width:8.1cqw;height:4.6cqw;background:#9e624c}
+.day1 .sq1{left:55.3cqw;top:63.5cqw}
+.day1 .sq2{left:36.6cqw;top:108.4cqw}
+.day1 h2{position:absolute;left:5.5cqw;top:8cqw;width:46cqw;font-family:var(--display);font-weight:400;font-size:8.6cqw;line-height:1.02;color:#9a5f4a}
+.day1 .t1{position:absolute;left:5.5cqw;top:40cqw;width:46cqw}
+.day1 .t2{position:absolute;left:55.3cqw;top:106cqw;width:39cqw}
+.day1 p{font-family:'Raleway',system-ui,sans-serif;font-size:2.55cqw;line-height:1.45;font-weight:500;color:#3b2417;margin-bottom:1.8cqw}
+.day1 .pg{position:absolute;right:0;bottom:0;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw}
+.eat{background:#f4f4f4;color:#3b2417}
+.eat .strip{position:absolute;left:0;top:17cqw;width:8cqw;height:160.8cqw;object-fit:cover;display:block}
+.eat h2{position:absolute;left:0;right:0;top:5cqw;text-align:center;font-family:var(--display);font-weight:400;font-size:10.5cqw;line-height:1;color:#3b2417}
+.eat table{position:absolute;left:10.5cqw;top:19cqw;width:86cqw;border-collapse:collapse;background:#fff;font-family:'Raleway',system-ui,sans-serif}
+.eat th,.eat td{border:.3cqw solid #4a3a30;padding:1.5cqw 2cqw;vertical-align:middle}
+.eat thead th{background:#efe9e0;font-family:'Marcellus',Georgia,serif;font-weight:400;font-size:3.3cqw;text-align:center;padding:2cqw 2cqw}
+.eat tbody th{font-family:'Marcellus',Georgia,serif;font-weight:400;font-size:3.1cqw;text-align:center;width:18cqw;background:#fff}
+.eat td b{display:block;font-weight:700;font-size:3.05cqw;line-height:1.2;margin-bottom:.5cqw;color:#2b1d14}
+.eat td span{display:block;font-weight:500;font-size:2.55cqw;line-height:1.3}
+.eat .fav{display:inline-block;font-style:normal;font-family:'Raleway',system-ui,sans-serif;font-weight:700;font-size:2.2cqw;letter-spacing:.05em;text-transform:uppercase;background:#ff9248;color:#fff;border-radius:4cqw;padding:.5cqw 2cqw;margin-left:2cqw;vertical-align:middle;transform:rotate(-4deg);box-shadow:0 .4cqw 1cqw rgba(0,0,0,.18)}
+.eat .fl{position:absolute;left:10.5cqw;right:0;bottom:3cqw;height:.5cqw;background:#9e624c}
+.eat .pg{position:absolute;right:0;bottom:0;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw}
+.shop .sub{position:absolute;left:10cqw;top:24cqw;margin:0;font-family:'Marcellus',serif;font-size:3.2cqw;letter-spacing:.3cqw;color:#3b2417}
+.shop .ty{display:inline-block;background:#9e624c;color:#fff;border-radius:2cqw;padding:.4cqw 1.6cqw;font-size:2.1cqw;white-space:nowrap}
+.day2 h2{font-size:7.4cqw}
+.day2 .statue{top:120cqw;height:54cqw}
+.day2 .sq2{top:124.4cqw}
+.day2 .t1{top:52cqw}
+.day2 .t2{top:122cqw}
+.day2 .info{position:absolute;left:5.5cqw;top:33cqw;width:46cqw;display:grid;grid-template-columns:17cqw 1fr;row-gap:1.4cqw;font-family:'Raleway',sans-serif;color:#3b2417}
+.day2 .info b{font-weight:700;font-size:3.1cqw}
+.day2 .info span{font-weight:500;font-size:2.8cqw;line-height:1.3;align-self:center}
+.day2 p.lead{font-weight:700;color:#9a5f4a;font-size:2.9cqw}
+.day3 h2{font-size:6.8cqw}
+.day3 .info{top:38cqw}
+.day3 .statue{top:128cqw;height:46cqw}
+.day3 .sq2{top:132.4cqw}
+.day3 .t1{top:63cqw}
+.day3 .t2{top:130cqw}
+.day3 p{font-size:2.4cqw}
+.day3 p.lead{font-size:2.8cqw}
+.collage{background:#fff}
+.collage img{position:absolute;object-fit:cover;display:block}
+.collage .a{left:0;top:0;width:100cqw;height:62cqw}
+.collage .b{left:0;top:64cqw;width:62cqw;height:113.8cqw}
+.collage .c{left:63.5cqw;top:64cqw;width:36.5cqw;height:113.8cqw}
+.collage .brush{position:absolute;left:14cqw;top:55cqw;width:72cqw;height:18cqw;background:#ae8a76;clip-path:polygon(2% 20%,10% 6%,30% 12%,52% 3%,75% 10%,98% 4%,94% 30%,100% 48%,96% 70%,99% 92%,76% 86%,52% 97%,28% 88%,8% 96%,4% 74%,0% 50%)}
+.collage .t{position:absolute;left:0;right:0;top:58cqw;margin:0;text-align:center;font-family:var(--display);font-weight:400;font-size:8cqw;line-height:12cqw;color:#fff}
+.day4 h2{font-size:6.2cqw}
+.day4 .info{top:33cqw}
+.day4 .t1{top:54cqw}
+.day4 .statue{top:124cqw;height:50cqw}
+.day4 .sq2{top:128.4cqw}
+.day4 .t2{top:122cqw}
+.day4 p{font-size:2.5cqw}
+.day4 p.lead{font-size:2.85cqw}
+.day5 h2{font-size:5.6cqw}
+.day5 .info{top:31cqw;grid-template-columns:17cqw 1fr}
+.day5 .t1{top:58cqw}
+.day5 .statue{top:122cqw;height:52cqw}
+.day5 .sq2{top:126.4cqw}
+.day5 .t2{top:122cqw}
+.day5 p{font-size:2.4cqw}
+.day5 p.lead{font-size:2.8cqw}
+.coll2 .b{width:55cqw}
+.coll2 .c{left:56.5cqw;width:43.5cqw}
+.day6 h2{font-size:6cqw}
+.day6 .info{top:31cqw;grid-template-columns:17cqw 1fr}
+.day6 .t1{top:64cqw;width:46cqw}
+.day6 .statue{top:104cqw;height:66cqw}
+.day6 .sq2{top:108.4cqw}
+.day6 .t2{top:74cqw;width:39cqw}
+.day6 p{font-size:2.4cqw}
+.day6 p.lead{font-size:2.8cqw}
+.day6b .t1{top:8cqw;width:46cqw}
+.day6b .statue{left:0;top:86cqw;width:100cqw;height:91.8cqw}
+.day6b .sq2{display:none}
+.day6b p{font-size:2.8cqw}
+.day6b .pg{z-index:2}
+.day7 h2{font-size:6cqw;top:15cqw}
+.day7 .church{height:88cqw}
+.day7 .sq1{top:81.5cqw}
+.day7 .info{top:46cqw;grid-template-columns:17cqw 1fr}
+.day7 .statue{width:48cqw;top:94cqw;height:69.5cqw}
+.day7 .sq2{left:39.9cqw;top:98.4cqw}
+.day7 .t2{left:51.5cqw;top:94cqw;width:44cqw}
+.day7 p{font-size:2.2cqw}
+.day7 p.lead{font-size:2.6cqw}
+.day8 h2{top:27cqw}
+.day8 .church{height:90cqw}
+.day8 .sq1{top:83.5cqw}
+.day8 .info{top:52cqw}
+.day8 .statue{width:46cqw}
+.day8 .sq2{left:37.9cqw}
+.day8 .t2{left:49.5cqw;width:46.5cqw}
+.day8 p{font-size:2.1cqw}
+.day8 p.lead{font-size:2.5cqw}
+.fullphoto{padding:0;overflow:hidden}
+.fullphoto img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+.day9 .church{height:82.3cqw}
+.day9 .sq{height:9.9cqw}
+.day9 .sq1{top:72.4cqw}
+.day9 .sq2{left:36.6cqw;top:94cqw}
+.day9 .statue{left:0;width:44.7cqw;top:94cqw;height:83.8cqw}
+.day9 h2{top:27cqw}
+.day9 .info{top:52cqw}
+.day9 .t2{left:49cqw;top:94cqw;width:47cqw}
+.day9 p{font-size:2.1cqw}
+.day9 p.lead{font-size:2.5cqw;font-weight:700;color:#9e624c}
+.day9b .statue{left:0;top:94cqw;width:100cqw;height:83.8cqw}
+.day9b .sq2{left:0;top:94cqw}
+.day9b .t1{left:9.8cqw;top:12cqw;width:43.6cqw}
+.day9b p{font-size:2.25cqw}
+.day9b ul{margin:0 0 3cqw 4cqw;padding:0 0 0 2cqw;font-family:'Raleway',system-ui,sans-serif;font-size:2.25cqw;line-height:1.45;font-weight:500;color:#3b2417}
+.day9b li{margin-bottom:1.2cqw}
+.day9b .pg{z-index:2}
+.fourx{background:#d98a3f}
+.fourx .bg{left:0;top:0;width:100%;height:100%;object-fit:fill}
+.fourx .pn{position:absolute;left:11.3cqw;top:0;width:54.9cqw;height:100%;background:#d98a3f}
+.fourx .ft{position:absolute;left:17cqw;top:72cqw;width:43.5cqw;color:#fff}
+.fourx .kg{font-family:'Marcellus',Georgia,serif;text-transform:uppercase;letter-spacing:.08em;font-size:4.4cqw;line-height:1;margin:0 0 1.5cqw;color:#fff}
+.fourx h2{position:static;width:auto;font-family:'Raleway',system-ui,sans-serif;font-weight:800;text-transform:uppercase;font-size:6.6cqw;line-height:1.05;color:#fff;margin:0 0 5cqw}
+.fourx .ft p{color:#fff;font-size:2.5cqw}
+.fourx .kg{font-size:4.4cqw}
+.day11 h2{font-size:5.4cqw;top:24cqw}
+.dosw{background:#fff;color:#3b2417}
+.dosw h2{position:absolute;left:0;right:0;top:5cqw;margin:0;text-align:center;font-family:'Marcellus',Georgia,serif;font-weight:400;font-size:5cqw;letter-spacing:.04em;text-transform:uppercase;color:#5a5a5a}
+.dosw table{position:absolute;left:5cqw;top:15cqw;width:90cqw;border-collapse:collapse;font-family:'Raleway',system-ui,sans-serif;background:#fff}
+.dosw th,.dosw td{border:.3cqw solid #cfcfcf;padding:1.1cqw 1.6cqw;vertical-align:middle}
+.dosw th{background:#efefef;font-weight:500;font-size:2.4cqw;text-align:center;color:#555}
+.dosw td{font-size:2.15cqw;line-height:1.3;color:#3b2417}
+.dosw td:first-child{width:32%}
+.dosw .moon{position:absolute;left:0;top:108cqw;width:100%;height:69.8cqw;object-fit:cover;display:block}
+.dosw .pg{position:absolute;right:0;bottom:0;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw;opacity:.95}
+.endpage{background:#fff}
+.exlud{background:#f4f4f4}
+.exlud img{position:absolute;object-fit:cover;display:block}
+.exlud .h{left:0;top:0;width:100cqw;height:88cqw;object-position:50% 80%}
+.exlud .tx{position:absolute;left:8cqw;right:8cqw;top:92cqw;text-align:center}
+.exlud .kg{font-family:var(--display);text-transform:uppercase;letter-spacing:.3em;font-size:2.6cqw;color:#9e624c;margin:0 0 1.6cqw}
+.exlud h2{font-family:var(--display);font-weight:400;font-size:7.4cqw;line-height:1.05;color:#3b2417;margin:0 0 3cqw}
+.exlud .lead{font-family:'Raleway',system-ui,sans-serif;font-size:2.8cqw;line-height:1.5;color:#3b2417;margin:0 auto;max-width:78cqw}
+.exlud .p1{left:0;top:127cqw;width:49.2cqw;height:50.8cqw;object-position:78% 50%}
+.exlud .p2{left:50.8cqw;top:127cqw;width:49.2cqw;height:50.8cqw;object-position:50% 60%}
+.exlud .h{object-position:50% 82%!important}
+.exlud .pg{position:absolute;right:0;bottom:0;z-index:3;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw}
+.dz{background:#f4f4f4}
+.dz img{position:absolute;object-fit:cover;display:block}
+.dz .a{left:0;top:0;width:100cqw;height:54cqw}
+.dz .brush{position:absolute;left:14cqw;top:46cqw;width:72cqw;height:18cqw;background:#7c5a3f;clip-path:polygon(2% 20%,10% 6%,30% 12%,52% 3%,75% 10%,98% 4%,94% 30%,100% 48%,96% 70%,99% 92%,76% 86%,52% 97%,28% 88%,8% 96%,4% 74%,0% 50%)}
+.dz .t{position:absolute;left:0;right:0;top:49cqw;margin:0;text-align:center;font-family:var(--display);font-weight:400;font-size:8cqw;line-height:12cqw;color:#fff}
+.dz .tx{position:absolute;left:8cqw;right:8cqw;top:68cqw}
+.dz h3{font-family:var(--display);font-weight:400;font-size:5.2cqw;color:#9e624c;margin:0 0 1.2cqw;text-transform:none}
+.dz p{font-family:'Raleway',system-ui,sans-serif;font-size:2.55cqw;line-height:1.5;color:#3b2417;margin:0 0 3cqw}
+.dz .b{left:0;top:114cqw;width:49.2cqw;height:63.8cqw;object-position:50% 55%}
+.dz .c{left:50.8cqw;top:114cqw;width:49.2cqw;height:63.8cqw;object-position:47% 50%}
+.dz .pg{position:absolute;right:0;bottom:0;z-index:3;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw}
+.dl{background:#f4f4f4}
+.dl img{position:absolute;object-fit:cover;display:block;left:6cqw;width:88cqw;border-radius:3cqw}
+.dl h2{position:absolute;left:0;right:0;top:7cqw;margin:0;text-align:center;font-family:var(--display);font-weight:400;font-size:10cqw;line-height:1.05;color:#3b2417}
+.dl .i1{top:22cqw;height:36cqw;object-position:50% 62%}
+.dl .x1{position:absolute;left:8cqw;right:8cqw;top:61cqw}
+.dl .i2{top:92cqw;height:46cqw;object-position:50% 64%}
+.dl .x2{position:absolute;left:8cqw;right:8cqw;top:141cqw}
+.dl h3{font-family:var(--display);font-weight:400;font-size:5cqw;color:#9e624c;margin:0 0 1.4cqw}
+.dl p{font-family:'Raleway',system-ui,sans-serif;font-size:2.55cqw;line-height:1.5;color:#3b2417;margin:0}
+.dl .pg{position:absolute;right:0;bottom:0;z-index:3;background:#9e624c;color:#fff;font-family:'Marcellus',Georgia,serif;font-size:3.4cqw;padding:2cqw 4cqw}
+.dz .a{object-position:50% 22%!important}
+.dz .c{object-position:36% 50%!important}
+.dl2 .i1{top:21cqw;height:40cqw;object-position:50% 55%}
+.dl2 .lst{position:absolute;left:8cqw;right:8cqw;top:65cqw}
+.dl2 .it{margin:0 0 3.6cqw}
+.dl2 .it h3{font-size:4.6cqw;margin:0 0 1cqw}
+.dl2 .it p{font-size:2.5cqw;line-height:1.5}
+.dl2 .i1{height:54cqw!important}
+.dl2 .lst{top:80cqw!important}
+.dl2 .it{margin-bottom:4cqw!important}
+.dl .i1g{position:absolute;left:6cqw;width:88cqw;top:22cqw;height:36cqw;display:flex;gap:1.5cqw}
+.dl .i1g img{position:static!important;left:auto!important;width:0!important;flex:1 1 0;height:100%;object-fit:cover;border-radius:3cqw}
+.day5 .bh{left:55.3cqw;top:75cqw;width:44.7cqw;height:44.7cqw;object-position:80% 50%}
+.pcol{background:#f4f4f4!important;overflow:hidden}
+.pcol .pcs{position:absolute;left:0;right:0;top:27cqw;bottom:7cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4cqw}
+.pcol .pc{margin:0;width:68cqw;height:45.3cqw;background:#fff;padding:1.3cqw;box-sizing:border-box;box-shadow:0 1cqw 3cqw rgba(59,36,23,.24)}
+.pcol .p1{transform:rotate(-1.2deg)}
+.pcol .p2{transform:rotate(1deg)}
+.pcol .p3{transform:rotate(-.8deg)}
+.pcol .pc img{position:static!important;inset:auto!important;display:block;width:100%!important;height:100%!important;object-fit:cover;transform:none!important;filter:none!important}
+.pcol .brush{top:7cqw!important}
+.pcol .t{top:10cqw!important}
+.pcol.two .pc{width:76cqw;height:50.7cqw}
+.pcol.two .pcs{gap:8cqw}
+.pcol .bgp{position:absolute;inset:0;overflow:hidden}
+.pcol .bgp img{position:absolute!important;inset:-3%!important;width:106%!important;height:106%!important;object-fit:cover;filter:blur(3px)!important;transform:none!important}
+.pcol .bgp::after{content:"";position:absolute;inset:0;background:rgba(244,244,244,.66)}
+.shop .hrs{display:block;margin-top:.8cqw;font-style:italic;color:#9e624c}
+.dph{position:absolute;left:10cqw;right:10cqw;display:grid;grid-template-columns:1fr 1fr;gap:2.5cqw 3cqw;margin:0}
+.dph figure{margin:0;min-width:0}
+.dph .ph{height:22cqw;background:#e9ddd3;border:.3cqw dashed #9e624c;display:flex;align-items:center;justify-content:center;font-family:Raleway,sans-serif;font-style:italic;font-size:2.2cqw;color:#9e624c}
+.dph figcaption{margin-top:.8cqw;font-family:Raleway,sans-serif;font-style:italic;font-size:2cqw;line-height:1.25;height:2.5cqw;color:#9e624c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.route.p1 ol,.route.p2 ol{top:40cqw;bottom:7cqw;display:grid!important;grid-template-rows:repeat(7,minmax(0,1fr))}
+.route li{grid-template-columns:11cqw 19cqw 4cqw 1fr}
+figure.pc>img{display:block;width:100%;height:100%;object-fit:cover}
+figure.pc{position:relative}
+figure.pc>figcaption{position:absolute;left:0;right:0;top:100%;margin-top:.8cqw;text-align:center;font:600 2.5cqw/1.1 Raleway,sans-serif;letter-spacing:.04em;color:#3b2417;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.heart{position:absolute;top:-3.5cqw;right:-2.5cqw;width:11cqw;height:11cqw;border-radius:50%;background:#fff;box-shadow:0 .5cqw 1.8cqw rgba(59,36,23,.3);display:flex;align-items:center;justify-content:center;color:#d9453b;font-size:7.5cqw;line-height:1;z-index:2}
+.rt{background:#FBF4E6;border-left:1.2cqw solid #CE8843;border-radius:1.5cqw;padding:1.1cqw 1.8cqw!important;margin:1.2cqw 0 1.2cqw!important}
+.itin .itab tr.g td,.itin .itab tr.g th{background:rgba(255,255,255,.35)}
+.itin .tot{position:absolute;left:5cqw;right:5cqw;top:155cqw;display:flex;gap:2.5cqw}
+.itin .tot div{flex:1;background:#AC5A23;color:#fff;border-radius:1.4cqw;text-align:center;padding:2cqw 1cqw}
+.itin .tot b{display:block;font-size:6.4cqw;font-weight:800;line-height:1.1}
+.itin .tot span{display:block;font-size:2.9cqw;color:#F4D9BC}
+.itin .totn{position:absolute;left:5cqw;right:5cqw;top:170cqw;margin:0;text-align:center;font-size:2.5cqw;line-height:1.3;color:#5C2E14;opacity:.85}
+.jyad{position:absolute;left:16cqw;top:124cqw;width:46cqw;height:42cqw;z-index:4;background:transparent;color:#9e624c}
+.jyad .jyc{position:absolute;left:6cqw;top:10.5cqw;width:38cqw;display:block}
+.jyad .jyc img{width:100%;height:auto;display:block;filter:drop-shadow(0 .8cqw 1.4cqw rgba(0,0,0,.35))}
+.jyad .jyt{position:absolute;left:0;top:1cqw;font:700 6cqw/1 Gaegu,cursive;color:inherit;text-decoration:none;text-shadow:0 .4cqw 1.2cqw rgba(0,0,0,.18);transform:rotate(-4deg);white-space:nowrap}
+.jyad .jya{position:absolute;left:33cqw;top:-1cqw;width:11cqw;pointer-events:none;filter:drop-shadow(0 .3cqw .8cqw rgba(0,0,0,.35))}
+.jyad .jyp{position:absolute;left:8cqw;top:35cqw;background:#9e624c;color:#fff;border-radius:5cqw;padding:1cqw 3.4cqw;font:700 3cqw/1.2 Raleway,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:0 .5cqw 1.4cqw rgba(0,0,0,.3)}
+.fuel .region{display:none}
+.fuel-w .park{display:none}
+.fuel .fr-case{fill:none;stroke:#fff;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}
+.fuel .fr{fill:none;stroke:#9e624c;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.fuel .fr-dash{fill:none;stroke:#9e624c;stroke-width:8;stroke-linecap:round;stroke-dasharray:4 16}
+.fuel .fpin circle{fill:#9e624c;stroke:#fff;stroke-width:5}
+.fuel .fpin text{font:700 28px "Raleway",sans-serif;fill:#fff;text-anchor:middle}
+.fuel .fland circle{fill:#fbf4e6;stroke:#9e624c;stroke-width:6}
+.fuel .fname{font:700 34px "Raleway",sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:9px;stroke-linejoin:round}
+.fuel .fsub{font:italic 600 24px "Raleway",sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px}
+.fuel .fpill rect{fill:#fbf4e6;stroke:#9e624c;stroke-width:3}
+.fuel .fpill text{font:700 25px "Raleway",sans-serif;fill:#5c2e14;text-anchor:middle}
+.fuel .fnote{position:absolute;left:4cqw;right:4cqw;bottom:11cqw;z-index:2;background:#fff;border:1px solid #e8d9bd;border-radius:3cqw;padding:2.2cqw 3.5cqw;font-family:"Raleway",Arial,sans-serif;color:#3b2417;text-align:center}
+.fuel .fnote b{display:block;font-size:3.5cqw;font-weight:700;margin-bottom:1cqw;color:#9e624c}
+.fuel .fnote span{font-size:3cqw;line-height:1.35}
+.fuelt .bgp{position:absolute;inset:0;overflow:hidden;z-index:0}
+.fuelt .bgp img{position:absolute!important;inset:-3%!important;width:106%!important;height:106%!important;object-fit:cover;filter:blur(3px)!important}
+.fuelt .bgp::after{content:"";position:absolute;inset:0;background:rgba(244,244,244,.8)}
+.fuelt table{top:31cqw}
+.fuelt td{padding:1.05cqw 1.6cqw;font-size:2.55cqw;line-height:1.3;vertical-align:middle;border-bottom:.3cqw solid #e2d3c8}
+.fuelt th{font-size:2.5cqw;padding:1.5cqw 1.6cqw;white-space:nowrap}
+.fuelt td.n{width:6cqw;font-weight:700;color:#9e624c;text-align:center}
+.fuelt td.d{white-space:nowrap;font-weight:700}
+.fuelt .hrs{display:block;margin-top:.4cqw;font-size:2.1cqw;font-style:italic;color:#9e624c;font-weight:600}
+.fuelt tr.tot td{border-top:.5cqw solid #9e624c;border-bottom:0;padding-top:1.6cqw;font-size:2.9cqw;color:#5c2e14}
+.fuelt .note{top:auto;bottom:11cqw}
+.route-b{fill:none;stroke:#d08a2e;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.route-park{fill:none;stroke:#9a5f4a;stroke-width:4;stroke-dasharray:1 10;stroke-linecap:round;opacity:.8}
+.rchip rect{fill:#fff;stroke:#9a5f4a;stroke-width:3}
+.rchip.b rect{stroke:#d08a2e}
+.rchip text{font:700 23px 'Raleway',sans-serif;fill:#3b2417;text-anchor:middle}
+.mlegend li.rk{flex-direction:column;align-items:flex-start;gap:.7cqw;font:600 2.7cqw/1.2 'Raleway',Arial,sans-serif;color:#3b2417}
+.mlegend li.rk span{display:flex;align-items:center;gap:1.6cqw}
+.mlegend li.rk i{flex:none;width:7cqw;height:1.3cqw;border-radius:1cqw;background:#9a5f4a}
+.mlegend li.rk .kb i{background:#d08a2e}
+.route-case{stroke-width:26}
+.route{stroke-width:13}
+.town text{font-size:54px;stroke-width:11px}
+.maps .region{font-size:84px}
+.bcs .bph{overflow:hidden}
+.bcs .bph img{display:block;width:100%;height:100%;object-fit:cover}
+.eph span{overflow:hidden}
+.eph span img{display:block;width:100%;height:100%;object-fit:cover}
+.pc .pt{overflow:hidden}
+.pc .pt img{display:block;width:100%;height:100%;object-fit:cover}
+.gapph{margin-top:3cqw;border-radius:3cqw;overflow:hidden;background:#efe0c4}
+.gapph img{display:block;width:100%;height:100%;object-fit:cover}
+.fuel .fr-case{fill:none;stroke:#fff;stroke-width:26;stroke-linecap:round;stroke-linejoin:round}
+.fuel .fr{fill:none;stroke:#9e624c;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}
+.fuel .fpin circle{fill:#9e624c;stroke:#fff;stroke-width:7}
+.fuel .fpin text{font:700 50px "Raleway",sans-serif;fill:#fff;text-anchor:middle}
+.fuel .fname{font:700 70px "Raleway",sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:16px;stroke-linejoin:round}
+.fuel .fsub{font:italic 600 52px "Raleway",sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:12px}
+.fuel .ctry{font:400 84px "Marcellus",serif;fill:#b8a898;letter-spacing:.2em}
+.fuel .fcards{position:absolute;left:4cqw;right:4cqw;top:90cqw;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5cqw}
+.fuel .fc{background:#fbf4e6;border-radius:3cqw;padding:3cqw 2.6cqw;font-family:"Raleway",Arial,sans-serif;color:#3b2417;text-align:center}
+.fuel .fc b{display:block;font-size:4.4cqw;color:#9e624c;margin-bottom:1.2cqw}
+.fuel .fc span{font-size:2.7cqw;line-height:1.35}
+.fuelt td{padding:.7cqw 1.6cqw;font-size:2.5cqw;line-height:1.28;vertical-align:middle;border-bottom:.3cqw solid #e2d3c8}
+.fuelt th{font-size:2.5cqw;padding:1.4cqw 1.6cqw;white-space:nowrap}
+.fuelt .hrs{display:block;margin-top:.3cqw;font-size:2.05cqw;font-style:italic;color:#9e624c;font-weight:600}
+.fuelt .note{top:auto;bottom:9cqw}
+.delta .dn{font-size:32px}
+.delta .mapsvg{inset:auto;top:27cqw;left:0;width:100%;height:61.3cqw}
+.delta .dd{fill:#a9cfd8}
+.delta .dm{fill:#d3dfa8;stroke:#a9bd78;stroke-width:3}
+.delta .dc{fill:#d9e3bd}
+.delta .rt{fill:none;stroke:#7a6a5e;stroke-width:5;stroke-linejoin:round}
+.delta .rk{fill:none;stroke:#9e624c;stroke-width:6;stroke-dasharray:14 9;stroke-linecap:round;stroke-linejoin:round}
+.delta .dp{fill:#9e624c;stroke:#fff;stroke-width:3}
+.delta .fname{font-size:27px;stroke-width:7px}
+.delta .dn{font:400 40px "Marcellus",serif;fill:#6f9aa6;letter-spacing:.2em}
+.delta .dz{font:italic 600 24px "Raleway",sans-serif;fill:#6c7a45}
+.pc{background:#fbf4e6;border-radius:3cqw;padding:2.4cqw;box-sizing:border-box}
+.pc .pt{display:block;height:32cqw;border-radius:2cqw;background:#efe0c4;margin-bottom:2cqw}
+.pc h4{margin:0 0 .8cqw;font-size:3.9cqw;line-height:1.15;color:#5C2E14}
+.pc p{margin:0;font-size:3cqw;line-height:1.32;color:#5C2E14}
+.bcs .bph{display:block;height:28cqw;border-radius:3cqw;background:#efe0c4}
+.bcs .cp{background:#fbf4e6;border-radius:3cqw;padding:2.6cqw 3.6cqw;box-sizing:border-box}
+.bcs .cp h4{margin:0 0 .9cqw;font-size:3.9cqw;line-height:1.15;color:#5C2E14}
+.bcs .cp p{margin:0;font-size:3.1cqw;line-height:1.34;color:#5C2E14}
+.rchip2 rect{fill:#4e3122}
+.rchip2 text{font-family:Raleway,sans-serif!important;font-weight:700!important;font-size:38px!important;fill:#fff;text-anchor:middle;dominant-baseline:central}
+.jyad{position:absolute;left:5cqw;top:134cqw;width:56cqw;height:42cqw;transform:scale(.7);transform-origin:left top;z-index:4;background:transparent;color:#9e624c}
+.jyad.jyw{color:#fff}
+.jyad.jyw .jyt{text-shadow:0 .4cqw 1.2cqw rgba(0,0,0,.55)}
+.jyad .jya{position:absolute;left:41cqw;top:-1cqw;width:11cqw;pointer-events:none;filter:drop-shadow(0 .3cqw .8cqw rgba(0,0,0,.35))}
+.jyad.jyh{left:4cqw;top:160cqw;width:92cqw;height:9cqw;transform:none}
+.jyh .jyc{left:0;top:0;width:14cqw}
+.jyh .jyt{left:16cqw;top:1.4cqw;font-size:5.4cqw;transform:none}
+.jyh .jya{display:none}
+.jyh .jyp{left:60cqw;top:2cqw}
+.mtab b.r{background:#E0963F}
+.itin .tot{top:139cqw!important}
+.itin .totn{top:156cqw!important}
+.fuelt td{padding:2.1cqw 1.6cqw!important;font-size:3cqw!important}
+.fuelt th{font-size:3cqw!important;padding:1.9cqw 1.6cqw!important}
+.fuelt .hrs{font-size:2.4cqw!important;margin-top:.5cqw!important}</style>
+<style id="see-fix">.see-grid .page{overflow:hidden}.see-grid .gapph{margin-top:3cqw;border-radius:3cqw;overflow:hidden;background:#efe0c4}.see-grid .gapph img{display:block;width:100%;height:100%;object-fit:cover}</style>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a href="/"><img src="/logo.png" alt="Road2Namibia home" width="176" height="51"></a>
+<nav class="links"><a href="/road-trips/">Road trips</a><a href="/sleep-namibia/">Sleep Namibia</a><a href="/eat-namibia/">Eat Namibia</a><a href="/shop-namibia/">Shop Namibia</a><a href="/do-namibia/">Do Namibia</a><a href="/see-namibia/">See Namibia</a></nav>
+</div></header>
+<main><section class="trips"><div class="trips-in"><div class="see-h"><h1>See Namibia</h1><p>Photos of the places along our routes, from the Fish River Canyon to the Caprivi Strip.</p></div><div class="see-chips"><a href="#highlights-1">Tour highlights</a><a href="#fishriver">Fish River Canyon</a><a href="#luderitz">Lüderitz</a><a href="#aus">Aus</a><a href="#kolmanskop">Kolmanskop</a><a href="#tiras">Tiras Mountains</a><a href="#sossusvlei">Sossusvlei</a><a href="#swakopmund">Swakopmund</a><a href="#goanikontes">Goanikontes</a><a href="#walvisbay">Walvis Bay</a><a href="#spitzkoppe">Spitzkoppe</a><a href="#brandberg-collage">Brandberg</a><a href="#epupa-collage">Epupa & Kaokoland</a><a href="#etosha-collage-1">Etosha</a><a href="#caprivi-3parks">Three National Parks</a><a href="#buffalo">Buffalo Core Area</a><a href="#buffalo-wildlife">Buffalo Park Wildlife</a><a href="#caprivi-wildlife">Wildlife of the Caprivi</a><a href="#caprivi-kwando">Around Kongola</a><a href="#caprivi-parks">Mudumu and Nkasa Rupara</a></div><div class="see-grid">
+<section class="page coll" id="highlights-1"><img loading="lazy" class="w" src="https://static.wixstatic.com/media/d1ddad_2eee80b34acb4623b0293d1ddc999991~mv2.png/v1/crop/x_12,y_12,w_3168,h_846/fill/w_1080,h_288,al_c,q_85,enc_auto/t.jpg" alt="Sossusvlei"><img loading="lazy" class="a" src="https://static.wixstatic.com/media/d1ddad_2eee80b34acb4623b0293d1ddc999991~mv2.png/v1/crop/x_12,y_894,w_1116,h_654/fill/w_640,h_375,al_c,q_85,enc_auto/t.jpg" alt="Fishriver Canyon"><img loading="lazy" class="b" src="https://static.wixstatic.com/media/d1ddad_2eee80b34acb4623b0293d1ddc999991~mv2.png/v1/crop/x_1170,y_894,w_1038,h_654/fill/w_640,h_403,al_c,q_85,enc_auto/t.jpg" alt="Kolmanskop"><img loading="lazy" class="c" src="https://static.wixstatic.com/media/d1ddad_2eee80b34acb4623b0293d1ddc999991~mv2.png/v1/crop/x_12,y_1584,w_1116,h_654/fill/w_640,h_375,al_c,q_85,enc_auto/t.jpg" alt="Spitzkoppe"><img loading="lazy" class="r" src="https://static.wixstatic.com/media/d1ddad_2eee80b34acb4623b0293d1ddc999991~mv2.png/v1/crop/x_2256,y_894,w_924,h_1344/fill/w_640,h_931,al_c,q_85,enc_auto/t.jpg" alt="Lüderitz"><img loading="lazy" class="e" src="https://static.wixstatic.com/media/d1ddad_2eee80b34acb4623b0293d1ddc999991~mv2.png/v1/crop/x_1170,y_1584,w_1038,h_654/fill/w_640,h_403,al_c,q_85,enc_auto/t.jpg" alt="Deadvalley"></section>
+<section class="page coll" id="highlights-2"><img loading="lazy" class="w" src="https://static.wixstatic.com/media/d1ddad_9024c312857a4046a2966019b6a7ec95~mv2.png/v1/crop/x_12,y_12,w_3168,h_846/fill/w_1080,h_288,al_c,q_85,enc_auto/t.jpg" alt="Tiras Mountains"><img loading="lazy" class="a" src="https://static.wixstatic.com/media/d1ddad_9024c312857a4046a2966019b6a7ec95~mv2.png/v1/crop/x_12,y_894,w_1116,h_654/fill/w_640,h_375,al_c,q_85,enc_auto/t.jpg" alt="Swakopmund"><img loading="lazy" class="b" src="https://static.wixstatic.com/media/d1ddad_9024c312857a4046a2966019b6a7ec95~mv2.png/v1/crop/x_1170,y_894,w_1038,h_654/fill/w_640,h_403,al_c,q_85,enc_auto/t.jpg" alt="Aus"><img loading="lazy" class="c" src="https://static.wixstatic.com/media/d1ddad_9024c312857a4046a2966019b6a7ec95~mv2.png/v1/crop/x_12,y_1584,w_1116,h_654/fill/w_640,h_375,al_c,q_85,enc_auto/t.jpg" alt="Walvisbay"><img loading="lazy" class="r" src="https://static.wixstatic.com/media/d1ddad_9024c312857a4046a2966019b6a7ec95~mv2.png/v1/crop/x_2256,y_894,w_924,h_1344/fill/w_640,h_931,al_c,q_85,enc_auto/t.jpg" alt="Sesriem Canyon"><img loading="lazy" class="e" src="https://static.wixstatic.com/media/d1ddad_9024c312857a4046a2966019b6a7ec95~mv2.png/v1/crop/x_1170,y_1584,w_1038,h_654/fill/w_640,h_403,al_c,q_85,enc_auto/t.jpg" alt="San Rock Paintings"></section>
+<section class="page collage pcol" id="fishriver"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_6249f5fe7236445c9674c3e330284ad8~mv2.jpeg/v1/fill/w_900,h_1600,al_c,q_70,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_6249f5fe7236445c9674c3e330284ad8~mv2.jpeg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_56f23a19cba74bb0b404942cf74a7603~mv2.jpeg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_87e83af86f07441da98ab68925d6980b~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Fishriver Canyon</h2></section>
+<section class="page collage pcol coll2" id="luderitz"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_aff12adce1a74243a94ee086a7c99de3~mv2.png/v1/fill/w_900,h_1600,al_c,q_80,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_5f45c5d8aaca4970be8df23e8bdd555a~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_b7921508cde44915b2aa6983f76f25b3~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_aff12adce1a74243a94ee086a7c99de3~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Lüderitz</h2></section>
+<section class="page collage coll2" id="aus"><img loading="lazy" class="a" src="https://static.wixstatic.com/media/d1ddad_4cd0a88f68fd442591ab236aea5bad99~mv2.png/v1/fit/w_1400,h_900,q_88,enc_auto/horses-top.jpg" alt="Wild horses of the Namib near Aus"><img loading="lazy" class="b" src="https://static.wixstatic.com/media/d1ddad_2833269a1f2c48f2a469558089789e39~mv2.png/v1/fit/w_1100,h_1650,q_88,enc_auto/horses.jpg" alt="Wild horses at the Garub waterhole"><div class="brush"></div><h2 class="t">Aus</h2></section>
+<section class="page collage pcol" id="kolmanskop"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ecbb5ed079c04309be48353d04b0f9ba~mv2.jpeg/v1/fill/w_900,h_1600,al_c,q_85,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ecbb5ed079c04309be48353d04b0f9ba~mv2.jpeg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_16f0838c29ec40aeae0fb6c48e9ec290~mv2.jpeg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_3584f590b17f43e2beea299a54a707c9~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Kolmanskop</h2></section>
+<section class="page collage pcol" id="tiras"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_64405a57906a459ba0cddd02a81d459f~mv2.png/v1/fill/w_900,h_1600,al_c,q_85,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_8aa155ba98ae489a85dcbf4520966852~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_88,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_931044600a494bc29c1237eecea43a61~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_9c58942165a84d6ba2085fdbb0cdf722~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Tiras Mountains</h2></section>
+<section class="page collage pcol" id="sossusvlei"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_c672bf7472b946b3adf1a7371a398a58~mv2.png/v1/fill/w_900,h_1600,al_c,q_85,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_c672bf7472b946b3adf1a7371a398a58~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_eb66ef6c590c476685b773353e2c443e~mv2.png/v1/fill/w_1000,h_667,al_c,q_85/elim.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_bbf1d6e2018f4230afa8dc9f7dd7d2b9~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Sossusvlei</h2></section>
+<section class="page collage" id="swakopmund"><img loading="lazy" class="a" src="https://static.wixstatic.com/media/d1ddad_ac93d72f7ade44c3aa927d1d498f90d4~mv2.png/v1/fill/w_1080,h_670,al_c,q_88,enc_auto/s.jpg" alt="Swakopmund jetty at sunset"><img loading="lazy" class="b" src="https://static.wixstatic.com/media/d1ddad_5bbcb65064d3479ebc5496cf13bb9c6c~mv2.jpeg/v1/fit/w_1400,h_1400,q_88,enc_auto/s.jpg" alt="Woermann House with its yellow tower, Swakopmund"><div class="brush"></div><h2 class="t">Swakopmund</h2></section>
+<section class="page collage pcol" id="goanikontes"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_9a40193d07dd41e29460c58223fac68f~mv2.png/v1/fill/w_900,h_1600,al_c,q_85,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_9a40193d07dd41e29460c58223fac68f~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_e9a9902c79e7423ca89434dca3391c2a~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_2b63cd7d9f434836a1d3a026544af5e9~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Goanikontes</h2></section>
+<section class="page collage pcol" id="walvisbay"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_1405e7eb740e44e39339f095727684d3~mv2.png/v1/fill/w_900,h_1600,al_c,q_85,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_1405e7eb740e44e39339f095727684d3~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p4"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_38405c312df64a1dabf5204d3c37c9c6~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="Walvis Bay waterfront promenade" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_5c631b7d52aa40c3a73d22a50769b160~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_2ecca20f1be844bd8fc644392dc595ec~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Walvisbay</h2></section>
+<section class="page collage pcol" id="spitzkoppe"><div class="bgp"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_a430800fe25647c9b123c2db2335a338~mv2.png/v1/fill/w_900,h_1600,al_c,q_85,enc_auto/x.jpg" alt=""></div><div class="pcs"><figure class="pc p1"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_a430800fe25647c9b123c2db2335a338~mv2.png/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_f47ac990a95c45f5b525dfa068b4273a~mv2.jpeg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure><figure class="pc p3"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_a913bef277f642f293b9943abd37b0ef~mv2.jpeg/v1/fill/w_1200,h_800,al_c,q_85,enc_auto/x.jpg" alt="" loading="lazy"></figure></div><div class="brush"></div><h2 class="t">Spitzkoppe</h2></section>
+<section class="page sleep" id="brandberg-collage"><h2>Brandberg</h2><figure class="h a"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_a4d70ccdcfd042c2a9c85945a971d3ef~mv2.jpg/v1/fill/w_800,h_1150,al_c,q_85,enc_auto/x.jpg" alt="Sunset over the Brandberg plains"></figure><figure class="h b"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_d87c0d19c3e9402ab39ebf12b857e0d3~mv2.jpg/v1/fill/w_800,h_500,al_c,q_85,enc_auto/x.jpg" alt="Welcome to the Brandberg National Monument Area sign" style="object-position:50% 12%"></figure><figure class="h c"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_c6365ae5a3204914b052ff699f392823~mv2.jpg/v1/fill/w_800,h_500,al_c,q_85,enc_auto/x.jpg" alt="Brandberg massif beyond the grass plains"></figure><figure class="h d"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ca768833e64a4535b1db24c3e8c80957~mv2.jpg/v1/fill/w_800,h_800,al_c,q_85,enc_auto/x.jpg" alt="Camp under a shady tree at Brandberg"></figure><figure class="h e"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ba4c9a1ae3b445fb926617ab54bbaba6~mv2.png/v1/fill/w_800,h_800,al_c,q_85,enc_auto/x.jpg" alt="Desert elephant near Brandberg"></figure><figure class="h f"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_5c5399f5930e49429f421dfc7ed85219~mv2.jpg/v1/fill/w_500,h_700,al_c,q_85,enc_auto/x.jpg" alt="Dry riverbed near Brandberg"></figure><figure class="h g"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_2e98e7443a8c4fc986ca9f0003cc6b26~mv2.jpg/v1/fill/w_1000,h_560,al_c,q_85,enc_auto/x.jpg" alt="Gravel road towards Brandberg"></figure></section>
+<section class="page sleep" id="epupa-collage"><h2>Epupa &amp; Kaokoland</h2><p class="sub">The Kunene River and the Himba people</p><img loading="lazy" class="c1" src="https://static.wixstatic.com/media/d1ddad_15de1f3e359f466b98841f10d1761e07~mv2.png/v1/fill/w_1200,h_780,al_c,q_85,enc_auto/x.jpg" alt="Baobab above the Epupa Falls" style="object-fit:cover;object-position:50% 50%"><img loading="lazy" class="c2" src="https://static.wixstatic.com/media/d1ddad_26d76afd7c7c40e59e78ecf0d2a71477~mv2.jpeg/v1/fill/w_700,h_1000,al_c,q_85,enc_auto/x.jpg" alt="Himba woman in Kaokoland" style="object-fit:cover;object-position:50% 40%"><img loading="lazy" class="c3" src="https://static.wixstatic.com/media/d1ddad_ba4907fe54c8420daf042ceed1f9229d~mv2.png/v1/fill/w_700,h_1000,al_c,q_85,enc_auto/x.jpg" alt="Himba woman with traditional hairstyle" style="object-fit:cover;object-position:70% 50%"><div class="fl"></div></section>
+<section class="page sleep" id="etosha-collage-1"><figure class="h a"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_2dc34e3b04f447ba83b0e786efed79a0~mv2.png/v1/fill/w_1200,h_640,al_c,q_85,enc_auto/x.jpg" alt="Elephant, giraffes, ostrich and zebras at an Etosha waterhole" style="object-position:50% 50%"></figure><figure class="h b"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_2b2467cbcb0543878f49b6811bedc643~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/x.jpg" alt="Sunset over an Etosha waterhole" style="object-position:50% 50%"></figure><figure class="h c"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_0ce66696a669481d98701e6ac72850bb~mv2.jpeg/v1/fill/w_700,h_700,al_c,q_85,enc_auto/x.jpg" alt="Black rhino drinking in Etosha" style="object-position:50% 62%"></figure><figure class="h d"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_b9d49278113f42088fe3d5b02999dfb1~mv2.jpg/v1/fill/w_500,h_800,al_c,q_85,enc_auto/x.jpg" alt="Elephant in Etosha" style="object-position:50% 40%"></figure><figure class="h e"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_857962c0155d49b39de29e49ae86b05a~mv2.jpg/v1/fit/w_1400,h_1400,q_85,enc_auto/x.jpg" alt="Zebra at sunset in Etosha" style="object-position:35% 100%"></figure></section>
+<section class="page sleep" id="etosha-collage-2"><figure class="h a"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_419ff4c94d8e474d884b3a7dbdd529e9~mv2.jpeg/v1/fill/w_1200,h_640,al_c,q_85,enc_auto/x.jpg" alt="Lions at a waterhole in Etosha" style="object-position:50% 62%"></figure><figure class="h b"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_c1e2b004d9894969ba1a88b14925a760~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/x.jpg" alt="Cheetah in Etosha" style="object-position:50% 40%"></figure><figure class="h c"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_4fd33ede1bb540c5860dcfc33b76d391~mv2.png/v1/fill/w_700,h_700,al_c,q_85,enc_auto/x.jpg" alt="Giraffes and an ostrich on the Etosha plains" style="object-position:50% 35%"></figure><figure class="h d"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_0a03b762820749fb88a5d1281cbef723~mv2.jpg/v1/fill/w_500,h_800,al_c,q_85,enc_auto/x.jpg" alt="Lion portrait in Etosha" style="object-position:50% 30%"></figure><figure class="h e"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_9b21366f53394a92bc89617bca482e02~mv2.jpeg/v1/fill/w_1000,h_640,al_c,q_85,enc_auto/x.jpg" alt="Springbok herd in Etosha" style="object-position:50% 50%"></figure></section>
+<section class="page sleep" id="caprivi-3parks"><h2>Three National Parks</h2><p class="sub">Bwabwata, Mudumu and Nkasa Rupara</p><div class="p3"><div class="pk"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_387aa696987d4d0aa1d82456e86f857c~mv2.png/v1/fill/w_600,h_720,al_c,q_88,enc_auto/p.jpg" alt="Wildlife of the Caprivi" style="object-position:50% 50%"></span><div><h4>Bwabwata National Park</h4><p>The biggest of the three, running from the Okavango to the Kwando. Elephants pass through on their way between Botswana and Angola, and lion, buffalo and many antelope live in the woodland. People and cattle share the park, so expect villages along the tar road. Side tracks are sandy and need a 4x4.</p></div></div><div class="pk"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_7abd80667a9e47c080a2ba1d0f63143c~mv2.png/v1/fill/w_600,h_720,al_c,q_88,enc_auto/p.jpg" alt="Wildlife of the Caprivi" style="object-position:50% 50%"></span><div><h4>Mudumu National Park</h4><p>A flat, quiet park on the western bank of the Kwando, made of reed beds, channels and woodland. Look for red lechwe, buffalo, kudu, impala and zebra, and more than 400 bird species. Much of it floods in summer. Tracks are sandy, so bring a 4x4 and collect your entry permit at the park office.</p></div></div><div class="pk"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_86711bc0fee345699bc054278e5b324d~mv2.png/v1/fill/w_600,h_720,al_c,q_88,enc_auto/p.jpg" alt="Wildlife of the Caprivi" style="object-position:50% 50%"></span><div><h4>Nkasa Rupara National Park</h4><p>The smallest and wildest, a maze of floodplain islands and reed channels at the far south. Hippo, elephant, buffalo and lion roam here, and the birdlife is superb. It is best from April to September. Once the floods arrive many tracks cannot be driven, and a 4x4 is a must.</p></div></div></div><div class="fl"></div></section>
+<section class="page sleep" id="buffalo"><h2>Buffalo Core Area</h2><p class="sub">A great insider tip</p><div class="bcs"><div class="cp"><div class="tx"><h4>Where it is</h4><p>Buffalo Core Area, also known as Buffalo Park, lies on the eastern side of the Okavango in the Kavango region. It covers 629 km² and has been part of Bwabwata National Park since that park was proclaimed in 2007.</p></div><img loading="lazy" class="th" src="https://static.wixstatic.com/media/d1ddad_626f23b539c14adf80886036b342aaf1~mv2.png/v1/fill/w_300,h_300,al_c,q_85,enc_auto/p.jpg" alt="Cape buffalo"></div><div class="cp"><div class="tx"><h4>How to find it</h4><p>Coming from Divundu, drive about 10 km past the Okavango bridge on the Trans-Caprivi Highway. A sign for Buffalo points to the right.</p></div><img loading="lazy" class="th" src="https://static.wixstatic.com/media/d1ddad_631640c4f0ca47f281ef5f380fba9004~mv2.png/v1/fill/w_300,h_300,al_c,q_85,enc_auto/p.jpg" alt="Yellow-billed hornbill"></div><div class="cp"><div class="tx"><h4>An insider tip</h4><p>Game viewing here is excellent, and few visitors know about it. Big herds of roan and sable antelope are the special feature.</p></div><img loading="lazy" class="th" src="https://static.wixstatic.com/media/d1ddad_c60c71a8c2c245d3b90510a59df1b307~mv2.png/v1/fill/w_300,h_300,al_c,q_85,enc_auto/p.jpg" alt="Kudu bull"></div><div class="cp"><div class="tx"><h4>Across the river</h4><p>On the other side of the Okavango lies Mahango Game Reserve.</p></div><img loading="lazy" class="th" src="https://static.wixstatic.com/media/d1ddad_5795d864268a45abbed73405a52ee1ce~mv2.png/v1/fill/w_300,h_300,al_c,q_85,enc_auto/p.jpg" alt="African wild dog"></div><div class="bph"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_61e2a6e6868243ffaad6811194bf3548~mv2.png/v1/fill/w_800,h_250,fp_0.5_0.3,q_88,enc_auto/p.jpg" alt="Lioness looking up"></div></div></section>
+<section class="page sleep" id="buffalo-wildlife"><h2>Buffalo Park Wildlife</h2><p class="sub">Animals you may see</p><div class="chips wph"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_387aa696987d4d0aa1d82456e86f857c~mv2.png/v1/fill/w_500,h_380,al_c,q_88,enc_auto/p.jpg" alt="Elephants at the river"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_86711bc0fee345699bc054278e5b324d~mv2.png/v1/fill/w_500,h_380,al_c,q_88,enc_auto/p.jpg" alt="Hippos in the water"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_dedfae772a684a1b87cdc5d279c2ce00~mv2.png/v1/fill/w_500,h_380,al_c,q_88,enc_auto/p.jpg" alt="Zebra"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_7abd80667a9e47c080a2ba1d0f63143c~mv2.png/v1/fill/w_500,h_380,al_c,q_88,enc_auto/p.jpg" alt="Impala"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_4037a5938eec420b8d46cf408c0366f4~mv2.png/v1/fill/w_500,h_380,al_c,q_88,enc_auto/p.jpg" alt="Crocodile"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_68910944440445c6a14d1b9b145386f3~mv2.png/v1/fill/w_500,h_380,al_c,q_88,enc_auto/p.jpg" alt="Leopard"></div><div class="bcs"><div class="cp"><h4>Following the seasons</h4><p>Elephant, buffalo, zebra and wildebeest move with the seasons. They stay by the Okavango River in the dry season and go inland in the wet season. While they are inland, predators are often seen on the river side.</p></div><div class="cp"><h4>The old army station</h4><p>Part of the park lies among the ruins of an old South African army station, often visited by impala and kudu. You may leave the car and climb the large termite hills along the river for views and photos.</p></div><div class="bph"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ead19e54495849a78955435e09b6123d~mv2.png/v1/fill/w_800,h_250,fp_0.5_0.38,q_88,enc_auto/p.jpg" alt="Lioness resting in the grass"></div></div></section>
+<section class="page sleep" id="caprivi-wildlife"><h2>Wildlife of the Caprivi</h2><p class="sub">Animals you may see</p><div class="wcol"><figure class="wt w2"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_83080c42a0ff4995affc484baae344b3~mv2.png/v1/fill/w_868,h_400,al_c,q_88,enc_auto/p.jpg" alt="Elephants beside the river"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_626f23b539c14adf80886036b342aaf1~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Cape buffalo"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_bd4a69accabe4a7097c47f695291fa9e~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Hippo in the shallows"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_d49e14b982b64026bc605c4d4cd540a9~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Nile crocodile"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_11077a5f4a3c40c7882bb0803b8f9f84~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Male lion"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_edb0e2289f5a460681972dfffa660931~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Leopard resting"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_5795d864268a45abbed73405a52ee1ce~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="African wild dog"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_70e23819534e482eafd91161ac399fba~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Waterbuck"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_c60c71a8c2c245d3b90510a59df1b307~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Kudu bull"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_bed38154077347aca0d389e25ebbbc47~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Zebra stripes"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_631640c4f0ca47f281ef5f380fba9004~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Yellow-billed hornbill" style="object-position:42% 50%"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_7abd80667a9e47c080a2ba1d0f63143c~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Impala"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ead19e54495849a78955435e09b6123d~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Lioness resting in the grass"></figure><figure class="wt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_68910944440445c6a14d1b9b145386f3~mv2.png/v1/fill/w_420,h_400,al_c,q_88,enc_auto/p.jpg" alt="Leopard"></figure></div></section>
+<section class="page sleep" id="caprivi-kwando"><h2>Around Kongola</h2><p class="sub">Kwando Core Area and a living museum</p><div class="pcs"><div class="pc"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_387aa696987d4d0aa1d82456e86f857c~mv2.png/v1/fill/w_700,h_260,fp_0.5_0.72,q_88,enc_auto/p.jpg" alt="Wildlife of Botswana"></span><h4>Kwando Core Area</h4><p>The Kwando Core Area (also called Kwando Game Park) lies on the western bank of the Kwando River and is part of Bwabwata National Park. It covers about 1,280 km². This is 4x4 country only, and many of the tracks are very sandy.</p></div><div class="pc"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_b79001df5933450da599770be60a3489~mv2.png/v1/fill/w_700,h_260,fp_0.5_0.55,q_88,enc_auto/p.jpg" alt="Mafwe Living Museum sign"></span><h4>Mafwe Living Museum</h4><p>An open-air museum where you learn about the traditional culture and the original way of life of the Mafwe people. The Mafwe show and explain their traditions with great pride, and a guide translates into English.</p></div></div></section>
+<section class="page sleep" id="caprivi-parks"><h2>Mudumu and Nkasa Rupara</h2><p class="sub">Two smaller parks in the south</p><div class="pcs"><div class="pc"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_0e6a9a166dc54459bb49fa19d8e0992d~mv2.png/v1/fill/w_700,h_260,fp_0.55_0.35,q_88,enc_auto/p.jpg" alt="Wildlife of Botswana"></span><h4>Mudumu National Park</h4><p>Mudumu lies in the Caprivi Strip, with the Kwando River as its western edge. It covers about 1,000 km² and has a landscape that is unusual for Namibia: rivers, reed islands and flat ground without any natural rise.</p></div><div class="pc"><span class="pt"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_ad238c95a7874f43ae71cd5bbe09d913~mv2.jpeg/v1/fill/w_700,h_260,fp_0.5_0.45,q_88,enc_auto/p.jpg" alt="Wildlife of Botswana"></span><h4>Nkasa Rupara National Park</h4><p>At about 320 km², Nkasa Rupara (formerly Mamili National Park) is one of Namibia’s smaller parks. It lies at the far southern end of the Caprivi Strip, just below Mudumu. You reach it from Kongola or Katima Mulilo on the C49.</p></div></div><div class="jyad jyh" style="top:155cqw"><a class="jyt" href="https://vanscapesnamibia.com/" target="_blank" rel="noopener">Book This Jimny!</a><svg class="jya" viewBox="640 508 100 112" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M662 548 C654 526 690 514 706 527 C719 539 702 554 687 547 C676 541 692 524 712 522 C734 520 732 562 716 582 C706 596 682 604 654 606"/><path d="M672 590 L652 606 L671 616"/></g></svg><a class="jyc" href="https://vanscapesnamibia.com/" target="_blank" rel="noopener"><img loading="lazy" src="https://static.wixstatic.com/media/d1ddad_08595de119eb4783b8bdcd24382dbfcf~mv2.png/v1/fit/w_900,h_700,q_90/jimny.png" alt="Rent a Jimny"></a><a class="jyp" href="https://vanscapesnamibia.com/" target="_blank" rel="noopener">N$1,400 per day</a></div></section>
+</div></div></section></main>
+
+<footer class="foot"><div class="foot-in">
+<img src="/logo.png" alt="Road2Namibia" width="230" height="66">
+<div class="tl">Free, well-paced self-drive road trips through Namibia.</div>
+</div>
+<div class="cr">&copy; 2026 Road2Namibia. All rights reserved. Photos: Adobe Stock.</div>
+</footer></body>
+</html>
