@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Road trips | Road2Namibia</title>
+<meta name="description" content="The four Road2Namibia self-drive road trips on the map, with distances, nights and a map key for each.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&family=Nunito+Sans:wght@400;500;600;700&family=Italiana&family=Marcellus&display=swap&family=Gaegu:wght@400;700&family=Raleway:wght@600;700;800" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FCFBFA;color:#5C2E14;font-family:'Nunito Sans',system-ui,sans-serif}
+a{color:#AC5A23}
+.nav{padding:0 24px;border-bottom:1px solid #E8D8BC;background:#FCFBFA}
+.nav-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0}
+.nav-in img{width:176px;height:auto;display:block}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500;flex-wrap:wrap}
+.links a{color:#5C2E14;text-decoration:none}
+.links a:hover{color:#AC5A23}
+.hero{position:relative;color:#FBF4E6;padding:0 24px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_3a56606667834cbb9383f87de09e7a4f~mv2.jpeg/v1/fill/w_2400,h_806,al_c,q_80,enc_auto/hero.jpg) center 55%/cover no-repeat}
+.haze{position:absolute;inset:0;background:rgba(60,30,12,.42)}
+.hero-in{position:relative;max-width:1200px;margin:0 auto;padding:150px 0}
+h1{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:76px;line-height:1.02;letter-spacing:-.035em;max-width:900px}
+h1 span{color:#CE8843}
+.trips{padding:0 24px}
+.trips-in{max-width:1200px;margin:0 auto;padding:88px 0 96px;display:flex;flex-direction:column;gap:32px}
+.trips h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.trips .sub{margin:10px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tile{position:relative;overflow:hidden;border-radius:26px;min-height:340px;background:#5C2E14 center/cover no-repeat;color:#FBF4E6;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;transition:transform .2s}
+.tile:hover{transform:translateY(-4px)}
+.tile .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.92) 0%,rgba(60,30,12,.35) 55%,rgba(60,30,12,.05) 100%)}
+.tile .txt{position:relative;display:flex;flex-direction:column;gap:6px}
+.tile .n{font-family:'Nunito',sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-.03em}
+.tile .d{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.tile .c{font-family:'Nunito',sans-serif;font-weight:800;font-size:20px;line-height:1.2;color:#FBF4E6}
+.tile .go{font-weight:800;font-size:15px;color:#EBA67A;margin-top:6px}
+.guide{padding:0 24px}
+.guide-in{max-width:1200px;margin:0 auto;padding:0 0 96px}
+.guide-card{background:#FCFBFA;border:1px solid #E8D8BC;border-radius:32px;padding:56px 40px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.guide-logo{width:300px;height:auto;display:block}
+.guide h3{margin:8px 0 0;font-family:'Nunito',sans-serif;font-weight:800;font-size:52px;line-height:1.05;letter-spacing:-.025em;color:#5C2E14}
+.guide .len{font-size:18px;font-weight:700;color:#6A4A38}
+.guide .lead{margin:0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}
+.guide-mock{width:100%;max-width:900px;height:auto;display:block;margin-top:8px}
+.guide-btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:6px}
+.btn{display:inline-block;background:#CE8843;color:#5C2E14;font-family:'Nunito',sans-serif;font-weight:800;font-size:19px;padding:17px 34px;border-radius:999px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#D9995A}
+.textlink{font-weight:800;font-size:16px;color:#AC5A23;text-decoration:none}
+.visa{padding:0 24px}
+.visa-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:32px}
+.visa-top{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.visa h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.visa h2 span{color:#CE8843}
+.visa .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38}
+.visa-photo{border-radius:26px;min-height:380px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_c8f666adc95845fbb639c6db196b7457~mv2.jpeg/v1/fill/w_1200,h_840,al_c,q_80,enc_auto/solitaire.jpg) center/cover no-repeat}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.step{background:#FBF4E6;border:1px solid #E8D8BC;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.step .num{width:52px;height:52px;border-radius:16px;background:#CE8843;color:#5C2E14;font-family:'Nunito',sans-serif;font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center}
+.step .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}
+.step .b{font-size:16px;line-height:1.6;color:#6A4A38}
+.visa-row{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}
+.fees{flex:1 1 520px;background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.fees .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}
+.fee-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;font-size:15px;line-height:1.5}
+.fee-grid div{padding:12px 0;border-bottom:1px solid #EFE0C4}
+.fee-grid .h{padding:10px 0;border-bottom:2px solid #EFE0C4;font-weight:800;color:#AC5A23}
+.fee-grid .r{font-weight:700}
+.fee-grid .last{border-bottom:0}
+.note{font-size:14px;color:#7A5A47}
+.tip{flex:1 1 340px;background:#FBF4E6;border:1px solid #E8D8BC;border-left:5px solid #CE8843;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.tip .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.tip .b{font-size:16px;line-height:1.6}
+.visa-cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.safety{position:relative;padding:0 24px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_966216789e8e4e539c8680cfb19f1642~mv2.jpeg/v1/fill/w_2400,h_1600,al_c,q_80,enc_auto/dunes.jpg) center 40%/cover no-repeat;color:#FBF4E6}
+.safety .haze2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,30,12,.5) 0%,rgba(60,30,12,.25) 45%,rgba(60,30,12,.55) 100%)}
+.safety-in{position:relative;max-width:1200px;margin:0 auto;padding:120px 0;display:flex;flex-direction:column;gap:40px}
+.safety h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em}
+.safety h2 span{color:#CE8843}
+.safety .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#F3E6CE;max-width:680px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.rule{background:rgba(60,30,12,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(251,244,230,.25);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.rule .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px;color:#EBA67A}
+.rule .b{font-size:16px;line-height:1.6;color:#F3E6CE}.car{padding:0 24px}
+.car-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.car-main{flex:1.15 1 520px;display:flex;flex-direction:column;gap:28px}
+.car h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.car h2 span{color:#CE8843}
+.car .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}
+.car-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ccard{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.ccard .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px;color:#AC5A23}
+.ccard .b{font-size:16px;line-height:1.6}
+.car-photo{flex:.85 1 360px;min-height:520px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_6f297332e57d4435a4d3cbc0215b115e~mv2.png/v1/fill/w_900,h_1170,al_c,q_80,enc_auto/4x4-track.jpg) center/cover no-repeat}.partner{padding:0 24px}
+.partner-in{max-width:1200px;margin:0 auto;padding:0 0 96px}
+.plabel{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A47;font-weight:700;margin-bottom:10px}
+.pcard{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:28px;overflow:hidden;display:flex;flex-wrap:wrap;align-items:stretch}
+.pimg{flex:1.5 1 520px;max-width:682px;display:flex;align-items:center;line-height:0;background:#FCFBFA}
+.pimg img{width:100%;height:auto;display:block}
+.pbody{flex:1 1 320px;padding:32px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pbody .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.pbody .b{font-size:17px;line-height:1.6;color:#6A4A38}
+.pcontact{display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
+.pcontact b{color:#AC5A23}
+.pcontact a{color:#5C2E14}.when{padding:0 24px;background:#FBF4E6}
+.when-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:36px}
+.when h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.when h2 span{color:#CE8843}
+.when .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.season{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.season .ph{height:150px;background:#5C2E14 center/cover no-repeat}
+.season .bd{padding:22px;display:flex;flex-direction:column;gap:8px}
+.season .m{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#AC5A23;font-weight:800}
+.season .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.season .b{font-size:15px;line-height:1.6;color:#6A4A38}
+.coast{font-size:15px;line-height:1.6;color:#6A4A38}
+.coast b{color:#5C2E14}.take{padding:0 24px}
+.take-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.take-top{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.take-intro{flex:1.1 1 480px;display:flex;flex-direction:column;gap:16px}
+.take h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.take h2 span{color:#CE8843}
+.take .sub{margin:0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:600px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.badge{font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:8px 16px;border-radius:999px}
+.badge.a{background:#CE8843;color:#5C2E14}
+.badge.d{background:#5C2E14;color:#FBF4E6}
+.tagline{font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#AC5A23}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#FFFFFF;border:1px solid #E8D8BC;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700}
+.van{flex:.9 1 380px;height:320px;border-radius:26px;background:url(https://static.wixstatic.com/media/d1ddad_6a9869b660514b538bfd089f9ca6fd5d~mv2.png/v1/fit/w_1200,h_600,q_90/van.png) center 82%/80% auto no-repeat,#5C2E14 url(https://static.wixstatic.com/media/d1ddad_6918e6db23f9441ebee41ff20158ed52~mv2.jpeg/v1/fill/w_1000,h_700,al_c,q_85,enc_auto/bg.jpg) center/cover no-repeat}.van{position:relative;height:440px;background-position:center 98%,center!important;background-size:68% auto,cover!important}.van .vt{position:absolute;left:4%;top:5%;width:62%;font-family:Gaegu,"Patrick Hand",cursive;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.5);line-height:1.1}.van .vt b{display:block;font-size:30px;font-weight:700;margin-bottom:6px}.van .vt span{display:block;font-size:22px;font-weight:700}.van .va{position:absolute;left:62%;top:4%;width:12%;height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.take-mid{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.mosaic{flex:1 1 420px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:260px 220px;gap:12px}
+.mo{position:relative;border-radius:20px;overflow:hidden;background:#5C2E14 center/cover no-repeat}
+.mo.wide{grid-column:1/3}
+.mo span{position:absolute;left:12px;bottom:12px;background:rgba(60,30,12,.75);color:#FBF4E6;font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px}
+.itin{flex:1 1 460px;background:#FFFFFF;border:1px solid #E8D8BC;border-radius:24px;padding:12px 26px;display:flex;flex-direction:column}
+.itin .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:24px;padding:12px 0 4px}
+.day{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #EFE0C4}
+.day:last-child{border-bottom:0}
+.day .dn{flex:none;min-width:84px;background:#5C2E14;color:#FBF4E6;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;padding:6px 10px;border-radius:8px;text-align:center}
+.day .dt{font-family:'Nunito',sans-serif;font-weight:800;font-size:17px}
+.day .dd{font-size:14px;color:#6A4A38}
+.day .ds{font-size:14px;font-weight:700;color:#AC5A23}
+.take-cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.take-cta .note a{color:#5C2E14}.pack{padding:0 24px}
+.pack-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:32px}
+.pack h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.pack h2 span{color:#CE8843}
+.pack .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.ptiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ptile{position:relative;overflow:hidden;height:240px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.ptile:hover{transform:translateY(-4px)}
+.ptile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.ptile .lb{position:absolute;left:18px;bottom:16px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:24px}.before{padding:0 24px}
+.before-in{max-width:1200px;margin:0 auto;padding:0 0 96px;display:flex;flex-direction:column;gap:36px}
+.before-top{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.before h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.before h2 span{color:#CE8843}
+.before .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38}
+.before-photo{border-radius:26px;min-height:340px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_e3104d7730c1475ea129a7b84cc01023~mv2.jpeg/v1/fill/w_1200,h_760,al_c,q_80,enc_auto/road.jpg) center/cover no-repeat}
+.bcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.bcard{background:#FFFFFF;border:1px solid #E8D8BC;border-top:5px solid #CE8843;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.bcard .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:22px}
+.bcard .b{font-size:16px;line-height:1.6;color:#6A4A38}
+.bcard .b a{color:#AC5A23;font-weight:700}.connect{padding:0 24px;background:#FBF4E6}
+.connect-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.connect-photo{flex:.85 1 360px;min-height:520px;border-radius:26px;background:#5C2E14 url(https://static.wixstatic.com/media/d1ddad_3e2b12fd88314e869cf275427dca379e~mv2.jpeg/v1/fill/w_1000,h_1300,al_c,q_80,enc_auto/spitzkoppe.jpg) center/cover no-repeat}
+.connect-main{flex:1.15 1 520px;display:flex;flex-direction:column;gap:28px}
+.connect h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.connect h2 span{color:#CE8843}
+.connect .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:620px}.camp{padding:0 24px}
+.camp-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.camp h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.camp h2 span{color:#CE8843}
+.camp .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.opt{background:#FBF4E6;border:1px solid #E8D8BC;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.opt .ph{height:300px;background:#5C2E14 center/cover no-repeat}
+.opt .bd{padding:28px;display:flex;flex-direction:column;gap:14px}
+.opt .t{font-family:'Nunito',sans-serif;font-weight:800;font-size:30px;letter-spacing:-.01em}
+.opt .i{font-size:17px;line-height:1.6;color:#6A4A38}
+.pl{display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.55}
+.pl div{display:flex;gap:10px}
+.pl .p{color:#CE8843;font-weight:900}
+.pl .w{color:#AC5A23;font-weight:900}
+.mix{background:#FFFFFF;border:1px solid #E8D8BC;border-left:5px solid #CE8843;border-radius:20px;padding:22px 26px;font-size:17px;line-height:1.6}
+.mix b{font-family:'Nunito',sans-serif;font-size:19px}.stay{padding:0 24px;background:#FBF4E6}
+.stay-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.stay h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.stay h2 span{color:#CE8843}
+.stay .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.rtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.rtile{position:relative;overflow:hidden;height:200px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.rtile:hover{transform:translateY(-4px)}
+.rtile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.rtile .lb{position:absolute;left:16px;right:16px;bottom:14px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:20px;line-height:1.15}.towns{padding:0 24px}
+.towns-in{max-width:1200px;margin:0 auto;padding:96px 0;display:flex;flex-direction:column;gap:32px}
+.towns h2{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.03em;color:#5C2E14}
+.towns h2 span{color:#CE8843}
+.towns .sub{margin:14px 0 0;font-size:22px;line-height:1.5;color:#6A4A38;max-width:760px}
+.ttiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.ttile{position:relative;overflow:hidden;height:170px;border-radius:22px;background:#EFE0C4 center/cover no-repeat;text-decoration:none;display:block;transition:transform .2s}
+.ttile:hover{transform:translateY(-4px)}
+.ttile .sh{position:absolute;inset:0;background:linear-gradient(0deg,rgba(60,30,12,.65) 0%,rgba(60,30,12,0) 60%)}
+.ttile .lb{position:absolute;left:16px;bottom:14px;color:#FFFFFF;font-family:'Nunito',sans-serif;font-weight:800;font-size:20px}
+.ttile.nophoto .sh{display:none}
+.ttile.nophoto .lb{color:#5C2E14}.towns.band{background:#FBF4E6}
+.towns.cont .towns-in{padding-top:0}.foot{background:#5C2E14;border-top:1px solid #7A4A2E;color:#EBD9BC;padding:48px 24px 28px}
+.foot-in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
+.foot-in img{width:230px;height:auto;display:block;box-sizing:border-box;background:#FBF4E6;padding:12px 18px;border-radius:16px}
+.foot .tl{font-size:15px;line-height:1.55;max-width:360px}
+.foot .cr{max-width:1200px;margin:24px auto 0;border-top:1px solid #7A4A2E;padding-top:18px;font-size:13px}.ghero{position:relative;padding:36px 24px 20px;background:#FCFBFA}
+.gh-band{height:64px;background:#CE8843}
+.gh-in{position:relative;max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:48px}
+.gh-pic{position:relative;flex:0 0 400px}
+.gh-tablet{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 28px rgba(92,46,20,.28))}
+.gh-badge{position:absolute;left:-18px;bottom:70px;width:140px;height:140px;display:flex;align-items:center;justify-content:center;background:#F2CC6B;clip-path:polygon(100.0% 50.0%,92.5% 56.7%,97.6% 65.5%,88.3% 69.5%,90.5% 79.4%,80.4% 80.4%,79.4% 90.5%,69.5% 88.3%,65.5% 97.6%,56.7% 92.5%,50.0% 100.0%,43.3% 92.5%,34.5% 97.6%,30.5% 88.3%,20.6% 90.5%,19.6% 80.4%,9.5% 79.4%,11.7% 69.5%,2.4% 65.5%,7.5% 56.7%,0.0% 50.0%,7.5% 43.3%,2.4% 34.5%,11.7% 30.5%,9.5% 20.6%,19.6% 19.6%,20.6% 9.5%,30.5% 11.7%,34.5% 2.4%,43.3% 7.5%,50.0% 0.0%,56.7% 7.5%,65.5% 2.4%,69.5% 11.7%,79.4% 9.5%,80.4% 19.6%,90.5% 20.6%,88.3% 30.5%,97.6% 34.5%,92.5% 43.3%);font-family:'Nunito',sans-serif;flex-direction:column;line-height:1;text-decoration:none;cursor:pointer;transition:transform .2s;font-weight:900;font-size:34px;letter-spacing:.02em;color:#5C2E14;transform:rotate(-8deg)}
+.gh-badge small{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.gh-badge:hover{transform:rotate(-8deg) scale(1.08)}
+.gh-txt{flex:1 1 440px;max-width:480px;margin-top:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.gh-logo{width:200px;height:auto;display:block}
+.gh-txt h3{margin:0;font-family:'Nunito',sans-serif;font-weight:800;font-size:52px;line-height:1.05;letter-spacing:-.025em;color:#5C2E14}
+.gh-txt h3 span{color:#CE8843}
+.gh-len{font-size:18px;font-weight:700;color:#6A4A38}
+.gh-lead{margin:0;font-size:22px;line-height:1.5;color:#6A4A38}
+.gh-pill{display:inline-block;background:#CE8843;color:#FCFBFA;font-family:'Nunito',sans-serif;font-weight:900;font-size:24px;padding:10px 30px;border-radius:999px}
+.gh-btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:4px}
+.ghinside{padding:0 24px 40px;background:#FCFBFA}
+.ghi-in{max-width:1000px;margin:0 auto}
+.ghi-in .guide-mock{margin:0 auto}
+.tile.cv{min-height:0;padding:0;background:none;overflow:visible;display:flex;flex-direction:column;gap:14px;color:#5C2E14}
+.tile.cv .cvimg{position:relative;display:block;aspect-ratio:1000/1414;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(92,46,20,.22);background:#EFE0C4}
+.tile.cv .cvimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tile.cv .cvt{position:absolute;left:0;right:0;top:7%;text-align:center;font-family:'Nunito',sans-serif;font-weight:700;font-size:15px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tile.cv .cvp{position:absolute;left:0;right:0;top:38%;text-align:center;color:#fff;padding:0 8%;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.tile.cv .cvp strong{display:block;font-family:'Nunito',sans-serif;font-weight:800;font-size:28px;line-height:1.1}
+.tile.cv .cvp i{display:block;font-style:normal;font-family:'Nunito',sans-serif;font-weight:700;font-size:18px;margin-top:8px}
+.tile.cv .cvband{position:absolute;left:3.3cqw;right:3.3cqw;top:14%;height:28%;background:rgba(212,186,158,.5);z-index:1}
+.tile.cv .cvgt{position:absolute;left:0;right:0;top:6.5%;text-align:center;color:#fff;font:4.4cqw 'Marcellus',Georgia,serif;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.3);z-index:1}
+.tile.cv .cvti{position:absolute;left:0;right:0;top:15%;text-align:center;color:#fff;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.2)}
+.tile.cv .cvti strong{display:block;font:400 13.4cqw/1 'Italiana',Georgia,serif}
+.tile.cv .cvti i{display:block;font:normal 6.4cqw 'Marcellus',Georgia,serif;margin-top:1.6cqw}
+.tile.cv .cvhl{position:absolute;left:3.3cqw;right:3.3cqw;top:42%;height:7.2%;background:#8B5A3C;color:#fff;font:3.5cqw 'Marcellus',Georgia,serif;letter-spacing:.02em;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.2cqw;z-index:1}
+.tile.cv .cap{display:flex;flex-direction:column;gap:2px}
+.tile.cv .cap b{font-family:'Nunito',sans-serif;font-weight:900;font-size:26px;line-height:1.1}
+.tile.cv .cap span{font-family:'Nunito',sans-serif;font-weight:800;font-size:19px}
+.tile.cv .cap em{font-style:normal;font-weight:800;font-size:15px;color:#AC5A23;margin-top:4px}
+.tile.cv:hover{transform:translateY(-4px)}
+.tile.cv .cvimg.fr{container-type:inline-size;background:#fff;box-shadow:0 14px 34px rgba(92,46,20,.22)}
+.tile.cv .cvimg.fr img{inset:3.3cqw;width:calc(100% - 6.6cqw);height:calc(100% - 6.6cqw);border-radius:2px}
+.tile.cv .cvimg.fr::before,.tile.cv .cvimg.fr::after{content:"";position:absolute;left:50%;width:12.5cqw;height:12.5cqw;margin-left:-6.25cqw;border-radius:50%;background:#fff;z-index:2}
+.tile.cv .cvimg.fr::before{top:-2.95cqw}
+.tile.cv .cvimg.fr::after{bottom:-2.95cqw}
+.ghi-in{max-width:1100px;margin:0 auto}
+.gi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;justify-content:center}
+.gi-item{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.gi-item img{width:100%;max-width:340px;height:auto;border-radius:6px;box-shadow:0 14px 34px rgba(92,46,20,.22)}
+.gi-item figcaption{font-family:inherit;font-weight:400;font-size:20px;line-height:1.5;color:#6A4A38;max-width:320px}
+.tile.cv .cap b i{font-style:normal;font-weight:700;font-size:17px;white-space:nowrap}
+@media (max-width:700px){.tile.cv .cap b i{display:block;font-size:14px;margin-top:2px}.tile.cv{min-height:0;padding:0;border-radius:0}.tile.cv .cap b{font-size:20px}.tile.cv .cap span{font-size:15px}.tile.cv .cvp strong{font-size:17px}.tile.cv .cvp i{font-size:13px}.tile.cv .cvt{font-size:11px}
+.pbody .t{font-size:36px}
+.ghinside{padding:16px 20px 48px}
+
+.ghero{padding:40px 20px 48px}
+.gh-band{height:72px}
+.gh-in{flex-direction:column;align-items:center;gap:32px}
+.gh-pic{flex:0 0 auto;width:78%;max-width:320px}
+.gh-badge{left:-14px;bottom:44px;width:104px;height:104px;font-size:26px}
+.gh-badge small{font-size:10px}
+.gh-txt{margin-top:0;max-width:none}
+.gh-logo{width:170px}
+.gh-txt h3{font-size:34px}
+.gh-lead{font-size:18px}
+
+ .towns-in{padding:64px 0;gap:24px}
+ .towns h2{font-size:36px}
+ .towns .sub{font-size:18px}
+ .ttiles{grid-template-columns:1fr 1fr;gap:12px}
+ .ttile{height:130px;border-radius:18px}
+ .ttile .lb{font-size:17px} .stay-in{padding:64px 0;gap:24px}
+ .stay h2{font-size:36px}
+ .stay .sub{font-size:18px}
+ .rtiles{grid-template-columns:1fr 1fr;gap:12px}
+ .rtile{height:150px;border-radius:18px}
+ .rtile .lb{font-size:17px} .camp-in{padding:64px 0;gap:24px}
+ .camp h2{font-size:36px}
+ .camp .sub{font-size:18px}
+ .opts{grid-template-columns:1fr}
+ .opt .ph{height:220px}
+ .opt .bd{padding:22px}
+ .opt .t{font-size:24px} .connect-in{padding:64px 0;gap:24px}
+ .connect-photo{min-height:240px;border-radius:20px;order:2}
+ .connect h2{font-size:36px}
+ .connect .sub{font-size:18px} .before-in{padding:0 0 64px;gap:24px}
+ .before-top{grid-template-columns:1fr;gap:22px}
+ .before h2{font-size:36px}
+ .before .sub{font-size:18px}
+ .before-photo{min-height:220px;border-radius:20px}
+ .bcard{padding:20px} .pack-in{padding:0 0 64px;gap:24px}
+ .pack h2{font-size:36px}
+ .pack .sub{font-size:18px}
+ .ptiles{grid-template-columns:1fr 1fr;gap:12px}
+ .ptile{height:160px;border-radius:18px}
+ .ptile .lb{font-size:19px;left:14px;bottom:12px} .take-in{padding:64px 0;gap:24px}
+ .take h2{font-size:36px}
+ .take .sub{font-size:18px}
+ .van{border-radius:20px}.van{height:330px!important}.van .vt{width:92%}.van .vt b{font-size:24px}.van .vt span{font-size:18px}.van .va{display:none}
+ .mosaic{grid-template-rows:180px 150px}
+ .itin{padding:8px 18px}
+ .day .dn{min-width:70px} .when-in{padding:64px 0;gap:24px}
+ .when h2{font-size:36px}
+ .when .sub{font-size:18px}
+ .seasons{grid-template-columns:1fr 1fr;gap:12px}
+ .season .ph{height:110px}
+ .season .bd{padding:16px}
+ .season .t{font-size:18px}
+ .season .b{font-size:14px} .partner-in{padding:0 0 64px}
+ .pimg{flex-basis:100%;max-width:none}
+ .pbody{padding:22px}
+ .pbody .t{font-size:24px} .car-in{padding:64px 0;gap:28px}
+ .car h2{font-size:36px}
+ .car .sub{font-size:18px}
+ .car-cards{grid-template-columns:1fr}
+ .ccard{padding:20px}
+ .car-photo{min-height:260px;border-radius:20px} .safety-in{padding:72px 0;gap:28px}
+ .safety h2{font-size:36px}
+ .safety .sub{font-size:18px}
+ .rules{grid-template-columns:1fr}
+ .rule{padding:20px} .visa-in{padding:0 0 64px;gap:24px}
+ .visa-top{grid-template-columns:1fr;gap:22px}
+ .visa h2{font-size:36px}
+ .visa .sub{font-size:18px}
+ .visa-photo{min-height:230px;border-radius:20px}
+ .steps{grid-template-columns:1fr}
+ .step{padding:22px}
+ .fees,.tip{padding:22px}
+ .fee-grid{font-size:13px} .guide-in{padding:0 0 64px}
+ .guide-card{padding:36px 20px;border-radius:24px}
+ .guide-logo{width:220px}
+ .guide h3{font-size:34px}
+ .guide .lead{font-size:18px}
+ .btn{font-size:17px;padding:15px 28px}
+ .trips-in{padding:56px 0 64px;gap:24px}
+ .trips h2{font-size:36px}
+ .trips .sub{font-size:18px}
+ .tiles{grid-template-columns:1fr 1fr;gap:14px}
+ .tile{min-height:210px;padding:18px;border-radius:20px}
+ .tile .n{font-size:44px}
+ .tile .d{font-size:18px}
+ .nav-in img{width:140px}
+ .links{gap:18px;font-size:14px}
+ .hero-in{padding:90px 0}
+ h1{font-size:40px;line-height:1.06}
+}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a href="/"><img src="/logo.png" alt="Road2Namibia home" width="176" height="51"></a>
+<nav class="links"><a href="/road-trips/">Road trips</a><a href="#">Self-drive 101</a></nav>
+</div></header>
+<main><section class="trips"><div class="trips-in"><style id="rmaps-css">.rmcard{container-type:inline-size}.rmcard .mlegend{margin:4cqw 4cqw 0;background:#fff;border:1px solid #e8d9bd;border-radius:3cqw;padding:3cqw 3.5cqw 3.2cqw}
+.rmcard .mlegend h4{font:400 3.6cqw 'Marcellus',Georgia,serif;letter-spacing:.3em;color:#9e624c;text-align:center;margin:0 0 2.4cqw}
+.rmcard .mlegend ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:2.5cqw;row-gap:1.9cqw}
+.rmcard .mlegend li{display:flex;align-items:center;gap:2cqw;min-width:0}
+.rmcard .mlegend li b{flex:none;width:5.4cqw;height:5.4cqw;border-radius:50%;background:#9e624c;color:#fff;font:700 3cqw/5.4cqw 'Raleway',Arial,sans-serif;text-align:center}
+.rmcard .mlegend li span{font:700 3.3cqw/1.15 'Raleway',Arial,sans-serif;color:#3b2417}
+.rmcard .mlegend li.rk{flex-direction:column;align-items:flex-start;gap:.7cqw;font:600 2.7cqw/1.2 'Raleway',Arial,sans-serif;color:#3b2417}
+.rmcard .mlegend li.rk span{display:flex;align-items:center;gap:1.6cqw}
+.rmcard .mlegend li.rk i{flex:none;width:7cqw;height:1.3cqw;border-radius:1cqw;background:#9a5f4a}.rmcard .mlegend li.rk .kb i{background:#d08a2e}
+.rmcard[href^="/free-guide-north-east/"] .mlegend ul{grid-template-rows:repeat(7,auto);row-gap:1.5cqw;column-gap:2cqw}.rmcard[href^="/free-guide-north-east/"] .mlegend li span{font-size:3.1cqw}
+.rmcard[href^="/free-guide-highlight/"] .mlegend{padding:2cqw 3cqw 1.6cqw}.rmcard[href^="/free-guide-highlight/"] .mlegend h4{margin:0 0 1.4cqw;font-size:3.2cqw}
+.rmcard .mtab{width:100%;border-collapse:collapse;font:600 2.6cqw/1.1 Raleway,Arial,sans-serif;color:#3b2417;table-layout:fixed}
+.rmcard .mtab th{font:700 2.3cqw/1 Raleway,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9e624c;text-align:left;padding:0 1cqw .6cqw;border-bottom:.4cqw solid #e8d9bd}
+.rmcard .mtab th:first-child,.rmcard .mtab td:first-child{width:9cqw;text-align:center;padding-left:0}.rmcard .mtab th:last-child,.rmcard .mtab td:last-child{width:30cqw}
+.rmcard .mtab td{padding:.4cqw 1cqw;line-height:1.1;vertical-align:middle;border-bottom:.25cqw solid #f0e5d0}.rmcard .mtab tr:last-child td{border-bottom:0}
+.rmcard .mtab b{display:block;margin:0 auto;width:4cqw;height:4cqw;line-height:4cqw;padding:0;border-radius:99px;background:#9e624c;color:#fff;font:800 2.3cqw Raleway,Arial,sans-serif;text-align:center}.rmcard .mtab b.o{background:#8B3F1E}.rmcard .mtab b.r{background:#E0963F}
+#m2 .mapsvg{transform:translate(4.5%,7%) scale(1.25);transform-origin:45.5% 43%}#m3,#m4{aspect-ratio:1.092!important}#m3 .mapsvg,#m4 .mapsvg{bottom:auto!important;right:auto!important;left:0!important;width:100%!important;height:194.2%!important}#m3 .mapsvg{top:-39.6%!important}#m4 .mapsvg{top:-1.5%!important}.rmaps{margin-top:0}.rmaps h1,.rmaps h3{font:800 34px/1.1 Nunito,sans-serif;color:#5C2E14;margin:0 0 8px}.rmaps .rsub{margin:0 0 28px;color:#6A4A38;font-size:18px}
+.rmgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.rmcard{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 26px rgba(60,35,20,.14);transition:transform .15s}.rmcard:hover{transform:translateY(-3px)}
+.rmap{position:relative;container-type:inline-size;aspect-ratio:9/16;overflow:hidden;background:#c5d9e2}.rmap .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.rmcap{padding:14px 16px 18px;display:flex;flex-direction:column;gap:3px}.rmcap b{font:800 20px/1.2 Nunito,sans-serif;color:#5C2E14}.rmcap span{font-size:16px;color:#6A4A38}.rmcap em{font-style:normal;font-weight:700;color:#AC5A23;margin-top:6px}
+@media(max-width:1000px){.rmgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.rmgrid{grid-template-columns:1fr;max-width:420px;margin:0 auto}}#m1 .route{background:#efe6dd;color:#2b2018}
+#m1 .route::after{content:'';position:absolute;inset:0;background:rgba(250,246,242,.66)}
+#m1 .route header{position:absolute;left:0;right:0;top:9cqw;text-align:center;z-index:2}
+#m1 .route header h2{font-family:var(--display);font-weight:400;font-size:12.5cqw;line-height:1;color:#9a5f4a}
+#m1 .route header p{font-family:'Marcellus',Georgia,serif;font-size:4.4cqw;letter-spacing:.03em;margin-top:2.4cqw;color:#3b2417}
+#m1 .route ol{list-style:none;position:absolute;left:5cqw;right:5cqw;bottom:7cqw;display:flex;flex-direction:column;justify-content:space-between;z-index:2}
+#m1 .route li{display:grid;grid-template-columns:11cqw 16cqw 6cqw 1fr;align-items:center}
+#m1 .route .num{font-family:var(--display);font-size:14.5cqw;line-height:1;color:#9a5f4a;text-align:left;padding-left:1cqw}
+#m1{background:#c5d9e2;overflow:hidden}
+#m1 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#m1 .land path{stroke:#b3a396;stroke-width:1.6;stroke-dasharray:6 5;stroke-linejoin:round}
+#m1 .land .c-na{fill:#efe6d9}
+#m1 .land .c-za,#m1 .land .c-bw,#m1 .land .c-ao{fill:#e2dad0}
+#m1 .sea{font:italic 30px 'Raleway',sans-serif;fill:#6f98ab;letter-spacing:.12em}
+#m1 .region{font:400 38px 'Marcellus',serif;fill:#b8a898;letter-spacing:.22em}
+#m1 .park{font:500 italic 22px 'Raleway',sans-serif;fill:#9aa78a;letter-spacing:.04em}
+#m1 .route-case{fill:none;stroke:#fff;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+#m1 .route{fill:none;stroke:#9a5f4a;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+#m1 .town circle{fill:#3b2417}
+#m1 .town text{font:600 23px 'Raleway',sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px;stroke-linejoin:round}
+#m1 .lead{stroke:#4e3122;stroke-width:4;stroke-linecap:round}
+#m1 .pin{cursor:pointer;outline:none}
+#m1 .pin .hit{fill:transparent}
+#m1 .pin .drop{fill:#4e3122;stroke:#fff;stroke-width:3;transition:fill .2s}
+#m1 .pin .dot{fill:#faf3ea}
+#m1 .pin .num{font:700 28px 'Raleway',sans-serif;fill:#4e3122;text-anchor:middle}
+#m1 .pin:focus-visible .drop{stroke:#d6bba3;stroke-width:6}
+#m1 #speed-challenge .lead{margin:1cqw 0 0;font-family:Raleway,sans-serif;font-size:3.5cqw;line-height:1.5;color:#3b2417}
+#m1 #speed-challenge .lead{font-size:3.1cqw!important;line-height:1.42!important;margin:0!important}
+#m1 #speed-challenge .lead{font-size:2.9cqw!important}
+#m1 #day-3 p.lead{font-size:2.9cqw}
+#m1 #day-3 p.lead{font-size:2.8cqw}
+#m1 .route li{grid-template-columns:11cqw 19cqw 4cqw 1fr}
+#m1 #wheels .lead{position:absolute;left:10cqw;right:10cqw;top:33cqw;margin:0;text-align:center;font:500 2.9cqw/1.45 Raleway,sans-serif;color:#3b2417}
+#m2 .route{background:#efe6dd;color:#2b2018}
+#m2 .route::after{content:'';position:absolute;inset:0;background:rgba(250,246,242,.66)}
+#m2 .route header{position:absolute;left:0;right:0;top:9cqw;text-align:center;z-index:2}
+#m2 .route header h2{font-family:var(--display);font-weight:400;font-size:12.5cqw;line-height:1;color:#9a5f4a}
+#m2 .route header p{font-family:'Marcellus',Georgia,serif;font-size:4.4cqw;letter-spacing:.03em;margin-top:2.4cqw;color:#3b2417}
+#m2 .route ol{list-style:none;position:absolute;left:5cqw;right:5cqw;bottom:7cqw;display:flex;flex-direction:column;justify-content:space-between;z-index:2}
+#m2 .route li{display:grid;grid-template-columns:11cqw 16cqw 6cqw 1fr;align-items:center}
+#m2 .route .num{font-family:var(--display);font-size:14.5cqw;line-height:1;color:#9a5f4a;text-align:left;padding-left:1cqw}
+#m2{background:#c5d9e2;overflow:hidden}
+#m2 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#m2 .land path{stroke:#b3a396;stroke-width:1.6;stroke-dasharray:6 5;stroke-linejoin:round}
+#m2 .land .c-na{fill:#efe6d9}
+#m2 .land .c-za,#m2 .land .c-bw,#m2 .land .c-ao{fill:#e2dad0}
+#m2 .sea{font:italic 30px 'Raleway',sans-serif;fill:#6f98ab;letter-spacing:.12em}
+#m2 .region{font:400 38px 'Marcellus',serif;fill:#b8a898;letter-spacing:.22em}
+#m2 .park{font:500 italic 22px 'Raleway',sans-serif;fill:#9aa78a;letter-spacing:.04em}
+#m2 .route-case{fill:none;stroke:#fff;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+#m2 .route{fill:none;stroke:#9a5f4a;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+#m2 .town circle{fill:#3b2417}
+#m2 .town text{font:600 23px 'Raleway',sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px;stroke-linejoin:round}
+#m2 .lead{stroke:#4e3122;stroke-width:4;stroke-linecap:round}
+#m2 .pin{cursor:pointer;outline:none}
+#m2 .pin .hit{fill:transparent}
+#m2 .pin .drop{fill:#4e3122;stroke:#fff;stroke-width:3;transition:fill .2s}
+#m2 .pin .dot{fill:#faf3ea}
+#m2 .pin .num{font:700 28px 'Raleway',sans-serif;fill:#4e3122;text-anchor:middle}
+#m2 .pin:focus-visible .drop{stroke:#d6bba3;stroke-width:6}
+#m2 #kolmanskop .a{left:0;top:0;width:49.4cqw;height:88.4cqw}
+#m2 #kolmanskop .b{left:50.6cqw;top:0;width:49.4cqw;height:88.4cqw}
+#m2 #tiras .a{left:0;top:0;width:49.4cqw;height:88.4cqw}
+#m2 #tiras .b{left:50.6cqw;top:0;width:49.4cqw;height:88.4cqw}
+#m2 #sossusvlei .a{left:0;top:0;width:49.4cqw;height:88.4cqw}
+#m2 #sossusvlei .b{left:50.6cqw;top:0;width:49.4cqw;height:88.4cqw}
+#m2 #walvisbay .a{left:0;top:0;width:100cqw;height:78cqw}
+#m2 #walvisbay .b{left:0;top:80cqw;width:51.3cqw;height:97.8cqw}
+#m2 #goanikontes .a{left:0;top:0;width:32.5cqw;height:99cqw}
+#m2 #goanikontes .b{left:34cqw;top:0;width:66cqw;height:99cqw}
+#m2 #spitzkoppe .a{left:0;top:0;width:100cqw;height:78cqw}
+#m2 #spitzkoppe .b{left:0;top:80cqw;width:51.3cqw;height:97.8cqw}
+#m2 #aus .b{width:100cqw;object-position:50% 62%}
+#m2 #swakopmund .b{width:100cqw;object-position:0% 50%}
+#m2 #speed-challenge .lead{margin:1cqw 0 0;font-family:Raleway,sans-serif;font-size:3.5cqw;line-height:1.5;color:#3b2417}
+#m2 #speed-challenge .lead{font-size:3.1cqw!important;line-height:1.42!important;margin:0!important}
+#m2 #speed-challenge .lead{font-size:2.9cqw!important}
+#m2 #day-3 p.lead{font-size:2.9cqw}
+#m2 #day-3 p.lead{font-size:2.8cqw}
+#m2 .route li{grid-template-columns:11cqw 19cqw 4cqw 1fr}
+#m2 #wheels .lead{position:absolute;left:10cqw;right:10cqw;top:33cqw;margin:0;text-align:center;font:500 2.9cqw/1.45 Raleway,sans-serif;color:#3b2417}
+#m2 #highlights .a{left:6cqw;top:25cqw;width:42cqw;height:58cqw}
+#m2 #highlights .b{left:52cqw;top:25cqw;width:42cqw;height:27cqw}
+#m2 #spitzkoppe .a{left:0;top:0;width:100cqw;height:78cqw}
+#m2 #spitzkoppe .b{left:0;top:80cqw;width:51.3cqw;height:97.8cqw}
+#m2 #brandberg-collage .a{left:6cqw;top:25cqw;width:42cqw;height:58cqw}
+#m2 #brandberg-collage .b{left:52cqw;top:25cqw;width:42cqw;height:27cqw}
+#m2 #brandberg-collage .a{left:6cqw;top:25cqw;width:42cqw;height:58cqw}
+#m2 #brandberg-collage .b{left:52cqw;top:25cqw;width:42cqw;height:27cqw}
+#m2 #brandberg-collage .a{left:6cqw;top:25cqw;width:42cqw;height:58cqw}
+#m2 #brandberg-collage .b{left:52cqw;top:25cqw;width:42cqw;height:27cqw}
+#m2 #etosha-collage-1 .a{left:6cqw;top:8.0cqw;width:88cqw;height:54.7cqw}
+#m2 #etosha-collage-1 .b{left:6cqw;top:67.2cqw;width:42cqw;height:45.5cqw}
+#m2 #etosha-collage-2 .a{left:6cqw;top:8.0cqw;width:88cqw;height:54.7cqw}
+#m2 #etosha-collage-2 .b{left:6cqw;top:67.2cqw;width:42cqw;height:45.5cqw}
+#m2 .route-b{fill:none;stroke:#d08a2e;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+#m2 .route-park{fill:none;stroke:#9a5f4a;stroke-width:4;stroke-dasharray:1 10;stroke-linecap:round;opacity:.8}
+#m2 .rchip rect{fill:#fff;stroke:#9a5f4a;stroke-width:3}
+#m2 .rchip.b rect{stroke:#d08a2e}
+#m2 .rchip text{font:700 23px 'Raleway',sans-serif;fill:#3b2417;text-anchor:middle}
+#m3 .route{background:#efe6dd;color:#2b2018}
+#m3 .route::after{content:'';position:absolute;inset:0;background:rgba(250,246,242,.66)}
+#m3 .route header{position:absolute;left:0;right:0;top:9cqw;text-align:center;z-index:2}
+#m3 .route header h2{font-family:var(--display);font-weight:400;font-size:12.5cqw;line-height:1;color:#9a5f4a}
+#m3 .route header p{font-family:'Marcellus',Georgia,serif;font-size:4.4cqw;letter-spacing:.03em;margin-top:2.4cqw;color:#3b2417}
+#m3 .route ol{list-style:none;position:absolute;left:5cqw;right:5cqw;bottom:7cqw;display:flex;flex-direction:column;justify-content:space-between;z-index:2}
+#m3 .route li{display:grid;grid-template-columns:11cqw 16cqw 6cqw 1fr;align-items:center}
+#m3 .route .num{font-family:var(--display);font-size:14.5cqw;line-height:1;color:#9a5f4a;text-align:left;padding-left:1cqw}
+#m3{background:#c5d9e2;overflow:hidden}
+#m3 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#m3 .land path{stroke:#b3a396;stroke-width:1.6;stroke-dasharray:6 5;stroke-linejoin:round}
+#m3 .land .c-na{fill:#efe6d9}
+#m3 .land .c-za,#m3 .land .c-bw,#m3 .land .c-ao{fill:#e2dad0}
+#m3 .sea{font:italic 30px 'Raleway',sans-serif;fill:#6f98ab;letter-spacing:.12em}
+#m3 .region{font:400 38px 'Marcellus',serif;fill:#b8a898;letter-spacing:.22em}
+#m3 .park{font:500 italic 22px 'Raleway',sans-serif;fill:#9aa78a;letter-spacing:.04em}
+#m3 .route-case{fill:none;stroke:#fff;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+#m3 .route{fill:none;stroke:#9a5f4a;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+#m3 .town circle{fill:#3b2417}
+#m3 .town text{font:600 23px 'Raleway',sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px;stroke-linejoin:round}
+#m3 .lead{stroke:#4e3122;stroke-width:4;stroke-linecap:round}
+#m3 .pin{cursor:pointer;outline:none}
+#m3 .pin .hit{fill:transparent}
+#m3 .pin .drop{fill:#4e3122;stroke:#fff;stroke-width:3;transition:fill .2s}
+#m3 .pin .dot{fill:#faf3ea}
+#m3 .pin .num{font:700 28px 'Raleway',sans-serif;fill:#4e3122;text-anchor:middle}
+#m3 .pin:focus-visible .drop{stroke:#d6bba3;stroke-width:6}
+#m3 #speed-challenge .lead{margin:1cqw 0 0;font-family:Raleway,sans-serif;font-size:3.5cqw;line-height:1.5;color:#3b2417}
+#m3 #speed-challenge .lead{font-size:3.1cqw!important;line-height:1.42!important;margin:0!important}
+#m3 #speed-challenge .lead{font-size:2.9cqw!important}
+#m3 #day-3 p.lead{font-size:2.9cqw}
+#m3 #day-3 p.lead{font-size:2.8cqw}
+#m3 .route li{grid-template-columns:11cqw 19cqw 4cqw 1fr}
+#m3 #wheels .lead{position:absolute;left:10cqw;right:10cqw;top:33cqw;margin:0;text-align:center;font:500 2.9cqw/1.45 Raleway,sans-serif;color:#3b2417}
+#m3 .mapsvg{inset:auto;top:24cqw;left:0;width:100%;height:84cqw}
+#m3 .route-case{stroke-width:26}
+#m3 .route{stroke-width:13}
+#m3 .town text{font-size:54px;stroke-width:11px}
+#m3 .lead{stroke-width:8}
+#m3 .region{font-size:84px}
+#m3 #fuel-map .mapsvg{inset:auto;top:27cqw;left:0;width:100%;height:56cqw}
+#m3 #moremi-map .mapsvg{height:100cqw}
+#m3 .shield rect{fill:#fff;stroke:#4e3122;stroke-width:5}
+#m3 .shield text{font:800 40px Raleway,sans-serif;fill:#4e3122;text-anchor:middle;dominant-baseline:central}
+#m3 .rchip2 rect{fill:#4e3122}
+#m3 .rchip2 text{font-family:Raleway,sans-serif!important;font-weight:700!important;font-size:38px!important;fill:#fff;text-anchor:middle;dominant-baseline:central}
+#m4{background:#c5d9e2;overflow:hidden}
+#m4 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#m4 .land path{stroke:#b3a396;stroke-width:1.6;stroke-dasharray:6 5;stroke-linejoin:round}
+#m4 .land .c-na{fill:#efe6d9}
+#m4 .land .c-za,#m4 .land .c-bw,#m4 .land .c-ao{fill:#e2dad0}
+#m4 .sea{font:italic 30px 'Raleway',sans-serif;fill:#6f98ab;letter-spacing:.12em}
+#m4 .region{font:400 38px 'Marcellus',serif;fill:#b8a898;letter-spacing:.22em}
+#m4 .park{font:500 italic 22px 'Raleway',sans-serif;fill:#9aa78a;letter-spacing:.04em}
+#m4 .town circle{fill:#3b2417}
+#m4 .town text{font:600 23px 'Raleway',sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px;stroke-linejoin:round}
+#m4 .lead{stroke:#4e3122;stroke-width:4;stroke-linecap:round}
+#m4 .pin{cursor:pointer;outline:none}
+#m4 .pin .hit{fill:transparent}
+#m4 .pin .drop{fill:#4e3122;stroke:#fff;stroke-width:3;transition:fill .2s}
+#m4 .pin .dot{fill:#faf3ea}
+#m4 .pin .num{font:700 28px 'Raleway',sans-serif;fill:#4e3122;text-anchor:middle}
+#m4 .pin:focus-visible .drop{stroke:#d6bba3;stroke-width:6}
+#m4 #speed-challenge .lead{margin:1cqw 0 0;font-family:Raleway,sans-serif;font-size:3.5cqw;line-height:1.5;color:#3b2417}
+#m4 #speed-challenge .lead{font-size:3.1cqw!important;line-height:1.42!important;margin:0!important}
+#m4 #speed-challenge .lead{font-size:2.9cqw!important}
+#m4 #day-3 p.lead{font-size:2.9cqw}
+#m4 #day-3 p.lead{font-size:2.8cqw}
+#m4 #wheels .lead{position:absolute;left:10cqw;right:10cqw;top:33cqw;margin:0;text-align:center;font:500 2.9cqw/1.45 Raleway,sans-serif;color:#3b2417}
+#m4{background:#c5d9e2;overflow:hidden}
+#m4 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#m4 .land path{stroke:#b3a396;stroke-width:1.6;stroke-dasharray:6 5;stroke-linejoin:round}
+#m4 .land .c-na{fill:#efe6d9}
+#m4 .land .c-za,#m4 .land .c-bw,#m4 .land .c-ao{fill:#e2dad0}
+#m4 .sea{font:italic 30px 'Raleway',sans-serif;fill:#6f98ab;letter-spacing:.12em}
+#m4 .region{font:400 38px 'Marcellus',serif;fill:#b8a898;letter-spacing:.22em}
+#m4 .park{font:500 italic 22px 'Raleway',sans-serif;fill:#9aa78a;letter-spacing:.04em}
+#m4 .town circle{fill:#3b2417}
+#m4 .town text{font:600 23px 'Raleway',sans-serif;fill:#3b2417;paint-order:stroke;stroke:#efe6d9;stroke-width:6px;stroke-linejoin:round}
+#m4 .lead{stroke:#4e3122;stroke-width:4;stroke-linecap:round}
+#m4 .pin{cursor:pointer;outline:none}
+#m4 .pin .hit{fill:transparent}
+#m4 .pin .drop{fill:#4e3122;stroke:#fff;stroke-width:3;transition:fill .2s}
+#m4 .pin .dot{fill:#faf3ea}
+#m4 .pin .num{font:700 28px 'Raleway',sans-serif;fill:#4e3122;text-anchor:middle}
+#m4 .pin:focus-visible .drop{stroke:#d6bba3;stroke-width:6}
+#m4 #speed-challenge .lead{margin:1cqw 0 0;font-family:Raleway,sans-serif;font-size:3.5cqw;line-height:1.5;color:#3b2417}
+#m4 #speed-challenge .lead{font-size:3.1cqw!important;line-height:1.42!important;margin:0!important}
+#m4 #speed-challenge .lead{font-size:2.9cqw!important}
+#m4 #day-3 p.lead{font-size:2.9cqw}
+#m4 #day-3 p.lead{font-size:2.8cqw}
+#m4 #wheels .lead{position:absolute;left:10cqw;right:10cqw;top:33cqw;margin:0;text-align:center;font:500 2.9cqw/1.45 Raleway,sans-serif;color:#3b2417}
+#m4 .mapsvg{inset:auto;top:24cqw;left:0;width:100%;height:84cqw}
+#m4 .town text{font-size:54px;stroke-width:11px}
+#m4 .lead{stroke-width:8}
+#m4 .region{font-size:84px}
+#m4 #fuel-map .mapsvg{inset:auto;top:27cqw;left:0;width:100%;height:56cqw}
+#m4 #moremi-map .mapsvg{height:100cqw}
+#m4 .mapsvg{height:86cqw!important}
+#m4 .leg text{font-family:Raleway,Arial,sans-serif;paint-order:normal}
+</style>
+<div class="rmaps" id="road-maps"><h1>Road trips</h1><p class="rsub">The four routes on the map, with distances and nights. Tap a map to open its guide on the map page.</p><div class="rmgrid">
+<a class="rmcard" href="/free-guide/#map"><div class="rmap" id="m1"><svg class="mapsvg" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" aria-label="Route map of the Southern Loop">
+<rect x="-3000" y="-3000" width="7000" height="9000" fill="#c5d9e2"/>
+<g>
+<g class="land"><path class="c-za" d="M1394,1177.1L1318.2,1119.3L1318.2,1976.3L1296.4,1975.8L1253.6,1989L1225.9,2005.5L1213.9,2026.1L1198.1,2038.9L1178.6,2043.5L1170.3,2053.8L1172.6,2070.7L1165.1,2083.5L1147,2092.2L1118.5,2089.7L1079.5,2075.7L1029.9,2072.4L969.9,2079.8L926.3,2076.1L900.1,2062L871.5,2053.8L842.3,2051.7L789.7,2035.2L779.2,2002.6L768.7,1988.2L768,1976.7L775.5,1967.6L777,1953.2L771,1933.5L761.2,1923.6L747.7,1924L739.4,1916.6L735.7,1901L727.4,1889.1L707.9,1876.8L682.4,1885.8L670.4,1899.8L663.6,1921.1L656.8,1932.2L652.3,1963.1L645.6,1976.7L638.8,1982L631.3,1979.6L618.6,1984.9L589.3,2005.1L581,2015.8L587.8,2021.6L641.8,2109.2L686.1,2203.3L735.7,2370.5L768.7,2453.9L837.8,2592.9L891.8,2681.8L939.1,2748.5L948.9,2769.7L969.9,2863.1L973.6,2899.5L972.9,2957.4L957.1,2993.9L930.8,3018L912.8,3024.4L897.8,3008.1L882.8,3018.4L873.8,3037.4L879.8,3070.6L896.3,3091.7L903.1,3118.1L920.3,3131.9L937.6,3169.6L959.4,3185.2L969.1,3208.6L995.4,3259.5L999.9,3279.1L1002.2,3302.2L978.9,3314.8L974.4,3348.9L978.1,3377.7L988,3400L1001.4,3400L1001.4,3372.5L1008.9,3358.1L1016.4,3351.9L1052.5,3348.4L1073.5,3357.6L1077.2,3377.7L1077.6,3400L1400,3400L1400,1186.2Z"/><path class="c-na" d="M1362.5,-429.7L1303.9,-425.5L1246.9,-428.6L1192.1,-438.1L1153.1,-441.5L1129,-439.6L1104.3,-442.6L1077.2,-451L1054.7,-464.7L1027.7,-493.9L1006.7,-521.6L993.9,-530L987.9,-531.1L157.6,-533.8L74.3,-528.8L57.8,-533.4L27.8,-555.4L6.8,-567.5L-20.3,-587.6L-38.3,-609.6L-53.3,-616.8L-116.4,-625.5L-145.6,-614.9L-167.4,-604.6L-182.4,-594.8L-232,-572.1L-300,-572.3L-300,-255.6L-277.8,-234.5L-250.7,-195.8L-129.1,47.6L-102.8,82.3L-78.1,158L-43.5,245.4L37.5,370.1L47.3,400L65.3,435.9L138.1,531.1L167.4,589.4L180.2,646.7L179.4,669.8L174.2,696.2L166.7,693L162.1,686.7L154.6,706.8L169.7,777.6L169.7,822.2L174.2,859.7L171.9,952.7L175.7,987.6L201.9,1066.7L231.2,1121.7L245.5,1177.9L241.7,1227.1L242.5,1253.2L250.7,1293.6L247,1337.8L265,1391.7L272.5,1475.6L299.5,1500.6L308.5,1519.6L313,1541.1L304.8,1556.9L307,1584.8L324.3,1633.6L339.3,1699L350.6,1725.1L429.4,1861.6L465.4,1905.5L489.4,1924.4L557.8,1996.4L581,2015.8L589.3,2005.1L618.6,1984.9L631.3,1979.6L638.8,1982L645.6,1976.7L652.3,1963.1L656.8,1932.2L663.6,1921.1L670.4,1899.8L682.4,1885.8L707.9,1876.8L727.4,1889.1L735.7,1901L739.4,1916.6L747.7,1924L761.2,1923.6L771,1933.5L777,1953.2L775.5,1967.6L768,1976.7L768.7,1988.2L779.2,2002.6L789.7,2035.2L842.3,2051.7L871.5,2053.8L900.1,2062L926.3,2076.1L969.9,2079.8L1029.9,2072.4L1079.5,2075.7L1118.5,2089.7L1147,2092.2L1165.1,2083.5L1172.6,2070.7L1170.3,2053.8L1178.6,2043.5L1198.1,2038.9L1213.9,2026.1L1225.9,2005.5L1253.6,1989L1296.4,1975.8L1318.2,1976.3L1317.5,488.2L1400,488.2L1400,-424.9Z"/><path class="c-bw" d="M1400,488.2L1317.5,488.2L1318.2,1119.3L1394,1177.1L1400,1186.2Z"/><path class="c-ao" d="M-280,-571.7L-271,-573.2L-232,-572.1L-182.4,-594.8L-167.4,-604.6L-145.6,-614.9L-116.4,-625.5L-53.3,-616.8L-38.3,-609.6L-20.3,-587.6L6.8,-567.5L27.8,-555.4L57.8,-533.4L74.3,-528.8L157.6,-533.8L987.9,-531.1L993.9,-530L1006.7,-521.6L1027.7,-493.9L1054.7,-464.7L1077.2,-451L1104.3,-442.6L1129,-439.6L1153.1,-441.5L1192.1,-438.1L1246.9,-428.6L1303.9,-425.5L1362.5,-429.7L1400,-424.9L1400,-700L-300,-700L-300,-572.3Z"/></g>
+<text class="sea" x="164.7" y="1009.9" text-anchor="middle" transform="rotate(-72 164.7 1009.9)">Atlantic Ocean</text>
+<text class="region" x="790.2" y="1274.2" text-anchor="middle">NAMIBIA</text>
+<text class="region" x="696.4" y="1857.8" text-anchor="middle">SOUTH AFRICA</text>
+<text class="park" text-anchor="middle"><tspan x="321.1" y="1170.5">Namib-Naukluft</tspan><tspan x="321.1" dy="28">National Park</tspan></text>
+<text class="park" x="362.8" y="1622.8" text-anchor="middle">Sperrgebiet (Tsau //Khaeb)</text>
+<path class="route-case" d="M713.1,614.4C713.1,614.4,697,733,713.1,786.5C730,842,786,890,817.3,941.3C847,990,882,1030,898.7,1085.5C918,1150,910,1234,915.3,1308.8C921,1384,952,1488,932,1536.4C919,1567,873,1567,863.2,1594.7C851,1630,907,1709,894.5,1740C886,1761,838.2,1780,838.2,1780C838.2,1780,886,1761,894.5,1740C907,1709,892,1623,863.2,1594.7C837,1569,785,1576,738.1,1569.1C680,1561,599,1558,542.1,1555C498,1553,464,1553,425.3,1552.7C387,1552,312.7,1552.7,312.7,1552.7C312.7,1552.7,387,1552,425.3,1552.7C464,1553,522,1572,542.1,1555C559,1540,544,1498,550.4,1471.2C557,1443,578,1420,581.7,1389.9C587,1355,582,1313,571.3,1274.2C559,1232,531,1186,508.7,1147.5C489,1113,451,1087,446.2,1051.1C441,1011,499,952,487.9,916.2C478,883,428,864,394,838.8C356,811,308,783,268.9,759.3C236,739,190,728,177.2,704.9C168,687,185,666,181.3,641.5C175,606,117,543,129.2,515.2C140,490,204,489,237.6,477C266,467,290,449,316.9,450C346,451,379,486,404.5,488.2C424,490,433,477,456.6,474.7C505,470,639,451,679.7,483.7C711,509,713.1,614.4,713.1,614.4"/>
+<path class="route" d="M713.1,614.4C713.1,614.4,697,733,713.1,786.5C730,842,786,890,817.3,941.3C847,990,882,1030,898.7,1085.5C918,1150,910,1234,915.3,1308.8C921,1384,952,1488,932,1536.4C919,1567,873,1567,863.2,1594.7C851,1630,907,1709,894.5,1740C886,1761,838.2,1780,838.2,1780C838.2,1780,886,1761,894.5,1740C907,1709,892,1623,863.2,1594.7C837,1569,785,1576,738.1,1569.1C680,1561,599,1558,542.1,1555C498,1553,464,1553,425.3,1552.7C387,1552,312.7,1552.7,312.7,1552.7C312.7,1552.7,387,1552,425.3,1552.7C464,1553,522,1572,542.1,1555C559,1540,544,1498,550.4,1471.2C557,1443,578,1420,581.7,1389.9C587,1355,582,1313,571.3,1274.2C559,1232,531,1186,508.7,1147.5C489,1113,451,1087,446.2,1051.1C441,1011,499,952,487.9,916.2C478,883,428,864,394,838.8C356,811,308,783,268.9,759.3C236,739,190,728,177.2,704.9C168,687,185,666,181.3,641.5C175,606,117,543,129.2,515.2C140,490,204,489,237.6,477C266,467,290,449,316.9,450C346,451,379,486,404.5,488.2C424,490,433,477,456.6,474.7C505,470,639,451,679.7,483.7C711,509,713.1,614.4,713.1,614.4"/>
+<g class="town"><circle cx="713.1" cy="786.5" r="6"/><text x="729.1" y="794.5" text-anchor="start">Rehoboth</text></g><g class="town"><circle cx="898.7" cy="1085.5" r="6"/><text x="882.7" y="1093.5" text-anchor="end">Mariental</text></g><g class="town"><circle cx="932" cy="1536.4" r="6"/><text x="916" y="1544.4" text-anchor="end">Keetmanshoop</text></g><g class="town"><circle cx="487.9" cy="916.2" r="6"/><text x="503.9" y="924.2" text-anchor="start">Solitaire</text></g><g class="town"><circle cx="177.2" cy="704.9" r="6"/><text x="193.2" y="712.9" text-anchor="start">Walvis Bay</text></g><g class="town"><circle cx="129.2" cy="515.2" r="6"/><text x="145.2" y="523.2" text-anchor="start">Henties Bay</text></g><g class="town"><circle cx="404.5" cy="488.2" r="6"/><text x="404.5" y="524.2" text-anchor="middle">Usakos</text></g><g class="town"><circle cx="679.7" cy="483.7" r="6"/><text x="679.7" y="467.7" text-anchor="middle">Okahandja</text></g><g class="town"><circle cx="571.3" cy="1274.2" r="6"/><text x="587.3" y="1282.2" text-anchor="start">Betta</text></g><g class="town"><circle cx="863.2" cy="1594.7" r="6"/><text x="847.2" y="1602.7" text-anchor="end">Seeheim</text></g><g class="town"><circle cx="713.1" cy="614.4" r="6"/><text x="713.1" y="650.4" text-anchor="middle">Windhoek</text></g><g class="town"><circle cx="327.3" cy="1564.4" r="6"/><text x="327.3" y="1600.4" text-anchor="middle">Lüderitz</text></g>
+<path class="lead" d="M713.1 614.4 L667.1 600.4"/><g class="pin" data-n="1" transform="translate(667.1 600.4)" tabindex="0" role="button" aria-label="Stop 1: Windhoek"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">1</text></g><g class="pin" data-n="2" transform="translate(898.7 1085.5)" tabindex="0" role="button" aria-label="Stop 2: Mariental"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">2</text></g><g class="pin" data-n="3" transform="translate(838.2 1780)" tabindex="0" role="button" aria-label="Stop 3: Fish River Canyon"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">3</text></g><g class="pin" data-n="4" transform="translate(542.1 1555)" tabindex="0" role="button" aria-label="Stop 4: Aus"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">4</text></g><g class="pin" data-n="5" transform="translate(312.7 1552.7)" tabindex="0" role="button" aria-label="Stop 5: Lüderitz"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">5</text></g><g class="pin" data-n="6" transform="translate(581.7 1389.9)" tabindex="0" role="button" aria-label="Stop 6: Tiras Mountains"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">6</text></g><g class="pin" data-n="7" transform="translate(446.2 1051.1)" tabindex="0" role="button" aria-label="Stop 7: Sesriem &amp; Sossusvlei"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">7</text></g><g class="pin" data-n="8" transform="translate(181.3 641.5)" tabindex="0" role="button" aria-label="Stop 8: Swakopmund"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">8</text></g><g class="pin" data-n="9" transform="translate(316.9 450)" tabindex="0" role="button" aria-label="Stop 9: Spitzkoppe"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">9</text></g><path class="lead" d="M713.1 614.4 L759.1 600.4"/><g class="pin" data-n="10" transform="translate(759.1 600.4)" tabindex="0" role="button" aria-label="Stop 10: Windhoek"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">10</text></g>
+</g>
+</svg></div><div class="mlegend" aria-label="Map key"><h4>MAP KEY</h4><ul><li><b>1</b><span>Windhoek</span></li><li><b>2</b><span>Mariental</span></li><li><b>3</b><span>Fish River Canyon</span></li><li><b>4</b><span>Aus</span></li><li><b>5</b><span>Lüderitz</span></li><li><b>6</b><span>Tiras Mountains</span></li><li><b>7</b><span>Sesriem & Sossusvlei</span></li><li><b>8</b><span>Swakopmund</span></li><li><b>9</b><span>Spitzkoppe</span></li><li><b>10</b><span>Windhoek</span></li></ul></div><div class="rmcap"><b>The Full Southern Loop</b><span>14 days &middot; 13 nights</span><span>±2,700 km</span><em>Open the guide &rarr;</em></div></a>
+<a class="rmcard" href="/free-guide-north/#map"><div class="rmap" id="m2"><svg class="mapsvg" viewBox="-291 -1188 1543 2743" preserveAspectRatio="xMidYMid slice" aria-label="Route map of the Northern Loop">
+<rect x="-3000" y="-3000" width="7000" height="9000" fill="#c5d9e2"/>
+<g>
+<g class="land"><path class="c-za" d="M1394,1177.1L1318.2,1119.3L1318.2,1976.3L1296.4,1975.8L1253.6,1989L1225.9,2005.5L1213.9,2026.1L1198.1,2038.9L1178.6,2043.5L1170.3,2053.8L1172.6,2070.7L1165.1,2083.5L1147,2092.2L1118.5,2089.7L1079.5,2075.7L1029.9,2072.4L969.9,2079.8L926.3,2076.1L900.1,2062L871.5,2053.8L842.3,2051.7L789.7,2035.2L779.2,2002.6L768.7,1988.2L768,1976.7L775.5,1967.6L777,1953.2L771,1933.5L761.2,1923.6L747.7,1924L739.4,1916.6L735.7,1901L727.4,1889.1L707.9,1876.8L682.4,1885.8L670.4,1899.8L663.6,1921.1L656.8,1932.2L652.3,1963.1L645.6,1976.7L638.8,1982L631.3,1979.6L618.6,1984.9L589.3,2005.1L581,2015.8L587.8,2021.6L641.8,2109.2L686.1,2203.3L735.7,2370.5L768.7,2453.9L837.8,2592.9L891.8,2681.8L939.1,2748.5L948.9,2769.7L969.9,2863.1L973.6,2899.5L972.9,2957.4L957.1,2993.9L930.8,3018L912.8,3024.4L897.8,3008.1L882.8,3018.4L873.8,3037.4L879.8,3070.6L896.3,3091.7L903.1,3118.1L920.3,3131.9L937.6,3169.6L959.4,3185.2L969.1,3208.6L995.4,3259.5L999.9,3279.1L1002.2,3302.2L978.9,3314.8L974.4,3348.9L978.1,3377.7L988,3400L1001.4,3400L1001.4,3372.5L1008.9,3358.1L1016.4,3351.9L1052.5,3348.4L1073.5,3357.6L1077.2,3377.7L1077.6,3400L1400,3400L1400,1186.2Z"/><path class="c-na" d="M1362.5,-429.7L1303.9,-425.5L1246.9,-428.6L1192.1,-438.1L1153.1,-441.5L1129,-439.6L1104.3,-442.6L1077.2,-451L1054.7,-464.7L1027.7,-493.9L1006.7,-521.6L993.9,-530L987.9,-531.1L157.6,-533.8L74.3,-528.8L57.8,-533.4L27.8,-555.4L6.8,-567.5L-20.3,-587.6L-38.3,-609.6L-53.3,-616.8L-116.4,-625.5L-145.6,-614.9L-167.4,-604.6L-182.4,-594.8L-232,-572.1L-300,-572.3L-300,-255.6L-277.8,-234.5L-250.7,-195.8L-129.1,47.6L-102.8,82.3L-78.1,158L-43.5,245.4L37.5,370.1L47.3,400L65.3,435.9L138.1,531.1L167.4,589.4L180.2,646.7L179.4,669.8L174.2,696.2L166.7,693L162.1,686.7L154.6,706.8L169.7,777.6L169.7,822.2L174.2,859.7L171.9,952.7L175.7,987.6L201.9,1066.7L231.2,1121.7L245.5,1177.9L241.7,1227.1L242.5,1253.2L250.7,1293.6L247,1337.8L265,1391.7L272.5,1475.6L299.5,1500.6L308.5,1519.6L313,1541.1L304.8,1556.9L307,1584.8L324.3,1633.6L339.3,1699L350.6,1725.1L429.4,1861.6L465.4,1905.5L489.4,1924.4L557.8,1996.4L581,2015.8L589.3,2005.1L618.6,1984.9L631.3,1979.6L638.8,1982L645.6,1976.7L652.3,1963.1L656.8,1932.2L663.6,1921.1L670.4,1899.8L682.4,1885.8L707.9,1876.8L727.4,1889.1L735.7,1901L739.4,1916.6L747.7,1924L761.2,1923.6L771,1933.5L777,1953.2L775.5,1967.6L768,1976.7L768.7,1988.2L779.2,2002.6L789.7,2035.2L842.3,2051.7L871.5,2053.8L900.1,2062L926.3,2076.1L969.9,2079.8L1029.9,2072.4L1079.5,2075.7L1118.5,2089.7L1147,2092.2L1165.1,2083.5L1172.6,2070.7L1170.3,2053.8L1178.6,2043.5L1198.1,2038.9L1213.9,2026.1L1225.9,2005.5L1253.6,1989L1296.4,1975.8L1318.2,1976.3L1317.5,488.2L1400,488.2L1400,-424.9Z"/><path class="c-bw" d="M1400,488.2L1317.5,488.2L1318.2,1119.3L1394,1177.1L1400,1186.2Z"/><path class="c-ao" d="M-280,-571.7L-271,-573.2L-232,-572.1L-182.4,-594.8L-167.4,-604.6L-145.6,-614.9L-116.4,-625.5L-53.3,-616.8L-38.3,-609.6L-20.3,-587.6L6.8,-567.5L27.8,-555.4L57.8,-533.4L74.3,-528.8L157.6,-533.8L987.9,-531.1L993.9,-530L1006.7,-521.6L1027.7,-493.9L1054.7,-464.7L1077.2,-451L1104.3,-442.6L1129,-439.6L1153.1,-441.5L1192.1,-438.1L1246.9,-428.6L1303.9,-425.5L1362.5,-429.7L1400,-424.9L1400,-700L-300,-700L-300,-572.3Z"/></g>
+<text class="sea" x="-70" y="330" text-anchor="middle" transform="rotate(-62 -70 330)">Atlantic Ocean</text>
+<text class="region" x="262" y="-332" text-anchor="middle">NAMIBIA</text>
+<text class="region" x="170" y="-690" text-anchor="middle">ANGOLA</text>
+<text class="park" x="600" y="-85" text-anchor="middle">Etosha National Park</text>
+<path class="route-case" d="M713.1,614.4C707.5,592.6,722.6,507.8,679.7,483.7C636.8,459.6,501.8,469.3,455.9,470C410.0,470.8,427.7,491.5,404.5,488.2C381.3,484.9,342.4,480.5,316.9,450C291.4,419.5,273.6,332.4,251.6,305.2C229.6,278.0,202.2,310.5,184.8,286.9C167.4,263.3,168.8,211.0,147.3,163.3C125.8,115.6,81.3,56.8,55.6,0.7C29.9,-55.4,-3.9,-103.8,-7,-173.2C-10.1,-242.6,51.0,-342.8,36.8,-415.9C22.6,-489.0,-70.5,-579.3,-92,-612"/>
+<path class="route-case" d="M622.7,133.5C618.2,163.3,728.7,94.5,737.4,126.6C746.1,158.7,684.4,266.3,674.8,325.8C665.2,385.3,673.3,435.6,679.7,483.7C686.1,531.8,707.5,592.6,713.1,614.4"/>
+<path class="route-case" d="M36.8,-415.9C80,-330,200,-150,252,-54C330,-95,400,-150,470.5,-161.8C480,-100,510,0,521,58C545,90,590,115,622.7,133.5"/>
+<path class="route-case" d="M-92,-612C-40,-585,60,-545,122,-520C170,-512,230,-508,280,-505C350,-500,420,-450,487,-430C560,-410,620,-340,680,-282C682,-270,683,-255,683.2,-241.9C726.6,-233.5,832.3,-177.5,845.8,-145.8C859.3,-114.1,801.7,-98.5,764.5,-51.9C727.3,-5.3,627.2,103.8,622.7,133.5"/>
+<path class="route" d="M713.1,614.4C707.5,592.6,722.6,507.8,679.7,483.7C636.8,459.6,501.8,469.3,455.9,470C410.0,470.8,427.7,491.5,404.5,488.2C381.3,484.9,342.4,480.5,316.9,450C291.4,419.5,273.6,332.4,251.6,305.2C229.6,278.0,202.2,310.5,184.8,286.9C167.4,263.3,168.8,211.0,147.3,163.3C125.8,115.6,81.3,56.8,55.6,0.7C29.9,-55.4,-3.9,-103.8,-7,-173.2C-10.1,-242.6,51.0,-342.8,36.8,-415.9C22.6,-489.0,-70.5,-579.3,-92,-612"/>
+<path class="route" d="M622.7,133.5C618.2,163.3,728.7,94.5,737.4,126.6C746.1,158.7,684.4,266.3,674.8,325.8C665.2,385.3,673.3,435.6,679.7,483.7C686.1,531.8,707.5,592.6,713.1,614.4"/>
+<path class="route" d="M36.8,-415.9C80,-330,200,-150,252,-54C330,-95,400,-150,470.5,-161.8C480,-100,510,0,521,58C545,90,590,115,622.7,133.5"/>
+<path class="route-b" d="M-92,-612C-40,-585,60,-545,122,-520C170,-512,230,-508,280,-505C350,-500,420,-450,487,-430C560,-410,620,-340,680,-282C682,-270,683,-255,683.2,-241.9C726.6,-233.5,832.3,-177.5,845.8,-145.8C859.3,-114.1,801.7,-98.5,764.5,-51.9C727.3,-5.3,627.2,103.8,622.7,133.5"/>
+<path class="route-park" d="M470.5,-161.8C549.4,-168.7,549.8,-182.8,585.2,-196.1C620.7,-209.4,639.8,-250.3,683.2,-241.9"/>
+
+<g class="town"><circle cx="252" cy="-54" r="6"/><text x="268" y="-50" text-anchor="start">Kamanjab</text><text x="268" y="-26" text-anchor="start">Galton Gate</text></g><g class="town"><circle cx="521" cy="58" r="6"/><text x="505" y="66" text-anchor="end">Outjo</text></g><g class="town"><circle cx="122" cy="-520" r="6"/><text x="122" y="-480" text-anchor="middle">Ruacana</text></g><g class="town"><circle cx="280" cy="-505" r="6"/><text x="280" y="-470" text-anchor="middle">Outapi</text></g><g class="town"><circle cx="487" cy="-430" r="6"/><text x="487" y="-396" text-anchor="middle">Ondangwa</text></g><g class="town"><circle cx="680" cy="-282" r="6"/><text x="664" y="-290" text-anchor="end">Oshivelo</text></g><g class="town"><circle cx="713.1" cy="614.4" r="6"/><text x="713.1" y="650" text-anchor="middle">Windhoek</text></g><g class="town"><circle cx="679.7" cy="483.7" r="6"/><text x="695.7" y="473.7" text-anchor="start">Okahandja</text></g><g class="town"><circle cx="404.5" cy="488.2" r="6"/><text x="404.5" y="524.2" text-anchor="middle">Usakos</text></g><g class="town"><circle cx="251.6" cy="305.2" r="6"/><text x="267.6" y="313.2" text-anchor="start">Uis</text></g><g class="town"><circle cx="55.6" cy="0.7" r="6"/><text x="71.6" y="8.7" text-anchor="start">Palmwag</text></g><g class="town"><circle cx="36.8" cy="-415.9" r="6"/><text x="52.8" y="-407.9" text-anchor="start">Opuwo</text></g><g class="town"><circle cx="845.8" cy="-145.8" r="6"/><text x="861.8" y="-137.8" text-anchor="start">Tsumeb</text></g><g class="town"><circle cx="622.7" cy="133.5" r="6"/><text x="606.7" y="141.5" text-anchor="end">Otjiwarongo</text></g><g class="town"><circle cx="470.5" cy="-161.8" r="6"/><text x="462" y="-176" text-anchor="end">Andersson Gate</text></g><g class="town"><circle cx="683.2" cy="-241.9" r="6"/><text x="699.2" y="-240" text-anchor="start">Von Lindequist</text><text x="699.2" y="-216" text-anchor="start">&amp; Nehale gates</text></g>
+<g class="rchip a" transform="translate(170 -240)"><rect x="-128" y="-20" width="256" height="40" rx="20"/><text y="8">A · back via Opuwo</text></g><g class="rchip b" transform="translate(612 -340)"><rect x="-142" y="-20" width="284" height="40" rx="20"/><text y="8">B · east via Ruacana</text></g>
+<path class="lead" d="M713.1 614.4 L667.1 600.4"/><g class="pin" data-n="1" transform="translate(667.1 600.4)" tabindex="0" role="button" aria-label="Stop 1: Windhoek"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">1</text></g><g class="pin" data-n="2" transform="translate(316.9 450)" tabindex="0" role="button" aria-label="Stop 2: Spitzkoppe"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">2</text></g><g class="pin" data-n="3" transform="translate(184.8 286.9)" tabindex="0" role="button" aria-label="Stop 3: Brandberg"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">3</text></g><g class="pin" data-n="4" transform="translate(147.3 163.3)" tabindex="0" role="button" aria-label="Stop 4: Twyfelfontein"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">4</text></g><g class="pin" data-n="5" transform="translate(-7 -173.2)" tabindex="0" role="button" aria-label="Stop 5: Sesfontein or Opuwo"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">5</text></g><g class="pin" data-n="6" transform="translate(-92 -612)" tabindex="0" role="button" aria-label="Stop 6: Epupa Falls"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">6</text></g><g class="pin" data-n="7" transform="translate(585.2 -196.1)" tabindex="0" role="button" aria-label="Stop 7: Etosha National Park"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">7</text></g><g class="pin" data-n="8" transform="translate(737.4 126.6)" tabindex="0" role="button" aria-label="Stop 8: Waterberg Plateau"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">8</text></g><path class="lead" d="M713.1 614.4 L759.1 600.4"/><g class="pin" data-n="9" transform="translate(759.1 600.4)" tabindex="0" role="button" aria-label="Stop 9: Windhoek"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">9</text></g>
+</g>
+</svg></div><div class="mlegend" aria-label="Map key"><h4>MAP KEY</h4><ul><li><b>1</b><span>Windhoek, start</span></li><li><b>2</b><span>Spitzkoppe</span></li><li><b>3</b><span>Brandberg</span></li><li><b>4</b><span>Twyfelfontein</span></li><li><b>5</b><span>Sesfontein or Opuwo</span></li><li><b>6</b><span>Epupa Falls</span></li><li><b>7</b><span>Etosha National Park</span></li><li><b>8</b><span>Waterberg Plateau</span></li><li><b>9</b><span>Windhoek, finish</span></li><li class="rk"><span class="ka"><i></i>A · back via Opuwo</span><span class="kb"><i></i>B · east via Ruacana</span></li></ul></div><div class="rmcap"><b>The Northern Loop</b><span>19 days &middot; 18 nights</span><span>±2,150 km</span><em>Open the guide &rarr;</em></div></a>
+<a class="rmcard" href="/free-guide-north-east/#map"><div class="rmap" id="m3"><svg class="mapsvg" viewBox="250 -770 2500 1470" preserveAspectRatio="xMidYMid meet" aria-label="Route map of the North-East Loop">
+<rect x="-3000" y="-3000" width="7000" height="9000" fill="#c5d9e2"/>
+<g>
+<rect x="-300" y="-1300" width="1800" height="800" fill="#e2dad0"/>
+<g class="land"><path class="c-za" d="M1394,1177.1L1318.2,1119.3L1318.2,1976.3L1296.4,1975.8L1253.6,1989L1225.9,2005.5L1213.9,2026.1L1198.1,2038.9L1178.6,2043.5L1170.3,2053.8L1172.6,2070.7L1165.1,2083.5L1147,2092.2L1118.5,2089.7L1079.5,2075.7L1029.9,2072.4L969.9,2079.8L926.3,2076.1L900.1,2062L871.5,2053.8L842.3,2051.7L789.7,2035.2L779.2,2002.6L768.7,1988.2L768,1976.7L775.5,1967.6L777,1953.2L771,1933.5L761.2,1923.6L747.7,1924L739.4,1916.6L735.7,1901L727.4,1889.1L707.9,1876.8L682.4,1885.8L670.4,1899.8L663.6,1921.1L656.8,1932.2L652.3,1963.1L645.6,1976.7L638.8,1982L631.3,1979.6L618.6,1984.9L589.3,2005.1L581,2015.8L587.8,2021.6L641.8,2109.2L686.1,2203.3L735.7,2370.5L768.7,2453.9L837.8,2592.9L891.8,2681.8L939.1,2748.5L948.9,2769.7L969.9,2863.1L973.6,2899.5L972.9,2957.4L957.1,2993.9L930.8,3018L912.8,3024.4L897.8,3008.1L882.8,3018.4L873.8,3037.4L879.8,3070.6L896.3,3091.7L903.1,3118.1L920.3,3131.9L937.6,3169.6L959.4,3185.2L969.1,3208.6L995.4,3259.5L999.9,3279.1L1002.2,3302.2L978.9,3314.8L974.4,3348.9L978.1,3377.7L988,3400L1001.4,3400L1001.4,3372.5L1008.9,3358.1L1016.4,3351.9L1052.5,3348.4L1073.5,3357.6L1077.2,3377.7L1077.6,3400L1400,3400L1400,1186.2Z"/><path class="c-na" d="M1362.5,-429.7L1303.9,-425.5L1246.9,-428.6L1192.1,-438.1L1153.1,-441.5L1129,-439.6L1104.3,-442.6L1077.2,-451L1054.7,-464.7L1027.7,-493.9L1006.7,-521.6L993.9,-530L987.9,-531.1L157.6,-533.8L74.3,-528.8L57.8,-533.4L27.8,-555.4L6.8,-567.5L-20.3,-587.6L-38.3,-609.6L-53.3,-616.8L-116.4,-625.5L-145.6,-614.9L-167.4,-604.6L-182.4,-594.8L-232,-572.1L-300,-572.3L-300,-255.6L-277.8,-234.5L-250.7,-195.8L-129.1,47.6L-102.8,82.3L-78.1,158L-43.5,245.4L37.5,370.1L47.3,400L65.3,435.9L138.1,531.1L167.4,589.4L180.2,646.7L179.4,669.8L174.2,696.2L166.7,693L162.1,686.7L154.6,706.8L169.7,777.6L169.7,822.2L174.2,859.7L171.9,952.7L175.7,987.6L201.9,1066.7L231.2,1121.7L245.5,1177.9L241.7,1227.1L242.5,1253.2L250.7,1293.6L247,1337.8L265,1391.7L272.5,1475.6L299.5,1500.6L308.5,1519.6L313,1541.1L304.8,1556.9L307,1584.8L324.3,1633.6L339.3,1699L350.6,1725.1L429.4,1861.6L465.4,1905.5L489.4,1924.4L557.8,1996.4L581,2015.8L589.3,2005.1L618.6,1984.9L631.3,1979.6L638.8,1982L645.6,1976.7L652.3,1963.1L656.8,1932.2L663.6,1921.1L670.4,1899.8L682.4,1885.8L707.9,1876.8L727.4,1889.1L735.7,1901L739.4,1916.6L747.7,1924L761.2,1923.6L771,1933.5L777,1953.2L775.5,1967.6L768,1976.7L768.7,1988.2L779.2,2002.6L789.7,2035.2L842.3,2051.7L871.5,2053.8L900.1,2062L926.3,2076.1L969.9,2079.8L1029.9,2072.4L1079.5,2075.7L1118.5,2089.7L1147,2092.2L1165.1,2083.5L1172.6,2070.7L1170.3,2053.8L1178.6,2043.5L1198.1,2038.9L1213.9,2026.1L1225.9,2005.5L1253.6,1989L1296.4,1975.8L1318.2,1976.3L1317.5,488.2L1400,488.2L1400,-424.9Z"/><path class="c-bw" d="M1400,488.2L1317.5,488.2L1318.2,1119.3L1394,1177.1L1400,1186.2Z"/><path class="c-ao" d="M-280,-571.7L-271,-573.2L-232,-572.1L-182.4,-594.8L-167.4,-604.6L-145.6,-614.9L-116.4,-625.5L-53.3,-616.8L-38.3,-609.6L-20.3,-587.6L6.8,-567.5L27.8,-555.4L57.8,-533.4L74.3,-528.8L157.6,-533.8L987.9,-531.1L993.9,-530L1006.7,-521.6L1027.7,-493.9L1054.7,-464.7L1077.2,-451L1104.3,-442.6L1129,-439.6L1153.1,-441.5L1192.1,-438.1L1246.9,-428.6L1303.9,-425.5L1362.5,-429.7L1400,-424.9L1400,-700L-300,-700L-300,-572.3Z"/></g>
+<rect class="eland" x="1396" y="-1100" width="2000" height="3100" fill="#e2dad0"/>
+<polygon points="1289.9,-441 1529.7,-452.5 1738.2,-544 2417.9,-544 2405.4,-463.9 2050.9,-429.6 1696.5,-383.8 1529.7,-383.8 1529.7,486 1289.9,486" fill="#efe6d9"/>
+<path d="M1529.7,-452.5 L1738.2,-544 L2417.9,-544 L2405.4,-463.9 L2050.9,-429.6 L1696.5,-383.8 L1529.7,-383.8 L1529.7,486 L1289.9,486" fill="none" stroke="#b3a396" stroke-width="1.6" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<text class="region" x="900" y="330" text-anchor="middle">NAMIBIA</text>
+<text class="region" x="2300" y="330" text-anchor="middle">BOTSWANA</text>
+<text class="region" x="800" y="-680" text-anchor="middle">ANGOLA</text>
+<path class="route-case" d="M713.1,614.4C707.5,592.6,694.8,563.9,679.7,483.7C664.6,403.6,651.0,204.8,622.7,133.5C594.4,62.2,535.5,104.9,510.1,55.7C484.7,6.5,458.0,-119.8,470.5,-161.8C483.0,-203.8,549.8,-182.8,585.2,-196.1C620.7,-209.4,639.8,-250.3,683.2,-241.9C726.6,-233.5,806.2,-174.4,845.8,-145.8C885.4,-117.2,908.3,-82.8,920.8,-70.2M920.8,-70.2C979.5,-133.5,1157.8,-394.1,1273.2,-450.2C1388.6,-506.3,1488.7,-401.8,1613.1,-406.7C1737.5,-411.6,1919.9,-457.0,2019.6,-479.9C2119.3,-502.8,2148.9,-544.8,2211.5,-544C2274.1,-543.3,2364.3,-486.8,2394.9,-475.4M2394.9,-475.4C2357.4,-446.0,2217.4,-350.6,2169.8,-299.1C2350,-290,2560,-210,2588,-27M2588,-27C2450,10,2200,40,2036.3,25.9M2036.3,25.9C1976.2,91.1,1795.8,330.3,1675.6,417.3C1555.4,504.3,1390.8,521.5,1314.9,547.8C1239.0,574.1,1254.8,568.1,1220,575C1185.3,581.9,1190.9,582.4,1106.4,589C1021.9,595.6,778.7,610.2,713.1,614.4M2394.9,-475.4C2419.2,-470.4,2516.6,-450.6,2540.9,-445.6"/>
+<path class="route" d="M713.1,614.4C707.5,592.6,694.8,563.9,679.7,483.7C664.6,403.6,651.0,204.8,622.7,133.5C594.4,62.2,535.5,104.9,510.1,55.7C484.7,6.5,458.0,-119.8,470.5,-161.8C483.0,-203.8,549.8,-182.8,585.2,-196.1C620.7,-209.4,639.8,-250.3,683.2,-241.9C726.6,-233.5,806.2,-174.4,845.8,-145.8C885.4,-117.2,908.3,-82.8,920.8,-70.2M920.8,-70.2C979.5,-133.5,1157.8,-394.1,1273.2,-450.2C1388.6,-506.3,1488.7,-401.8,1613.1,-406.7C1737.5,-411.6,1919.9,-457.0,2019.6,-479.9C2119.3,-502.8,2148.9,-544.8,2211.5,-544C2274.1,-543.3,2364.3,-486.8,2394.9,-475.4M2394.9,-475.4C2357.4,-446.0,2217.4,-350.6,2169.8,-299.1C2350,-290,2560,-210,2588,-27M2588,-27C2450,10,2200,40,2036.3,25.9M2036.3,25.9C1976.2,91.1,1795.8,330.3,1675.6,417.3C1555.4,504.3,1390.8,521.5,1314.9,547.8C1239.0,574.1,1254.8,568.1,1220,575C1185.3,581.9,1190.9,582.4,1106.4,589C1021.9,595.6,778.7,610.2,713.1,614.4M2394.9,-475.4C2419.2,-470.4,2516.6,-450.6,2540.9,-445.6"/>
+<g class="town"><circle cx="622.7" cy="133.5" r="11"/><text x="648.7" y="189.5" text-anchor="start">Otjiwarongo</text></g><g class="town"><circle cx="510.1" cy="55.7" r="11"/><text x="536.1" y="63.7" text-anchor="start">Outjo</text></g><g class="town"><circle cx="845.8" cy="-145.8" r="11"/><text x="823.8" y="-101.8" text-anchor="end">Tsumeb</text></g><g class="town"><circle cx="920.8" cy="-70.2" r="11"/><text x="944.8" y="-50.2" text-anchor="start">Grootfontein</text></g><g class="town"><circle cx="1675.6" cy="417.3" r="11"/><text x="1699.6" y="435.3" text-anchor="start">Ghanzi</text></g><g class="town"><circle cx="1106.4" cy="589" r="11"/><text x="1106.4" y="655.0" text-anchor="middle">Gobabis</text></g>
+<path class="lead" d="M713.1 614.4 L645 596"/><path class="lead" d="M2540.9 -445.6 L2590 -440"/><path class="lead" d="M713.1 614.4 L781 596"/><g class="town"><circle cx="1314.9" cy="547.8" r="14"/><text x="1346" y="628" text-anchor="start">Buitepos border</text></g><g class="shield" transform="translate(1878 213)"><rect x="-58" y="-32" width="116" height="64" rx="16"/><text x="0" y="3">A3</text></g><g class="shield" transform="translate(1479 505)"><rect x="-58" y="-32" width="116" height="64" rx="16"/><text x="0" y="3">A2</text></g><g class="shield" transform="translate(903 603)"><rect x="-58" y="-32" width="116" height="64" rx="16"/><text x="0" y="3">B6</text></g><g class="rchip2" transform="translate(1800 520)"><rect x="-250" y="-40" width="500" height="80" rx="40"/><text x="0" y="3">Maun to border ±500 km</text></g><g class="rchip2" transform="translate(700 668)"><rect x="-275" y="-40" width="550" height="80" rx="40"/><text x="0" y="3">Border to Windhoek ±300 km</text></g><g class="pin" data-n="1" transform="translate(645 596) scale(1.7)" tabindex="0" role="button" aria-label="Stop 1: Windhoek, start"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">1</text></g><g class="pin" data-n="2" transform="translate(585.2 -196.1) scale(1.7)" tabindex="0" role="button" aria-label="Stop 2: Etosha National Park"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">2</text></g><g class="pin" data-n="3" transform="translate(1273.2 -450.2) scale(1.7)" tabindex="0" role="button" aria-label="Stop 3: Kavango River"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">3</text></g><g class="pin" data-n="4" transform="translate(1613.1 -406.7) scale(1.7)" tabindex="0" role="button" aria-label="Stop 4: Divundu and Buffalo Core Area"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">4</text></g><g class="pin" data-n="5" transform="translate(2019.6 -479.9) scale(1.7)" tabindex="0" role="button" aria-label="Stop 5: Kongola"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">5</text></g><g class="pin" data-n="6" transform="translate(2394.9 -475.4) scale(1.7)" tabindex="0" role="button" aria-label="Stop 6: Kasane"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">6</text></g><g class="pin" data-n="7" transform="translate(2590 -440) scale(1.7)" tabindex="0" role="button" aria-label="Stop 7: Victoria Falls"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">7</text></g><g class="pin" data-n="8" transform="translate(2169.8 -299.1) scale(1.7)" tabindex="0" role="button" aria-label="Stop 8: Savuti"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">8</text></g><g class="pin" data-n="9" transform="translate(2588 -27) scale(1.7)" tabindex="0" role="button" aria-label="Stop 9: Elephant Sands"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">9</text></g><g class="pin" data-n="10" transform="translate(2036.3 25.9) scale(1.7)" tabindex="0" role="button" aria-label="Stop 10: Maun"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">10</text></g><g class="pin" data-n="11" transform="translate(1220 575) scale(1.7)" tabindex="0" role="button" aria-label="Stop 11: Back in Namibia"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">11</text></g><g class="pin" data-n="12" transform="translate(781 596) scale(1.7)" tabindex="0" role="button" aria-label="Stop 12: Windhoek, finish"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">12</text></g>
+</g>
+</svg></div><div class="mlegend" aria-label="Map key"><h4>MAP KEY</h4><ul><li><b>1</b><span>Windhoek, start</span></li><li><b>2</b><span>Etosha National Park</span></li><li><b>3</b><span>Kavango River (Rundu)</span></li><li><b>4</b><span>Divundu and Buffalo Core</span></li><li><b>5</b><span>Kongola</span></li><li><b>6</b><span>Kasane (Chobe)</span></li><li><b>7</b><span>Victoria Falls</span></li><li><b>8</b><span>Savuti</span></li><li><b>9</b><span>Elephant Sands (Nata)</span></li><li><b>10</b><span>Maun</span></li><li><b>11</b><span>Back in Namibia</span></li><li><b>12</b><span>Windhoek, finish</span></li></ul></div><div class="rmcap"><b>The Caprivi Loop</b><span>19 days &middot; 18 nights</span><span>±3,225 km</span><em>Open the guide &rarr;</em></div></a>
+<a class="rmcard" href="/free-guide-highlight/#map"><div class="rmap" id="m4"><svg class="mapsvg" viewBox="-60 -330 1200 1480" preserveAspectRatio="xMidYMid meet" aria-label="Route map of the Highlight Loop: Windhoek to Sesriem and back, Windhoek to Etosha and back">
+<rect x="-3000" y="-3000" width="7000" height="9000" fill="#c5d9e2"/>
+<g>
+<g class="land"><path class="c-za" d="M1394,1177.1L1318.2,1119.3L1318.2,1976.3L1296.4,1975.8L1253.6,1989L1225.9,2005.5L1213.9,2026.1L1198.1,2038.9L1178.6,2043.5L1170.3,2053.8L1172.6,2070.7L1165.1,2083.5L1147,2092.2L1118.5,2089.7L1079.5,2075.7L1029.9,2072.4L969.9,2079.8L926.3,2076.1L900.1,2062L871.5,2053.8L842.3,2051.7L789.7,2035.2L779.2,2002.6L768.7,1988.2L768,1976.7L775.5,1967.6L777,1953.2L771,1933.5L761.2,1923.6L747.7,1924L739.4,1916.6L735.7,1901L727.4,1889.1L707.9,1876.8L682.4,1885.8L670.4,1899.8L663.6,1921.1L656.8,1932.2L652.3,1963.1L645.6,1976.7L638.8,1982L631.3,1979.6L618.6,1984.9L589.3,2005.1L581,2015.8L587.8,2021.6L641.8,2109.2L686.1,2203.3L735.7,2370.5L768.7,2453.9L837.8,2592.9L891.8,2681.8L939.1,2748.5L948.9,2769.7L969.9,2863.1L973.6,2899.5L972.9,2957.4L957.1,2993.9L930.8,3018L912.8,3024.4L897.8,3008.1L882.8,3018.4L873.8,3037.4L879.8,3070.6L896.3,3091.7L903.1,3118.1L920.3,3131.9L937.6,3169.6L959.4,3185.2L969.1,3208.6L995.4,3259.5L999.9,3279.1L1002.2,3302.2L978.9,3314.8L974.4,3348.9L978.1,3377.7L988,3400L1001.4,3400L1001.4,3372.5L1008.9,3358.1L1016.4,3351.9L1052.5,3348.4L1073.5,3357.6L1077.2,3377.7L1077.6,3400L1400,3400L1400,1186.2Z"/><path class="c-na" d="M1362.5,-429.7L1303.9,-425.5L1246.9,-428.6L1192.1,-438.1L1153.1,-441.5L1129,-439.6L1104.3,-442.6L1077.2,-451L1054.7,-464.7L1027.7,-493.9L1006.7,-521.6L993.9,-530L987.9,-531.1L157.6,-533.8L74.3,-528.8L57.8,-533.4L27.8,-555.4L6.8,-567.5L-20.3,-587.6L-38.3,-609.6L-53.3,-616.8L-116.4,-625.5L-145.6,-614.9L-167.4,-604.6L-182.4,-594.8L-232,-572.1L-300,-572.3L-300,-255.6L-277.8,-234.5L-250.7,-195.8L-129.1,47.6L-102.8,82.3L-78.1,158L-43.5,245.4L37.5,370.1L47.3,400L65.3,435.9L138.1,531.1L167.4,589.4L180.2,646.7L179.4,669.8L174.2,696.2L166.7,693L162.1,686.7L154.6,706.8L169.7,777.6L169.7,822.2L174.2,859.7L171.9,952.7L175.7,987.6L201.9,1066.7L231.2,1121.7L245.5,1177.9L241.7,1227.1L242.5,1253.2L250.7,1293.6L247,1337.8L265,1391.7L272.5,1475.6L299.5,1500.6L308.5,1519.6L313,1541.1L304.8,1556.9L307,1584.8L324.3,1633.6L339.3,1699L350.6,1725.1L429.4,1861.6L465.4,1905.5L489.4,1924.4L557.8,1996.4L581,2015.8L589.3,2005.1L618.6,1984.9L631.3,1979.6L638.8,1982L645.6,1976.7L652.3,1963.1L656.8,1932.2L663.6,1921.1L670.4,1899.8L682.4,1885.8L707.9,1876.8L727.4,1889.1L735.7,1901L739.4,1916.6L747.7,1924L761.2,1923.6L771,1933.5L777,1953.2L775.5,1967.6L768,1976.7L768.7,1988.2L779.2,2002.6L789.7,2035.2L842.3,2051.7L871.5,2053.8L900.1,2062L926.3,2076.1L969.9,2079.8L1029.9,2072.4L1079.5,2075.7L1118.5,2089.7L1147,2092.2L1165.1,2083.5L1172.6,2070.7L1170.3,2053.8L1178.6,2043.5L1198.1,2038.9L1213.9,2026.1L1225.9,2005.5L1253.6,1989L1296.4,1975.8L1318.2,1976.3L1317.5,488.2L1400,488.2L1400,-424.9Z"/><path class="c-bw" d="M1400,488.2L1317.5,488.2L1318.2,1119.3L1394,1177.1L1400,1186.2Z"/><path class="c-ao" d="M-280,-571.7L-271,-573.2L-232,-572.1L-182.4,-594.8L-167.4,-604.6L-145.6,-614.9L-116.4,-625.5L-53.3,-616.8L-38.3,-609.6L-20.3,-587.6L6.8,-567.5L27.8,-555.4L57.8,-533.4L74.3,-528.8L157.6,-533.8L987.9,-531.1L993.9,-530L1006.7,-521.6L1027.7,-493.9L1054.7,-464.7L1077.2,-451L1104.3,-442.6L1129,-439.6L1153.1,-441.5L1192.1,-438.1L1246.9,-428.6L1303.9,-425.5L1362.5,-429.7L1400,-424.9L1400,-700L-300,-700L-300,-572.3Z"/></g>
+<text class="sea" x="164.7" y="1009.9" text-anchor="middle" transform="rotate(-72 164.7 1009.9)">Atlantic Ocean</text><text class="region" x="800" y="360" text-anchor="middle">NAMIBIA</text><text class="park" text-anchor="middle"><tspan x="321.1" y="1170.5">Namib-Naukluft</tspan><tspan x="321.1" dy="28">National Park</tspan></text><g class="legs"><path d="M694.1 614.4 L694.1 774.5 L549.9 843.8 L471.5 904.9 L428.0 1045.5" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M464.4 1056.7 L504.3 927.5 L570.1 876.2 L732.1 798.5 L732.1 614.4" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M731.5 609.7 L698.3 479.8 L640.2 122.5 L532.3 47.9 L603.4 -190.7" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M567.0 -201.5 L487.9 63.5 L605.2 144.5 L661.1 487.6 L694.7 619.1" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M694.1 614.4 L694.1 774.5 L549.9 843.8 L471.5 904.9 L428.0 1045.5" fill="none" stroke="#8B3F1E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M464.4 1056.7 L504.3 927.5 L570.1 876.2 L732.1 798.5 L732.1 614.4" fill="none" stroke="#E0963F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M731.5 609.7 L698.3 479.8 L640.2 122.5 L532.3 47.9 L603.4 -190.7" fill="none" stroke="#8B3F1E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M567.0 -201.5 L487.9 63.5 L605.2 144.5 L661.1 487.6 L694.7 619.1" fill="none" stroke="#E0963F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><polygon points="-17,-15 17,0 -17,15" fill="#8B3F1E" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(685.2 778.8) rotate(154.4)"/><polygon points="-17,-15 17,0 -17,15" fill="#8B3F1E" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(525.3 863.0) rotate(142.1)"/><polygon points="-17,-15 17,0 -17,15" fill="#8B3F1E" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(453.2 964.3) rotate(107.2)"/><polygon points="-17,-15 17,0 -17,15" fill="#E0963F" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(535.4 903.2) rotate(-37.9)"/><polygon points="-17,-15 17,0 -17,15" fill="#E0963F" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(698.5 814.6) rotate(-25.6)"/><polygon points="-17,-15 17,0 -17,15" fill="#E0963F" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(732.1 701.8) rotate(-90.0)"/><polygon points="-17,-15 17,0 -17,15" fill="#8B3F1E" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(677.6 352.7) rotate(-99.2)"/><polygon points="-17,-15 17,0 -17,15" fill="#8B3F1E" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(601.4 95.7) rotate(-145.4)"/><polygon points="-17,-15 17,0 -17,15" fill="#8B3F1E" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(565.8 -64.7) rotate(-73.4)"/><polygon points="-17,-15 17,0 -17,15" fill="#E0963F" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(489.6 57.9) rotate(106.6)"/><polygon points="-17,-15 17,0 -17,15" fill="#E0963F" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(627.8 283.1) rotate(80.8)"/><polygon points="-17,-15 17,0 -17,15" fill="#E0963F" stroke="#fff" stroke-width="4" stroke-linejoin="round" transform="translate(661.2 488.0) rotate(75.7)"/><g class="leg"><rect x="90" y="802" width="330" height="104" rx="22" fill="#fff" stroke="#8B3F1E" stroke-width="7"/><text x="255.0" y="848" text-anchor="middle" font-size="40" font-weight="800" fill="#8B3F1E" stroke="none">Day 2</text><text x="255.0" y="890" text-anchor="middle" font-size="31" font-weight="700" fill="#3b2417" stroke="none">Windhoek → Sesriem</text></g><g class="leg"><rect x="650" y="957" width="330" height="104" rx="22" fill="#fff" stroke="#E0963F" stroke-width="7"/><text x="815.0" y="1003" text-anchor="middle" font-size="40" font-weight="800" fill="#E0963F" stroke="none">Day 5</text><text x="815.0" y="1045" text-anchor="middle" font-size="31" font-weight="700" fill="#3b2417" stroke="none">Sesriem → Windhoek</text></g><g class="leg"><rect x="720" y="192" width="330" height="104" rx="22" fill="#fff" stroke="#8B3F1E" stroke-width="7"/><text x="885.0" y="238" text-anchor="middle" font-size="40" font-weight="800" fill="#8B3F1E" stroke="none">Day 6</text><text x="885.0" y="280" text-anchor="middle" font-size="31" font-weight="700" fill="#3b2417" stroke="none">Windhoek → Etosha</text></g><g class="leg"><rect x="230" y="232" width="330" height="104" rx="22" fill="#fff" stroke="#E0963F" stroke-width="7"/><text x="395.0" y="278" text-anchor="middle" font-size="40" font-weight="800" fill="#E0963F" stroke="none">Day 9</text><text x="395.0" y="320" text-anchor="middle" font-size="31" font-weight="700" fill="#3b2417" stroke="none">Etosha → Windhoek</text></g></g><g class="town"><circle cx="713.1" cy="786.5" r="6"/><text x="729.1" y="794.5" text-anchor="start">Rehoboth</text></g><g class="town"><circle cx="487.9" cy="916.2" r="6"/><text x="503.9" y="924.2" text-anchor="start">Solitaire</text></g><g class="town"><circle cx="679.7" cy="483.7" r="6"/><text x="679.7" y="467.7" text-anchor="middle">Okahandja</text></g><g class="town"><circle cx="622.7" cy="133.5" r="6"/><text x="638.7" y="141.5" text-anchor="start">Otjiwarongo</text></g><g class="town"><circle cx="510.1" cy="55.7" r="6"/><text x="494.1" y="63.7" text-anchor="end">Outjo</text></g><g class="town"><circle cx="713.1" cy="614.4" r="6"/><text x="713.1" y="650.4" text-anchor="middle">Windhoek</text></g><path class="lead" d="M713.1 614.4 L667.1 600.4"/><g class="pin" data-n="1" transform="translate(667.1 600.4)" tabindex="0" role="button" aria-label="Stop 1: Windhoek"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">1</text></g><g class="pin" data-n="2" transform="translate(446.2 1051.1)" tabindex="0" role="button" aria-label="Stop 2: Sesriem and Sossusvlei"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">2</text></g><g class="pin" data-n="3" transform="translate(585.2 -196.1)" tabindex="0" role="button" aria-label="Stop 3: Etosha National Park"><circle class="hit" cx="0" cy="-40" r="52"/><path class="drop" d="M0 0C-8-16-34-32-34-56a34 34 0 1 1 68 0C34-32 8-16 0 0Z"/><circle class="dot" cx="0" cy="-56" r="22"/><text class="num" x="0" y="-47">3</text></g></g>
+</svg></div><div class="mlegend" aria-label="Route day by day"><h4>YOUR ROUTE DAY BY DAY</h4><table class="mtab"><thead><tr><th>Day</th><th>Plan</th><th>Sleep</th></tr></thead><tbody><tr><td><b class="">1</b></td><td>Arrive in Windhoek</td><td>Windhoek · 1 night</td></tr><tr><td><b class="o">2</b></td><td>Windhoek → Sesriem</td><td>Sesriem · 3 nights</td></tr><tr><td><b class="">3</b></td><td>Sossusvlei and Deadvlei</td><td>Sesriem</td></tr><tr><td><b class="">4</b></td><td>Sesriem Canyon</td><td>Sesriem</td></tr><tr><td><b class="r">5</b></td><td>Sesriem → Windhoek</td><td>Windhoek · 1 night</td></tr><tr><td><b class="o">6</b></td><td>Windhoek → Etosha</td><td>Etosha · 3 nights</td></tr><tr><td><b class="">7</b></td><td>Explore Etosha</td><td>Etosha</td></tr><tr><td><b class="">8</b></td><td>Explore Etosha</td><td>Etosha</td></tr><tr><td><b class="r">9</b></td><td>Etosha → Windhoek</td><td>Windhoek · 1 night</td></tr><tr><td><b class="">10</b></td><td>Departure</td><td>Fly home</td></tr></tbody></table></div><div class="rmcap"><b>The Highlight Loop</b><span>10 days &middot; 9 nights</span><span>±1,500 km</span><em>Open the guide &rarr;</em></div></a>
+</div></div>
+</div></section></main>
+<footer class="foot"><div class="foot-in">
+<img src="/logo.png" alt="Road2Namibia" width="230" height="66">
+<div class="tl">Free, well-paced self-drive road trips through Namibia.</div>
+</div>
+<div class="cr">&copy; 2026 Road2Namibia. All rights reserved. Photos: Adobe Stock.</div>
+</footer></body>
+</html>
