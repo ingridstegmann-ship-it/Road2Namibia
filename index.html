@@ -230,7 +230,19 @@ h1 span{color:#CE8843}
 .ghinside{padding:0 24px 40px;background:#FCFBFA}
 .ghi-in{max-width:1000px;margin:0 auto}
 .ghi-in .guide-mock{margin:0 auto}
-@media (max-width:700px){
+.tile.cv{min-height:0;padding:0;background:none;overflow:visible;display:flex;flex-direction:column;gap:14px;color:#5C2E14}
+.tile.cv .cvimg{position:relative;display:block;aspect-ratio:1000/1414;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(92,46,20,.22);background:#EFE0C4}
+.tile.cv .cvimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tile.cv .cvt{position:absolute;left:0;right:0;top:7%;text-align:center;font-family:'Nunito',sans-serif;font-weight:700;font-size:15px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tile.cv .cvp{position:absolute;left:0;right:0;top:38%;text-align:center;color:#fff;padding:0 8%;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.tile.cv .cvp strong{display:block;font-family:'Nunito',sans-serif;font-weight:800;font-size:28px;line-height:1.1}
+.tile.cv .cvp i{display:block;font-style:normal;font-family:'Nunito',sans-serif;font-weight:700;font-size:18px;margin-top:8px}
+.tile.cv .cap{display:flex;flex-direction:column;gap:2px}
+.tile.cv .cap b{font-family:'Nunito',sans-serif;font-weight:900;font-size:26px;line-height:1.1}
+.tile.cv .cap span{font-family:'Nunito',sans-serif;font-weight:800;font-size:19px}
+.tile.cv .cap em{font-style:normal;font-weight:800;font-size:15px;color:#AC5A23;margin-top:4px}
+.tile.cv:hover{transform:translateY(-4px)}
+@media (max-width:700px){.tile.cv{min-height:0;padding:0;border-radius:0}.tile.cv .cap b{font-size:20px}.tile.cv .cap span{font-size:15px}.tile.cv .cvp strong{font-size:17px}.tile.cv .cvp i{font-size:13px}.tile.cv .cvt{font-size:11px}
 .pbody .t{font-size:36px}
 .ghinside{padding:16px 20px 48px}
 
@@ -351,10 +363,10 @@ h1 span{color:#CE8843}
 <section class="trips" id="trips"><div class="trips-in">
 <div><h2>Free road trip plans</h2><p class="sub">A rushed or unrealistic plan can turn your dream holiday into a stressful one. Get a self-drive trip plan that works.</p></div>
 <div class="tiles">
-<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_6918e6db23f9441ebee41ff20158ed52~mv2.jpeg/v1/fill/w_800,h_900,al_r,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">10</div><div class="d">days</div><div class="c">The Highlight Loop</div><div class="go">See the guide &rarr;</div></div></a>
-<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_4bc6ab0be59044c0bc781ccfdbc6e320~mv2.jpeg/v1/fill/w_800,h_900,al_c,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">14</div><div class="d">days</div><div class="c">The Full Southern Loop</div><div class="go">See the guide &rarr;</div></div></a>
-<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_6249f5fe7236445c9674c3e330284ad8~mv2.jpeg/v1/fill/w_800,h_900,al_c,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">21</div><div class="d">days</div><div class="c">The Caprivi Loop</div><div class="go">See the guide &rarr;</div></div></a>
-<a class="tile" href="#trips" style="background-image:url(https://static.wixstatic.com/media/d1ddad_a913bef277f642f293b9943abd37b0ef~mv2.jpeg/v1/fill/w_800,h_900,al_c,q_80,enc_auto/tile.jpg)"><div class="shade"></div><div class="txt"><div class="n">19</div><div class="d">days</div><div class="c">The Northern Loop</div><div class="go">See the guide &rarr;</div></div></a>
+<a class="tile cv" href="#trips"><span class="cvimg"><img src="https://static.wixstatic.com/media/d1ddad_6918e6db23f9441ebee41ff20158ed52~mv2.jpeg/v1/crop/x_2470,y_0,w_1278,h_2272/fill/w_800,h_1131,al_c,q_85,enc_auto/cover.jpg" alt="Namibia&rsquo;s Best Road Trips: The Highlight Loop" loading="lazy"><span class="cvt">Woestynwolf&rsquo;s Guide</span><span class="cvp"><strong>Namibia&rsquo;s Best Road Trips</strong><i>The Highlight Loop</i></span></span><span class="cap"><b>10 days</b><span>The Highlight Loop</span><em>See the guide &rarr;</em></span></a>
+<a class="tile cv" href="#trips"><span class="cvimg"><img src="https://static.wixstatic.com/media/d1ddad_de28751661a14cc78e3974e83f4b2f95~mv2.png/v1/fill/w_800,h_1131,al_c,q_85,enc_auto/cover.jpg" alt="Namibia&rsquo;s Best Road Trips: The Full Southern Loop" loading="lazy"></span><span class="cap"><b>14 days</b><span>The Full Southern Loop</span><em>See the guide &rarr;</em></span></a>
+<a class="tile cv" href="#trips"><span class="cvimg"><img src="https://static.wixstatic.com/media/d1ddad_a56c47a68a93427d91eaa93b476cace8~mv2.png/v1/fill/w_800,h_1131,al_c,q_85,enc_auto/cover.jpg" alt="Namibia&rsquo;s Best Road Trips: The Caprivi Loop" loading="lazy"></span><span class="cap"><b>21 days</b><span>The Caprivi Loop</span><em>See the guide &rarr;</em></span></a>
+<a class="tile cv" href="#trips"><span class="cvimg"><img src="https://static.wixstatic.com/media/d1ddad_904db6c08b18456abf1ef36d1b39f385~mv2.png/v1/fill/w_800,h_1131,al_c,q_85,enc_auto/cover.jpg" alt="Namibia&rsquo;s Best Road Trips: The Northern Loop" loading="lazy"></span><span class="cap"><b>19 days</b><span>The Northern Loop</span><em>See the guide &rarr;</em></span></a>
 </div>
 </div></section>
 
